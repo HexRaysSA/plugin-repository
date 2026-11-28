@@ -16671,6 +16671,126 @@
             }
         },
         {
+            "host": "https://github.com/class-now/ida-hotspots",
+            "name": "hotspots",
+            "versions": {
+                "1.0.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "shotaro.takakura@gmail.com",
+                                        "name": "Shotaro Takakura"
+                                    }
+                                ],
+                                "categories": [
+                                    "malware-analysis",
+                                    "vulnerability-research-and-exploit-development",
+                                    "api-scripting-and-automation",
+                                    "ui-ux-and-visualization"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Explainable function triage for IDA. Hotspots scores every function by dangerous API sinks, crypto/hash constants, suspicious strings, control-flow complexity, XOR-heavy loops and fan-in, then shows a heat-ranked list where every point of the score is explained. Annotate the top functions, export Markdown/JSON/CSV reports, or run it headless with idalib for batch triage.",
+                                "entryPoint": "hotspots_entry.py",
+                                "idaVersions": ">=9.0",
+                                "keywords": [
+                                    "triage",
+                                    "ranking",
+                                    "hotspots",
+                                    "crypto-detection",
+                                    "vulnerability-research",
+                                    "malware-analysis",
+                                    "idalib",
+                                    "report"
+                                ],
+                                "license": "MIT",
+                                "logoPath": "ida-plugin.png",
+                                "maintainers": [],
+                                "name": "hotspots",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/Class-now/ida-hotspots"
+                                },
+                                "version": "1.0.0"
+                            }
+                        },
+                        "sha256": "a1f1e7a725b6618a198b2725a70e34181d086c558544c2c598e1d6cbee4b0f91",
+                        "url": "https://codeload.github.com/Class-now/ida-hotspots/legacy.zip/ccb5903cc9126b3acc4b2e01f0f3a74ad4ffc3e9"
+                    }
+                ],
+                "1.0.1": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "shotaro.takakura@gmail.com",
+                                        "name": "Shotaro Takakura"
+                                    }
+                                ],
+                                "categories": [
+                                    "malware-analysis",
+                                    "vulnerability-research-and-exploit-development",
+                                    "api-scripting-and-automation",
+                                    "ui-ux-and-visualization"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Explainable function triage for IDA. Hotspots scores every function by dangerous API sinks, crypto/hash constants, suspicious strings, control-flow complexity, XOR-heavy loops and fan-in, then shows a heat-ranked list where every point of the score is explained. Annotate the top functions, export Markdown/JSON/CSV reports, or run it headless with idalib for batch triage.",
+                                "entryPoint": "hotspots_entry.py",
+                                "idaVersions": ">=9.0",
+                                "keywords": [
+                                    "triage",
+                                    "ranking",
+                                    "hotspots",
+                                    "crypto-detection",
+                                    "vulnerability-research",
+                                    "malware-analysis",
+                                    "idalib",
+                                    "report"
+                                ],
+                                "license": "MIT",
+                                "logoPath": "ida-plugin.png",
+                                "maintainers": [],
+                                "name": "hotspots",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/Class-now/ida-hotspots"
+                                },
+                                "version": "1.0.1"
+                            }
+                        },
+                        "sha256": "a31da28b8bc50d5e0ac83de7041003adc2abd1acc4da56ba31dd2619eb362072",
+                        "url": "https://codeload.github.com/Class-now/ida-hotspots/legacy.zip/e13dd0173ce6e40fd83b25904422bfe2abb75ca0"
+                    }
+                ]
+            }
+        },
+        {
             "host": "https://github.com/kasperskylab/hrtng",
             "name": "hrtng",
             "versions": {
