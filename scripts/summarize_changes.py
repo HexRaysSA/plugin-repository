@@ -14,7 +14,8 @@ a summary suitable for commit messages.
 import argparse
 import json
 import sys
-from typing import Dict, List, Optional
+from collections import Counter
+from typing import Dict, List, Optional, Set, Tuple
 
 try:
     import git
@@ -40,14 +41,17 @@ def clean_github_url(url: str) -> str:
     return url
 
 
-def extract_plugin_info(data: Dict) -> Dict[str, Dict]:
+def extract_plugin_info(
+    data: Optional[Dict], shared_names: Set[str]
+) -> Dict[Tuple[str, str], Dict]:
     """Extract plugin information from repository data.
 
     Args:
         data: Repository JSON data
+        shared_names: Names used by multiple plugins in either snapshot
 
     Returns:
-        Dictionary mapping plugin names to their info
+        Plugin information keyed by name, with the host for shared names
     """
     plugins = {}
     if not data or "plugins" not in data:
@@ -55,7 +59,8 @@ def extract_plugin_info(data: Dict) -> Dict[str, Dict]:
 
     for plugin in data["plugins"]:
         name = plugin["name"]
-        plugins[name] = {
+        key = (name, plugin["host"] if name in shared_names else "")
+        plugins[key] = {
             "host": plugin["host"],
             "versions": set(plugin["versions"].keys())
             if "versions" in plugin
@@ -69,7 +74,7 @@ def extract_plugin_info(data: Dict) -> Dict[str, Dict]:
                     release_info = releases[0]
 
                     version_hash = hash(json.dumps(release_info, sort_keys=True))
-                    plugins[name]["version_details"][version] = {
+                    plugins[key]["version_details"][version] = {
                         "hash": version_hash,
                         "has_metadata": bool(release_info.get("metadata")),
                         "sha256": release_info.get("sha256", ""),
@@ -78,7 +83,7 @@ def extract_plugin_info(data: Dict) -> Dict[str, Dict]:
 
                     if release_info.get("metadata"):
                         metadata = release_info["metadata"].get("plugin", {})
-                        plugins[name]["version_details"][version]["metadata"] = {
+                        plugins[key]["version_details"][version]["metadata"] = {
                             "description": metadata.get("description", ""),
                             "authors": [
                                 a.get("name", "") for a in metadata.get("authors", [])
@@ -89,6 +94,19 @@ def extract_plugin_info(data: Dict) -> Dict[str, Dict]:
                         }
 
     return plugins
+
+
+def plugins_for_comparison(old_data: Optional[Dict], new_data: Optional[Dict]):
+    # Include the host on both sides if either snapshot contains a name twice.
+    # A unique plugin can still be matched by name when its repository moves.
+    shared_names = set()
+    for data in (old_data, new_data):
+        names = Counter(p["name"] for p in (data or {}).get("plugins", []))
+        shared_names.update(name for name, count in names.items() if count > 1)
+    return (
+        extract_plugin_info(old_data, shared_names),
+        extract_plugin_info(new_data, shared_names),
+    )
 
 
 def format_change_line(
@@ -184,25 +202,24 @@ def count_changes(old_data: Optional[Dict], new_data: Optional[Dict]) -> Dict[st
     if old_data is None and new_data is None:
         return counts
 
-    old_plugins = extract_plugin_info(old_data) if old_data else {}
-    new_plugins = extract_plugin_info(new_data) if new_data else {}
+    old_plugins, new_plugins = plugins_for_comparison(old_data, new_data)
 
-    old_names = set(old_plugins.keys())
-    new_names = set(new_plugins.keys())
+    old_keys = set(old_plugins.keys())
+    new_keys = set(new_plugins.keys())
 
-    counts["plugins_added"] = len(new_names - old_names)
-    counts["plugins_removed"] = len(old_names - new_names)
+    counts["plugins_added"] = len(new_keys - old_keys)
+    counts["plugins_removed"] = len(old_keys - new_keys)
 
-    for name in new_names - old_names:
-        counts["releases_added"] += len(new_plugins[name]["versions"])
+    for key in new_keys - old_keys:
+        counts["releases_added"] += len(new_plugins[key]["versions"])
 
-    for name in old_names - new_names:
-        counts["releases_removed"] += len(old_plugins[name]["versions"])
+    for key in old_keys - new_keys:
+        counts["releases_removed"] += len(old_plugins[key]["versions"])
 
-    common_plugins = old_names & new_names
-    for name in common_plugins:
-        old_plugin = old_plugins[name]
-        new_plugin = new_plugins[name]
+    common_plugins = old_keys & new_keys
+    for key in common_plugins:
+        old_plugin = old_plugins[key]
+        new_plugin = new_plugins[key]
 
         old_versions = old_plugin["versions"]
         new_versions = new_plugin["versions"]
@@ -241,17 +258,16 @@ def compare_plugins_for_message(
     if old_data is None and new_data is None:
         return output
 
-    old_plugins = extract_plugin_info(old_data) if old_data else {}
-    new_plugins = extract_plugin_info(new_data) if new_data else {}
+    old_plugins, new_plugins = plugins_for_comparison(old_data, new_data)
 
-    old_names = set(old_plugins.keys())
-    new_names = set(new_plugins.keys())
+    old_keys = set(old_plugins.keys())
+    new_keys = set(new_plugins.keys())
 
     # Section 1: New plugins
-    added_plugins = new_names - old_names
+    added_plugins = new_keys - old_keys
     new_plugin_entries = []
-    for name in sorted(added_plugins):
-        plugin = new_plugins[name]
+    for name, host in sorted(added_plugins):
+        plugin = new_plugins[name, host]
         versions = sorted(plugin["versions"], reverse=True)
         plugin_url = plugin["host"]
         version_list = ", ".join(versions)
@@ -259,10 +275,10 @@ def compare_plugins_for_message(
 
     # Section 2: New releases (for existing plugins)
     new_release_entries = []
-    common_plugins = old_names & new_names
-    for name in sorted(common_plugins):
-        old_plugin = old_plugins[name]
-        new_plugin = new_plugins[name]
+    common_plugins = old_keys & new_keys
+    for name, host in sorted(common_plugins):
+        old_plugin = old_plugins[name, host]
+        new_plugin = new_plugins[name, host]
 
         old_versions = old_plugin["versions"]
         new_versions = new_plugin["versions"]
@@ -275,9 +291,9 @@ def compare_plugins_for_message(
 
     # Section 3: Changes (version-specific changes and host changes)
     change_entries = []
-    for name in sorted(common_plugins):
-        old_plugin = old_plugins[name]
-        new_plugin = new_plugins[name]
+    for name, host in sorted(common_plugins):
+        old_plugin = old_plugins[name, host]
+        new_plugin = new_plugins[name, host]
 
         plugin_changes = []
         plugin_url = new_plugin["host"]
@@ -366,10 +382,10 @@ def compare_plugins_for_message(
             change_entries.extend(plugin_changes)
 
     # Section 4: Removed plugins
-    removed_plugins = old_names - new_names
+    removed_plugins = old_keys - new_keys
     removed_plugin_entries = []
-    for name in sorted(removed_plugins):
-        removed_plugin_entries.append(f"- {name}")
+    for name, host in sorted(removed_plugins):
+        removed_plugin_entries.append(f"- [{name}]({host})" if host else f"- {name}")
 
     # Build output with sections
     if new_plugin_entries:
@@ -472,16 +488,14 @@ def summarize_changes(repo_path: str = ".", short: bool = False, at_commit: str 
             print("sync plugin-repository.json")
         return
 
-    counts = count_changes(old_data, new_data)
-
     if short:
-        print(format_short_message(counts))
+        print(format_short_message(count_changes(old_data, new_data)))
     else:
         changes = compare_plugins_for_message(old_data, new_data)
 
         if not changes:
             if old_data is None:
-                plugins = extract_plugin_info(new_data)
+                plugins = new_data.get("plugins", [])
                 print(f"Initial repository with {len(plugins)} plugins")
             else:
                 print("No plugin changes detected")
