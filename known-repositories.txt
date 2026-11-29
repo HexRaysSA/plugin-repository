@@ -411,3 +411,7 @@ AbrahamPaulJ/tensorlens
 19h/ida-feeds-native
 bgrubbs1/ida-proofmark
 Class-now/ida-hotspots
+
+# Discovered on 2026-11-29 08:39:17
+kweatherman/yara4ida
+synacktiv/frinet

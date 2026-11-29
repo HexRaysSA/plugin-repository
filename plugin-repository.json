@@ -7509,78 +7509,6 @@
                         },
                         "sha256": "74a8ec048bd512a48ada5a4ab001654617d0c0e2ebcef8e74d5bce7b8adfb63b",
                         "url": "https://codeload.github.com/marcosd4h/DeepExtractIDA/legacy.zip/01b9eda04f85957b7f3daa2cc88a022d05ce80d7"
-                    },
-                    {
-                        "metadata": {
-                            "IDAMetadataDescriptorVersion": 1,
-                            "plugin": {
-                                "authors": [
-                                    {
-                                        "email": "moviedo@gmail.com",
-                                        "name": "Marcos Oviedo"
-                                    }
-                                ],
-                                "categories": [
-                                    "decompilation",
-                                    "vulnerability-research-and-exploit-development",
-                                    "api-scripting-and-automation",
-                                    "malware-analysis",
-                                    "other"
-                                ],
-                                "components": [],
-                                "configTemplates": [],
-                                "dependencies": [],
-                                "description": "A headless IDA Pro plugin that extracts PE binaries into structured SQLite databases and AI-ready C++ source files\u2014capturing metadata, decompiled code, cross-references, vtable hierarchies, and dangerous API calls. DeepExtract powers autonomous vulnerability discovery agents, grounds manual code review in tools like Claude Code and Cursor with clean decompiled exports, and enables enterprise-scale threat hunting across thousands of executables.",
-                                "entryPoint": "main.py",
-                                "idaVersions": ">=9.0,<=9.2",
-                                "keywords": [
-                                    "decompiler",
-                                    "extraction",
-                                    "sqlite",
-                                    "ai",
-                                    "headless",
-                                    "vulnerability-research",
-                                    "binary-analysis",
-                                    "pe-analysis",
-                                    "cross-references",
-                                    "vtable",
-                                    "callgraph",
-                                    "batch-processing",
-                                    "llm",
-                                    "agentic",
-                                    "threat-hunting",
-                                    "code-export",
-                                    "langgraph",
-                                    "mcp",
-                                    "model-context-protocol",
-                                    "cyber-reasoning-system",
-                                    "static-analysis",
-                                    "loop-analysis",
-                                    "vtable-reconstruction",
-                                    "semantic-analysis",
-                                    "data-flow",
-                                    "dotnet",
-                                    "clr-metadata"
-                                ],
-                                "license": "Proprietary",
-                                "logoPath": "images/logo.png",
-                                "maintainers": [],
-                                "name": "DeepExtract",
-                                "platforms": [
-                                    "windows-x86_64"
-                                ],
-                                "pythonDependencies": [],
-                                "requiresPython": null,
-                                "settings": [],
-                                "urls": {
-                                    "homepage": null,
-                                    "repository": "https://github.com/marcosd4h/DeepExtractIDA"
-                                },
-                                "version": "0.0.5"
-                            }
-                        },
-                        "sha256": "0e73b066a76ccd67171a07778b652ddf2ff0f02053bfb1750b53e9d9b1bf4d47",
-                        "url": "https://github.com/marcosd4h/DeepExtractIDA/releases/download/v0.0.5/DeepExtractIDA.zip"
                     }
                 ],
                 "0.0.6": [
@@ -8821,6 +8749,152 @@
                         },
                         "sha256": "76ddbab547af9996c8c76889bc8213e2f0ad836100921b71691b7deedfe8bccc",
                         "url": "https://codeload.github.com/marcosd4h/DeepExtractIDA/legacy.zip/b1ac7d9cb39bfcc5f2f796a01ad0c87c7d39c550"
+                    }
+                ],
+                "0.9.16": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "moviedo@gmail.com",
+                                        "name": "Marcos Oviedo"
+                                    }
+                                ],
+                                "categories": [
+                                    "decompilation",
+                                    "vulnerability-research-and-exploit-development",
+                                    "api-scripting-and-automation",
+                                    "malware-analysis",
+                                    "other"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "A headless IDA Pro plugin that extracts PE binaries into structured SQLite databases and AI-ready C++ source files\u2014capturing metadata, decompiled code, cross-references, vtable hierarchies, and dangerous API calls. DeepExtract powers autonomous vulnerability discovery agents, grounds manual code review in tools like Claude Code and Cursor with clean decompiled exports, and enables enterprise-scale threat hunting across thousands of executables.",
+                                "entryPoint": "main.py",
+                                "idaVersions": ">=9.1,<=9.5",
+                                "keywords": [
+                                    "decompiler",
+                                    "extraction",
+                                    "sqlite",
+                                    "ai",
+                                    "headless",
+                                    "vulnerability-research",
+                                    "binary-analysis",
+                                    "pe-analysis",
+                                    "cross-references",
+                                    "vtable",
+                                    "callgraph",
+                                    "batch-processing",
+                                    "llm",
+                                    "agentic",
+                                    "threat-hunting",
+                                    "code-export",
+                                    "langgraph",
+                                    "mcp",
+                                    "model-context-protocol",
+                                    "cyber-reasoning-system",
+                                    "static-analysis",
+                                    "loop-analysis",
+                                    "vtable-reconstruction",
+                                    "semantic-analysis",
+                                    "data-flow",
+                                    "dotnet",
+                                    "clr-metadata"
+                                ],
+                                "license": "MIT",
+                                "logoPath": "images/logo.png",
+                                "maintainers": [],
+                                "name": "DeepExtract",
+                                "platforms": [
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/marcosd4h/DeepExtractIDA"
+                                },
+                                "version": "0.9.16"
+                            }
+                        },
+                        "sha256": "032bb6d369c1bc51055a62b2fdc55edcc7e674321ef3ab64814f365a937f437a",
+                        "url": "https://codeload.github.com/marcosd4h/DeepExtractIDA/legacy.zip/1d2c7848753728bc594534a309caf1e1a2dfd4c1"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "moviedo@gmail.com",
+                                        "name": "Marcos Oviedo"
+                                    }
+                                ],
+                                "categories": [
+                                    "decompilation",
+                                    "vulnerability-research-and-exploit-development",
+                                    "api-scripting-and-automation",
+                                    "malware-analysis",
+                                    "other"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "A headless IDA Pro plugin that extracts PE binaries into structured SQLite databases and AI-ready C++ source files\u2014capturing metadata, decompiled code, cross-references, vtable hierarchies, and dangerous API calls. DeepExtract powers autonomous vulnerability discovery agents, grounds manual code review in tools like Claude Code and Cursor with clean decompiled exports, and enables enterprise-scale threat hunting across thousands of executables.",
+                                "entryPoint": "main.py",
+                                "idaVersions": ">=9.1,<=9.5",
+                                "keywords": [
+                                    "decompiler",
+                                    "extraction",
+                                    "sqlite",
+                                    "ai",
+                                    "headless",
+                                    "vulnerability-research",
+                                    "binary-analysis",
+                                    "pe-analysis",
+                                    "cross-references",
+                                    "vtable",
+                                    "callgraph",
+                                    "batch-processing",
+                                    "llm",
+                                    "agentic",
+                                    "threat-hunting",
+                                    "code-export",
+                                    "langgraph",
+                                    "mcp",
+                                    "model-context-protocol",
+                                    "cyber-reasoning-system",
+                                    "static-analysis",
+                                    "loop-analysis",
+                                    "vtable-reconstruction",
+                                    "semantic-analysis",
+                                    "data-flow",
+                                    "dotnet",
+                                    "clr-metadata"
+                                ],
+                                "license": "MIT",
+                                "logoPath": "images/logo.png",
+                                "maintainers": [],
+                                "name": "DeepExtract",
+                                "platforms": [
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/marcosd4h/DeepExtractIDA"
+                                },
+                                "version": "0.9.16"
+                            }
+                        },
+                        "sha256": "99e2b1fdb4b885780f079e7ceddf5ace070c8fc01e5d86030ff70ec414e0293e",
+                        "url": "https://github.com/marcosd4h/DeepExtractIDA/releases/download/v0.9.16/DeepExtractIDA.zip"
                     }
                 ],
                 "0.9.8": [
@@ -11816,6 +11890,68 @@
                         },
                         "sha256": "adb3c770478da1a457ea2c620f9affb29d01a2c3c03435228ef6b9cf125ac429",
                         "url": "https://codeload.github.com/ys1231/idafridascript/legacy.zip/796591c4559b35619fc5a7bb9cd9e20a44a06fbe"
+                    }
+                ]
+            }
+        },
+        {
+            "host": "https://github.com/synacktiv/frinet",
+            "name": "Frinet",
+            "versions": {
+                "2.1.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "theo.emeriau@synacktiv.com",
+                                        "name": "Wardenfar"
+                                    }
+                                ],
+                                "categories": [
+                                    "debugging-and-tracing",
+                                    "vulnerability-research-and-exploit-development"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Explore Frida execution traces in IDA: timeline, registers, memory, call tree and search across large traces.",
+                                "entryPoint": "plugin.py",
+                                "idaVersions": ">=9.0",
+                                "keywords": [
+                                    "frida",
+                                    "trace",
+                                    "tenet",
+                                    "time-travel-debugging",
+                                    "reverse-engineering"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "Frinet",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [
+                                    "frinet>=2.1.0,<3"
+                                ],
+                                "requiresPython": ">=3.11",
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/synacktiv/frinet"
+                                },
+                                "version": "2.1.0"
+                            }
+                        },
+                        "sha256": "69921833c22b3ee284744ffc204af0194dcc20420158fb494bedd2a2c8eca72a",
+                        "url": "https://codeload.github.com/synacktiv/frinet/legacy.zip/7ada81fa51595fc4b80fe360ea9d8281234d0c80"
                     }
                 ]
             }
@@ -47740,6 +47876,64 @@
                         },
                         "sha256": "9c15e12ca9e995db7c954f6e14344c592067466400979b269a2b5502d875d9df",
                         "url": "https://codeload.github.com/milankovo/ida-yank-type/legacy.zip/b42f512b817530bbbd4bdd54acc142ad8cded7f0"
+                    }
+                ]
+            }
+        },
+        {
+            "host": "https://github.com/kweatherman/yara4ida",
+            "name": "yara4ida",
+            "versions": {
+                "1.2.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "kweatherman@users.noreply.github.com",
+                                        "name": "kweatherman"
+                                    }
+                                ],
+                                "categories": [
+                                    "debugging-and-tracing",
+                                    "ui-ux-and-visualization",
+                                    "deobfuscation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Scans IDA segments with YARA rules, including bundled Signsrch-derived signatures for cryptography, hashing, and compression.",
+                                "entryPoint": "yara4ida",
+                                "idaVersions": ">=9.4",
+                                "keywords": [
+                                    "yara",
+                                    "yara-rules",
+                                    "signature-scanning",
+                                    "signsrch",
+                                    "cryptography",
+                                    "hashing",
+                                    "compression"
+                                ],
+                                "license": "MIT and GPL 2.0 and BSD 3-Clause",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "yara4ida",
+                                "platforms": [
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/kweatherman/yara4ida"
+                                },
+                                "version": "1.2.0"
+                            }
+                        },
+                        "sha256": "8f2c64c8deb043900934686c524135e031d2df6910e04c5511ca98971e191c1c",
+                        "url": "https://github.com/kweatherman/yara4ida/releases/download/1.2.0/yara4ida_1_2_0.zip"
                     }
                 ]
             }

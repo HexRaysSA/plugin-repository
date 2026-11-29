@@ -1142,3 +1142,6 @@ https://codeload.github.com/AbrahamPaulJ/tensorlens/legacy.zip/a44078484f059ff9f
 https://github.com/AbrahamPaulJ/tensorlens/releases/download/v0.1.1/tensorlens-scan-v0.1.1-Linux.zip
 https://github.com/AbrahamPaulJ/tensorlens/releases/download/v0.1.1/tensorlens-scan-v0.1.1-Windows.zip
 https://github.com/AbrahamPaulJ/tensorlens/releases/download/v0.1.1/tensorlens-scan-v0.1.1-macOS.zip
+
+# Discovered on 2026-11-29 08:39:17
+https://codeload.github.com/kweatherman/yara4ida/legacy.zip/735c8d7e1a4a0acc4d9e38d0b0f33fa54c95ba70
