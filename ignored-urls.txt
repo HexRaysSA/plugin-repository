@@ -1145,3 +1145,9 @@ https://github.com/AbrahamPaulJ/tensorlens/releases/download/v0.1.1/tensorlens-s
 
 # Discovered on 2026-11-29 08:39:17
 https://codeload.github.com/kweatherman/yara4ida/legacy.zip/735c8d7e1a4a0acc4d9e38d0b0f33fa54c95ba70
+
+# Discovered on 2026-11-29 12:37:08
+https://codeload.github.com/AbrahamPaulJ/tensorlens/legacy.zip/e2f5747e89e836f09e4b3bca3571af0c1ede3849
+https://github.com/AbrahamPaulJ/tensorlens/releases/download/v0.1.2/tensorlens-scan-v0.1.2-Linux.zip
+https://github.com/AbrahamPaulJ/tensorlens/releases/download/v0.1.2/tensorlens-scan-v0.1.2-Windows.zip
+https://github.com/AbrahamPaulJ/tensorlens/releases/download/v0.1.2/tensorlens-scan-v0.1.2-macOS.zip
