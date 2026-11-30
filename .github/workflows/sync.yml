@@ -30,6 +30,15 @@ jobs:
         restore-keys: |
           hcli-cache-
 
+    - name: drop cached release lists
+      # hcli keeps the release list of each repository for 24 hours. Delete the lists so that
+      # each sync fetches them again and finds new releases. The cache keeps the downloaded
+      # archives and the code search result.
+      run: |
+          if [ -d .cache/hcli ]; then
+              find .cache/hcli -name releases.json -delete
+          fi
+
     - name: snapshot repo
       # With HCLI_DEBUG set, hcli logs each archive with no valid plugin to stderr. tee keeps a
       # copy of the log for the "update ignored URLs" step. `shell: bash` sets pipefail, so the
