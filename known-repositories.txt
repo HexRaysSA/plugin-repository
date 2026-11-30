@@ -413,3 +413,8 @@ Class-now/ida-hotspots
 # Discovered on 2026-11-29 08:39:17
 kweatherman/yara4ida
 synacktiv/frinet
+
+# Discovered on 2026-11-30 08:43:07
+aplace0927/camleon
+milankovo/insn-override
+milankovo/struct-compare

@@ -1151,3 +1151,8 @@ https://codeload.github.com/AbrahamPaulJ/tensorlens/legacy.zip/e2f5747e89e836f09
 https://github.com/AbrahamPaulJ/tensorlens/releases/download/v0.1.2/tensorlens-scan-v0.1.2-Linux.zip
 https://github.com/AbrahamPaulJ/tensorlens/releases/download/v0.1.2/tensorlens-scan-v0.1.2-Windows.zip
 https://github.com/AbrahamPaulJ/tensorlens/releases/download/v0.1.2/tensorlens-scan-v0.1.2-macOS.zip
+
+# Discovered on 2026-11-30 08:43:07
+https://codeload.github.com/321Proteus/reverb/legacy.zip/5762eb0ba359098d7f96d0723bb30fc551859c77
+https://codeload.github.com/milankovo/struct-compare/legacy.zip/01828591d1dd750efdd843cbef7a1744bf210214
+https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/e0a3a612abcd1f328ba6ca3f08d60d32f7c41f94

@@ -178,8 +178,8 @@
                                 "version": "1.0.0"
                             }
                         },
-                        "sha256": "3693bc0bb58226bb089e9a95efee9b3e0e54c1974ca362f7b557fe58310dac82",
-                        "url": "https://codeload.github.com/milankovo/array-helper/legacy.zip/0f134e1a7d1bb027f21141b5d5cf86bb98f09745"
+                        "sha256": "ffc065df49680922fa9355efb0c1aa83f2fb3ddb4f88940e8b64a85dd47b95a8",
+                        "url": "https://codeload.github.com/milankovo/array-helper/legacy.zip/e578cd59013b4ebae4211579285198e9cb943d29"
                     }
                 ],
                 "1.1.0": [
@@ -230,8 +230,8 @@
                                 "version": "1.1.0"
                             }
                         },
-                        "sha256": "ba0e4d54969e662bc7e7974db24372d8eb631460fbc7e51493efacfd6b35f60f",
-                        "url": "https://codeload.github.com/milankovo/array-helper/legacy.zip/d5932833e399af1bf2b9a39ef1c618c20926a29b"
+                        "sha256": "d8c1454ebcc46b042d4cfbb8d5903dc3a4304539d4ff6b17c59fe5f4dc0a3238",
+                        "url": "https://codeload.github.com/milankovo/array-helper/legacy.zip/945ba41889de70d4d8827d0a2322b8fae02f8528"
                     }
                 ]
             }
@@ -4246,6 +4246,65 @@
                         },
                         "sha256": "b4ac4839138a1df101c266b1fe2fc7e3c7d483334528676eabb98fd9a0ec61b1",
                         "url": "https://codeload.github.com/nightshift-labs-ai/btf2ida/legacy.zip/fa48f5afcee571d19dd278f5ff5ec0893e3be035"
+                    }
+                ]
+            }
+        },
+        {
+            "host": "https://github.com/aplace0927/camleon",
+            "name": "Camleon",
+            "versions": {
+                "0.1.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "",
+                                        "name": "Aplace"
+                                    }
+                                ],
+                                "categories": [
+                                    "decompilation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Makes OCaml 5 native (ocamlopt, x86-64) binaries readable in IDA",
+                                "entryPoint": "camleon_entry.py",
+                                "idaVersions": ">=9.0",
+                                "keywords": [
+                                    "ocaml",
+                                    "ocaml5",
+                                    "ocamlopt",
+                                    "decompiler",
+                                    "x86-64"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "Camleon",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/Aplace0927/Camleon"
+                                },
+                                "version": "0.1.0"
+                            }
+                        },
+                        "sha256": "0e266e9e3490f06ce08e53c32aaf1ed383b075fe5c306c8116c489193790125d",
+                        "url": "https://codeload.github.com/Aplace0927/Camleon/legacy.zip/c0102018058f50d021d30ec54624429402dc4848"
                     }
                 ]
             }
@@ -29689,6 +29748,130 @@
                         "sha256": "2b7b2c6f16920f15566fc20327e75671bcca70606831a570ded28d7a67e60109",
                         "url": "https://github.com/milankovo/ida-search/releases/download/v0.2.2/ida-search-0.2.2.zip"
                     }
+                ],
+                "0.5.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "ida-search@noreply.github.com",
+                                        "name": "Milankovo"
+                                    }
+                                ],
+                                "categories": [
+                                    "api-scripting-and-automation",
+                                    "decompilation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "010 Editor-style type-aware binary and GUID search with five backends: raw bytes, instruction operands, Hex-Rays microcode, ctree AST, and pseudocode text.",
+                                "entryPoint": "ida_search.py",
+                                "idaVersions": ">=9.0",
+                                "keywords": [
+                                    "search",
+                                    "binary search",
+                                    "hex search",
+                                    "GUID",
+                                    "UUID",
+                                    "IPv4",
+                                    "IPv6",
+                                    "MAC",
+                                    "timestamp",
+                                    "Base64",
+                                    "URL encoding",
+                                    "constant search",
+                                    "microcode",
+                                    "ctree",
+                                    "pseudocode",
+                                    "pattern matching"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "ida-search",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/milankovo/ida-search"
+                                },
+                                "version": "0.5.0"
+                            }
+                        },
+                        "sha256": "7112f80447b983add8cafafd5bed445e914248646415753a0bc0c4d74660cb57",
+                        "url": "https://codeload.github.com/milankovo/ida-search/legacy.zip/aee9b9a1708deeaa2139074272e353888c5dcbcf"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "ida-search@noreply.github.com",
+                                        "name": "Milankovo"
+                                    }
+                                ],
+                                "categories": [
+                                    "api-scripting-and-automation",
+                                    "decompilation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "010 Editor-style type-aware binary and GUID search with five backends: raw bytes, instruction operands, Hex-Rays microcode, ctree AST, and pseudocode text.",
+                                "entryPoint": "ida_search.py",
+                                "idaVersions": ">=9.0",
+                                "keywords": [
+                                    "search",
+                                    "binary search",
+                                    "hex search",
+                                    "GUID",
+                                    "UUID",
+                                    "IPv4",
+                                    "IPv6",
+                                    "MAC",
+                                    "timestamp",
+                                    "Base64",
+                                    "URL encoding",
+                                    "constant search",
+                                    "microcode",
+                                    "ctree",
+                                    "pseudocode",
+                                    "pattern matching"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "ida-search",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/milankovo/ida-search"
+                                },
+                                "version": "0.5.0"
+                            }
+                        },
+                        "sha256": "1fa19452b30db4e6ece8ace663a2d02de26659178a3880f9a3df16a75ba2d9cc",
+                        "url": "https://github.com/milankovo/ida-search/releases/download/v0.5.0/ida-search-0.5.0.zip"
+                    }
                 ]
             }
         },
@@ -35427,6 +35610,65 @@
                         },
                         "sha256": "b8f86f74a01ccfaa6fe57bb275b4af1a112a9a788adeea27ea33ced962150e33",
                         "url": "https://codeload.github.com/hasherezade/ida_ifl/legacy.zip/dadfbbb7457ce1e8bd103cf0ab46abe2c15270ce"
+                    }
+                ]
+            }
+        },
+        {
+            "host": "https://github.com/milankovo/insn-override",
+            "name": "insn-override",
+            "versions": {
+                "1.0.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "insn-override@noreply.github.com",
+                                        "name": "Milankovo"
+                                    }
+                                ],
+                                "categories": [
+                                    "deobfuscation",
+                                    "api-scripting-and-automation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Override how a single instruction decodes at the ev_ana_insn level, so an obfuscated jump can read as its real target without patching a byte",
+                                "entryPoint": "insn_override.py",
+                                "idaVersions": ">=9.5",
+                                "keywords": [
+                                    "ev_ana_insn",
+                                    "disassembly",
+                                    "patching",
+                                    "deobfuscation",
+                                    "control-flow",
+                                    "malware"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "insn-override",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/milankovo/insn-override"
+                                },
+                                "version": "1.0.0"
+                            }
+                        },
+                        "sha256": "281805e68140c53999042191d0d9dc3016184a9e33e1c24348dc328376e8a7fc",
+                        "url": "https://codeload.github.com/milankovo/insn-override/legacy.zip/09916a570ad199c347b6edf30d6232e4c8667a44"
                     }
                 ]
             }
@@ -43048,6 +43290,234 @@
             }
         },
         {
+            "host": "https://github.com/321proteus/reverb",
+            "name": "reverb",
+            "versions": {
+                "0.1.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "categories": [
+                                    "file-parsers-and-loaders",
+                                    "malware-analysis",
+                                    "debugging-and-tracing"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "REverb is a Work-In-Progress virtual instrument reverse engineering and debugging toolkit.\nDetection, metadata extraction and host service for VST, VST3, AAX and CLAP plugins",
+                                "entryPoint": "reverb",
+                                "idaVersions": "==9.2",
+                                "keywords": [
+                                    "music",
+                                    "debug",
+                                    "host",
+                                    "metadata"
+                                ],
+                                "license": "GPL-3.0",
+                                "logoPath": "assets/logo.svg",
+                                "maintainers": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "name": "reverb",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/321Proteus/reverb"
+                                },
+                                "version": "0.1.0"
+                            }
+                        },
+                        "sha256": "f510048a6cbb6c3776b2c06343ad4ce2794fba6af16ea57fd686c0a3ccbb7343",
+                        "url": "https://github.com/321Proteus/reverb/releases/download/v0.1.0/reverb-ida9.2.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "categories": [
+                                    "file-parsers-and-loaders",
+                                    "malware-analysis",
+                                    "debugging-and-tracing"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "REverb is a Work-In-Progress virtual instrument reverse engineering and debugging toolkit.\nDetection, metadata extraction and host service for VST, VST3, AAX and CLAP plugins",
+                                "entryPoint": "reverb",
+                                "idaVersions": "==9.3",
+                                "keywords": [
+                                    "music",
+                                    "debug",
+                                    "host",
+                                    "metadata"
+                                ],
+                                "license": "GPL-3.0",
+                                "logoPath": "assets/logo.svg",
+                                "maintainers": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "name": "reverb",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/321Proteus/reverb"
+                                },
+                                "version": "0.1.0"
+                            }
+                        },
+                        "sha256": "029437a6b7a8e8714481afeab5b25012eb5b42565f8e5d08c5ccb25584c7a1e2",
+                        "url": "https://github.com/321Proteus/reverb/releases/download/v0.1.0/reverb-ida9.3.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "categories": [
+                                    "file-parsers-and-loaders",
+                                    "malware-analysis",
+                                    "debugging-and-tracing"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "REverb is a Work-In-Progress virtual instrument reverse engineering and debugging toolkit.\nDetection, metadata extraction and host service for VST, VST3, AAX and CLAP plugins",
+                                "entryPoint": "reverb",
+                                "idaVersions": "==9.4",
+                                "keywords": [
+                                    "music",
+                                    "debug",
+                                    "host",
+                                    "metadata"
+                                ],
+                                "license": "GPL-3.0",
+                                "logoPath": "assets/logo.svg",
+                                "maintainers": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "name": "reverb",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/321Proteus/reverb"
+                                },
+                                "version": "0.1.0"
+                            }
+                        },
+                        "sha256": "61a4f17a2c8811ad6a6b7e53075b4a97b323b39261f7a4fbd0a9e6a2204b1b61",
+                        "url": "https://github.com/321Proteus/reverb/releases/download/v0.1.0/reverb-ida9.4.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "categories": [
+                                    "file-parsers-and-loaders",
+                                    "malware-analysis",
+                                    "debugging-and-tracing"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "REverb is a Work-In-Progress virtual instrument reverse engineering and debugging toolkit.\nDetection, metadata extraction and host service for VST, VST3, AAX and CLAP plugins",
+                                "entryPoint": "reverb",
+                                "idaVersions": "==9.5",
+                                "keywords": [
+                                    "music",
+                                    "debug",
+                                    "host",
+                                    "metadata"
+                                ],
+                                "license": "GPL-3.0",
+                                "logoPath": "assets/logo.svg",
+                                "maintainers": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "name": "reverb",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/321Proteus/reverb"
+                                },
+                                "version": "0.1.0"
+                            }
+                        },
+                        "sha256": "e902714c19e38a3742be403cce8e3b21cbd74f00181330aabe2506b58ae92385",
+                        "url": "https://github.com/321Proteus/reverb/releases/download/v0.1.0/reverb-ida9.5.zip"
+                    }
+                ]
+            }
+        },
+        {
             "host": "https://github.com/0xdea/rhabdomancer",
             "name": "rhabdomancer",
             "versions": {
@@ -44733,6 +45203,117 @@
                         },
                         "sha256": "0a9d9cc4eb520de4f03fb7115220739be5df2c2ec43f90c361a9ba4d5515a9a0",
                         "url": "https://codeload.github.com/mahmoudimus/ida-sigmaker/legacy.zip/4b9d8175131d5d2dc70e099d3e828feeaab0dad2"
+                    }
+                ]
+            }
+        },
+        {
+            "host": "https://github.com/milankovo/struct-compare",
+            "name": "struct-compare",
+            "versions": {
+                "1.0.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "struct-compare@noreply.github.com",
+                                        "name": "Milankovo"
+                                    }
+                                ],
+                                "categories": [
+                                    "ui-ux-and-visualization"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Side-by-side comparison and selective merge of two local-type structures, aligned by field offset.",
+                                "entryPoint": "struct_compare_entry.py",
+                                "idaVersions": ">=9.2",
+                                "keywords": [
+                                    "types",
+                                    "struct",
+                                    "diff",
+                                    "compare",
+                                    "merge"
+                                ],
+                                "license": "MIT",
+                                "logoPath": "logo.png",
+                                "maintainers": [],
+                                "name": "struct-compare",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/milankovo/struct-compare"
+                                },
+                                "version": "1.0.0"
+                            }
+                        },
+                        "sha256": "489a5563f0c65f6f75ec3925108029b9d3262dd7f6e9fdfc5c54f1bae7065320",
+                        "url": "https://codeload.github.com/milankovo/struct-compare/legacy.zip/03751623019bee65529a8f4aaec0a02a1bb90f9b"
+                    }
+                ],
+                "1.2.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "milankovo@users.noreply.github.com",
+                                        "name": "Mil\u00e1nkovo"
+                                    }
+                                ],
+                                "categories": [
+                                    "collaboration-and-productivity",
+                                    "api-scripting-and-automation",
+                                    "ui-ux-and-visualization"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Side-by-side comparison and selective merge of two local-type structures or unions, aligned by field offset.",
+                                "entryPoint": "struct_compare_entry.py",
+                                "idaVersions": ">=9.2",
+                                "keywords": [
+                                    "types",
+                                    "struct",
+                                    "diff",
+                                    "compare",
+                                    "merge",
+                                    "pseudocode"
+                                ],
+                                "license": "MIT",
+                                "logoPath": "logo.png",
+                                "maintainers": [],
+                                "name": "struct-compare",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/milankovo/struct-compare"
+                                },
+                                "version": "1.2.0"
+                            }
+                        },
+                        "sha256": "e0bc7f8f2601d6296940bdcb76a2b5ef01a8ce8d5c734535c66c930c596c45a7",
+                        "url": "https://codeload.github.com/milankovo/struct-compare/legacy.zip/82f2c8b426217918edddd0115548d61566f50986"
                     }
                 ]
             }
