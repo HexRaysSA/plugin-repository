@@ -412,6 +412,9 @@ AbrahamPaulJ/tensorlens
 bgrubbs1/ida-proofmark
 Class-now/ida-hotspots
 
+# Added manually 2026-11-29
+321Proteus/reverb
+
 # Discovered on 2026-11-29 08:39:17
 kweatherman/yara4ida
 synacktiv/frinet
