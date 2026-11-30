@@ -1178,3 +1178,7 @@ https://github.com/RevEngAI/plugin-ida/releases/download/v3.30.0/reveng_ida_plug
 https://github.com/RevEngAI/plugin-ida/releases/download/v3.30.0/reveng_ida_plugin_windows_x86_64_py3.12.zip
 https://github.com/RevEngAI/plugin-ida/releases/download/v3.30.0/reveng_ida_plugin_windows_x86_64_py3.13.zip
 https://github.com/RevEngAI/plugin-ida/releases/download/v3.30.0/reveng_ida_plugin_windows_x86_64_py3.14.zip
+
+# Discovered on 2026-11-30 20:39:11
+https://codeload.github.com/kweatherman/ida2pdb/legacy.zip/ce7adb8160230778095b5e834a1402d0be717d14
+https://github.com/kweatherman/ida2pdb/releases/download/v1.0.1/ida2pdb.zip
