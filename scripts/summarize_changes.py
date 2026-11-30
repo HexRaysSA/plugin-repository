@@ -14,6 +14,7 @@ a summary suitable for commit messages.
 import argparse
 import json
 import sys
+from collections import Counter
 from typing import Dict, List, Optional
 
 try:
@@ -47,14 +48,18 @@ def extract_plugin_info(data: Dict) -> Dict[str, Dict]:
         data: Repository JSON data
 
     Returns:
-        Dictionary mapping plugin names to their info
+        Dictionary mapping plugin names to their info. A name used by
+        more than one plugin also contains the plugin's host.
     """
     plugins = {}
     if not data or "plugins" not in data:
         return plugins
 
+    name_counts = Counter(p["name"] for p in data["plugins"])
     for plugin in data["plugins"]:
         name = plugin["name"]
+        if name_counts[name] > 1:
+            name = f"{name} ({clean_github_url(plugin['host'])})"
         plugins[name] = {
             "host": plugin["host"],
             "versions": set(plugin["versions"].keys())
