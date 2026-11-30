@@ -58,7 +58,6 @@ dead-null/idascope
 deadeert/ews
 dga-mi-ssi/yaco
 elastic/hexforge
-erik-bomboclath/cafexl
 es3n1n/ida-wakatime-py
 eset/delphihelper
 eset/ipyida
@@ -97,7 +96,6 @@ jinmo/idapkg
 jinmo/ifred
 joxeankoret/diaphora
 joydo/d810
-jsacco/driverbuddyrevolutionsida
 junron/auto-enum
 justicerage/gepetto
 kasperskylab/hrtng
@@ -298,9 +296,6 @@ ys1231/idafridascript
 
 # Discovered on 2026-03-24 10:18:48
 joxeankoret/idamagicstrings
-
-# Discovered on 2026-04-12 12:55:19
-o1y/aida
 
 # manually added 2026-04-15
 milankovo/command_palette
