@@ -418,3 +418,4 @@ synacktiv/frinet
 aplace0927/camleon
 milankovo/insn-override
 milankovo/struct-compare
+ccsimplyspolit/ida-smartdiff
