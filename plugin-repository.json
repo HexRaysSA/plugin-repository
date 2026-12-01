@@ -45326,6 +45326,64 @@
             }
         },
         {
+            "host": "https://github.com/ccsimplyspolit/ida-smartdiff",
+            "name": "SmartDiff",
+            "versions": {
+                "1.0.1": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "cc.simply.spolit@gmail.com",
+                                        "name": "Serhii Shunko"
+                                    }
+                                ],
+                                "categories": [
+                                    "collaboration-and-productivity",
+                                    "decompilation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "High-speed C++23 cascade binary differ, automatic DLL update & threshold symbol/type migrator, Hex-Rays microcode deobfuscator, VMPLift CFG bridge, and instant hybrid semantic + RTTI/Schema/offset search for IDA Pro 9.5.",
+                                "entryPoint": "smartdiff",
+                                "idaVersions": ">=9.4,<=10.0",
+                                "keywords": [
+                                    "bindiff",
+                                    "diffing",
+                                    "migration",
+                                    "semantic-search",
+                                    "rtti",
+                                    "schema",
+                                    "deobfuscation",
+                                    "ida95"
+                                ],
+                                "license": "MIT",
+                                "logoPath": "assets/logo.png",
+                                "maintainers": [],
+                                "name": "SmartDiff",
+                                "platforms": [
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/ccsimplyspolit/ida-smartdiff"
+                                },
+                                "version": "1.0.1"
+                            }
+                        },
+                        "sha256": "e6790dfe189abdefb32545eb823a0d88be9dfc9d4bea5d64b0a6c1a975b1a747",
+                        "url": "https://github.com/ccsimplyspolit/ida-smartdiff/releases/download/v1.0.1/smartdiff-1.0.1-windows-x86_64.zip"
+                    }
+                ]
+            }
+        },
+        {
             "host": "https://github.com/milankovo/struct-compare",
             "name": "struct-compare",
             "versions": {
@@ -49267,6 +49325,120 @@
                         },
                         "sha256": "05d2038b15d69de0d1152d2d91dfd277d643780a8261fbd3504e20d35bad15bc",
                         "url": "https://github.com/r0ny123/yarg/releases/download/v1.0.5/yarg-1.0.5.zip"
+                    }
+                ],
+                "1.2.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "39289915+immortalp0ny@users.noreply.github.com",
+                                        "name": "immortalp0ny"
+                                    }
+                                ],
+                                "categories": [
+                                    "malware-analysis",
+                                    "api-scripting-and-automation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Yet another rule generator for Yara",
+                                "entryPoint": "yarg.py",
+                                "idaVersions": ">=9.3",
+                                "keywords": [
+                                    "yara",
+                                    "signature-generation",
+                                    "yara-rules",
+                                    "pattern-matching",
+                                    "reverse-engineering"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "yarg",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [
+                                    "ida-domain==0.6.0",
+                                    "capstone==5.0.9",
+                                    "yara-x==1.25.0"
+                                ],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/r0ny123/yarg"
+                                },
+                                "version": "1.2.0"
+                            }
+                        },
+                        "sha256": "bb762e26ba9ef4af49fd78f36a78e8baff71ef628ed986137610f2e493d830e9",
+                        "url": "https://codeload.github.com/r0ny123/yarg/legacy.zip/05af97b1c470e9553fe8811ce9217dd3bc18dab6"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "39289915+immortalp0ny@users.noreply.github.com",
+                                        "name": "immortalp0ny"
+                                    }
+                                ],
+                                "categories": [
+                                    "malware-analysis",
+                                    "api-scripting-and-automation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Yet another rule generator for Yara",
+                                "entryPoint": "yarg.py",
+                                "idaVersions": ">=9.3",
+                                "keywords": [
+                                    "yara",
+                                    "signature-generation",
+                                    "yara-rules",
+                                    "pattern-matching",
+                                    "reverse-engineering"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "yarg",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [
+                                    "ida-domain==0.6.0",
+                                    "capstone==5.0.9",
+                                    "yara-x==1.25.0"
+                                ],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/r0ny123/yarg"
+                                },
+                                "version": "1.2.0"
+                            }
+                        },
+                        "sha256": "62f3f3d34a692f987bda29cea33bb2b87ab8ed693fdfe9ee5071cf71f2d95e91",
+                        "url": "https://github.com/r0ny123/yarg/releases/download/v1.2.0/yarg-1.2.0.zip"
                     }
                 ]
             }

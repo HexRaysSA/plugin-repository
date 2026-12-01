@@ -1187,3 +1187,6 @@ https://github.com/kweatherman/ida2pdb/releases/download/v1.0.1/ida2pdb.zip
 https://codeload.github.com/ccsimplyspolit/ida-smartdiff/legacy.zip/94704075cbca145879a4147dc4f558e3e6b939d7
 https://codeload.github.com/kweatherman/ida2pdb/legacy.zip/fb08cc661dce52c7ebc84dfea92e48e58886b1d1
 https://github.com/ccsimplyspolit/ida-smartdiff/releases/download/v1.0.0/smartdiff-1.0.0-windows-x86_64.zip
+
+# Discovered on 2026-12-01 12:51:24
+https://codeload.github.com/ccsimplyspolit/ida-smartdiff/legacy.zip/854994405e5d4661710736219bc94ef51b0cab16
