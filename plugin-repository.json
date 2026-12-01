@@ -32616,6 +32616,61 @@
             }
         },
         {
+            "host": "https://github.com/kweatherman/ida2pdb",
+            "name": "ida2pdb",
+            "versions": {
+                "1.0.2": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "kweatherman@users.noreply.github.com",
+                                        "name": "kweatherman"
+                                    }
+                                ],
+                                "categories": [
+                                    "debugging-and-tracing",
+                                    "integration-with-third-parties-interoperability"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Exports IDA function names, code labels, and data symbols to a Windows PDB for use with debuggers.",
+                                "entryPoint": "ida2pdb",
+                                "idaVersions": ">=9.4",
+                                "keywords": [
+                                    "pdb",
+                                    "symbols",
+                                    "windbg",
+                                    "debugging",
+                                    "symbol-store"
+                                ],
+                                "license": "MIT and Apache 2.0",
+                                "logoPath": "res/ida2pdb.png",
+                                "maintainers": [],
+                                "name": "ida2pdb",
+                                "platforms": [
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/kweatherman/ida2pdb"
+                                },
+                                "version": "1.0.2"
+                            }
+                        },
+                        "sha256": "3220783ac333d988619f28d72e8ad3bd888838205750f80fbd464bc7c56eadbc",
+                        "url": "https://github.com/kweatherman/ida2pdb/releases/download/v1.0.2/ida2pdb.zip"
+                    }
+                ]
+            }
+        },
+        {
             "host": "https://github.com/baiguqing/idaproautotheme",
             "name": "IDAAutoTheme",
             "versions": {

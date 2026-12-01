@@ -1182,3 +1182,8 @@ https://github.com/RevEngAI/plugin-ida/releases/download/v3.30.0/reveng_ida_plug
 # Discovered on 2026-11-30 20:39:11
 https://codeload.github.com/kweatherman/ida2pdb/legacy.zip/ce7adb8160230778095b5e834a1402d0be717d14
 https://github.com/kweatherman/ida2pdb/releases/download/v1.0.1/ida2pdb.zip
+
+# Discovered on 2026-12-01 08:48:48
+https://codeload.github.com/ccsimplyspolit/ida-smartdiff/legacy.zip/94704075cbca145879a4147dc4f558e3e6b939d7
+https://codeload.github.com/kweatherman/ida2pdb/legacy.zip/fb08cc661dce52c7ebc84dfea92e48e58886b1d1
+https://github.com/ccsimplyspolit/ida-smartdiff/releases/download/v1.0.0/smartdiff-1.0.0-windows-x86_64.zip
