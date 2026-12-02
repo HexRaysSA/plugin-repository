@@ -37877,6 +37877,356 @@
             }
         },
         {
+            "host": "https://github.com/eeeehex/main-identify",
+            "name": "MainIdentify",
+            "versions": {
+                "0.7.3": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "EEEEhex@noreply.com",
+                                        "name": "EEEEhex"
+                                    }
+                                ],
+                                "categories": [
+                                    "file-parsers-and-loaders"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "A plugin for locating the `main` entry point in C, Go, and Rust programs.",
+                                "entryPoint": "main_identify.py",
+                                "idaVersions": ">=9.1,<=9.5",
+                                "keywords": [
+                                    "reverse-engineering",
+                                    "main"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "MainIdentify",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/EEEEhex/main-identify"
+                                },
+                                "version": "0.7.3"
+                            }
+                        },
+                        "sha256": "1244dd804636fd0022326f3da7c7ffb337d6162850144cfbd8e804eb2002d101",
+                        "url": "https://github.com/EEEEhex/main-identify/releases/download/v0.7.3/main-identify-v0.7.3.zip"
+                    }
+                ],
+                "0.7.4": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "EEEEhex@noreply.com",
+                                        "name": "EEEEhex"
+                                    }
+                                ],
+                                "categories": [
+                                    "file-parsers-and-loaders"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "A plugin for locating the `main` entry point in C, Go, and Rust programs.",
+                                "entryPoint": "main_identify.py",
+                                "idaVersions": ">=9.1,<=9.5",
+                                "keywords": [
+                                    "reverse-engineering",
+                                    "main"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "MainIdentify",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/EEEEhex/main-identify"
+                                },
+                                "version": "0.7.4"
+                            }
+                        },
+                        "sha256": "856dd52f7735da44a95e6d02cc4c6696e043f802d9298e1f50940dca7c073124",
+                        "url": "https://codeload.github.com/EEEEhex/main-identify/legacy.zip/c744f884338171a2917c7254380c8b402ee729e2"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "EEEEhex@noreply.com",
+                                        "name": "EEEEhex"
+                                    }
+                                ],
+                                "categories": [
+                                    "file-parsers-and-loaders"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "A plugin for locating the `main` entry point in C, Go, and Rust programs.",
+                                "entryPoint": "main_identify.py",
+                                "idaVersions": ">=9.1,<=9.5",
+                                "keywords": [
+                                    "reverse-engineering",
+                                    "main"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "MainIdentify",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/EEEEhex/main-identify"
+                                },
+                                "version": "0.7.4"
+                            }
+                        },
+                        "sha256": "028327616d44963c0f58899714c37939023a3aa012d6732d3679a305d1b756b0",
+                        "url": "https://github.com/EEEEhex/main-identify/releases/download/v0.7.4/main-identify-v0.7.4.zip"
+                    }
+                ],
+                "0.7.5": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "EEEEhex@noreply.com",
+                                        "name": "EEEEhex"
+                                    }
+                                ],
+                                "categories": [
+                                    "file-parsers-and-loaders"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "A plugin for locating the `main` entry point in C, Go, and Rust programs.",
+                                "entryPoint": "main_identify.py",
+                                "idaVersions": ">=9.1,<=9.5",
+                                "keywords": [
+                                    "reverse-engineering",
+                                    "main"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "MainIdentify",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/EEEEhex/main-identify"
+                                },
+                                "version": "0.7.5"
+                            }
+                        },
+                        "sha256": "bb36f76ef5eb67f7fcffdf77902f3745c5df00e7fb9973baca120d2fb4609b7b",
+                        "url": "https://codeload.github.com/EEEEhex/main-identify/legacy.zip/b4ac1359fefff4f626b731f5bef34b70df12536d"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "EEEEhex@noreply.com",
+                                        "name": "EEEEhex"
+                                    }
+                                ],
+                                "categories": [
+                                    "file-parsers-and-loaders"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "A plugin for locating the `main` entry point in C, Go, and Rust programs.",
+                                "entryPoint": "main_identify.py",
+                                "idaVersions": ">=9.1,<=9.5",
+                                "keywords": [
+                                    "reverse-engineering",
+                                    "main"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "MainIdentify",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/EEEEhex/main-identify"
+                                },
+                                "version": "0.7.5"
+                            }
+                        },
+                        "sha256": "186951fa5dc361967ac0303ebc9309d6b7234ddb9ed652da3eeb634e141965e8",
+                        "url": "https://github.com/EEEEhex/main-identify/releases/download/v0.7.5/main-identify-v0.7.5.zip"
+                    }
+                ],
+                "0.7.6": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "EEEEhex@noreply.com",
+                                        "name": "EEEEhex"
+                                    }
+                                ],
+                                "categories": [
+                                    "file-parsers-and-loaders"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "A plugin for locating the `main` entry point in C, Go, and Rust programs.",
+                                "entryPoint": "main_identify.py",
+                                "idaVersions": ">=9.1,<=9.5",
+                                "keywords": [
+                                    "reverse-engineering",
+                                    "main"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "MainIdentify",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/EEEEhex/main-identify"
+                                },
+                                "version": "0.7.6"
+                            }
+                        },
+                        "sha256": "8a0f2cecf5d9b5709d75761e055eb03fd47ea34c2732d2c8fa64578264a37597",
+                        "url": "https://codeload.github.com/EEEEhex/main-identify/legacy.zip/02f211bcf2451be6077c695be85e50289fb4298b"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "EEEEhex@noreply.com",
+                                        "name": "EEEEhex"
+                                    }
+                                ],
+                                "categories": [
+                                    "file-parsers-and-loaders"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "A plugin for locating the `main` entry point in C, Go, and Rust programs.",
+                                "entryPoint": "main_identify.py",
+                                "idaVersions": ">=9.1,<=9.5",
+                                "keywords": [
+                                    "reverse-engineering",
+                                    "main"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "MainIdentify",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/EEEEhex/main-identify"
+                                },
+                                "version": "0.7.6"
+                            }
+                        },
+                        "sha256": "b19f6e578926f695c913fd274394908c07010dc23441b71f42bf8d4e3d850a8c",
+                        "url": "https://github.com/EEEEhex/main-identify/releases/download/v0.7.6/main-identify-v0.7.6.zip"
+                    }
+                ]
+            }
+        },
+        {
             "host": "https://github.com/familiary/mcrit-plugin",
             "name": "mcrit-ida",
             "versions": {
@@ -43487,6 +43837,61 @@
                                 "dependencies": [],
                                 "description": "REverb is a Work-In-Progress virtual instrument reverse engineering and debugging toolkit.\nDetection, metadata extraction and host service for VST, VST3, AAX and CLAP plugins",
                                 "entryPoint": "reverb",
+                                "idaVersions": "==9.2",
+                                "keywords": [
+                                    "music",
+                                    "debug",
+                                    "host",
+                                    "metadata"
+                                ],
+                                "license": "GPL-3.0",
+                                "logoPath": "assets/logo.svg",
+                                "maintainers": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "name": "reverb",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/321Proteus/reverb"
+                                },
+                                "version": "0.1.0"
+                            }
+                        },
+                        "sha256": "2c5174781a1dedaf8ccda80ee05baca44c737802138c283c71c347820ee4f9c8",
+                        "url": "https://github.com/321Proteus/reverb/releases/download/v0.2.0/reverb-ida9.2.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "categories": [
+                                    "file-parsers-and-loaders",
+                                    "malware-analysis",
+                                    "debugging-and-tracing"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "REverb is a Work-In-Progress virtual instrument reverse engineering and debugging toolkit.\nDetection, metadata extraction and host service for VST, VST3, AAX and CLAP plugins",
+                                "entryPoint": "reverb",
                                 "idaVersions": "==9.3",
                                 "keywords": [
                                     "music",
@@ -43521,6 +43926,61 @@
                         },
                         "sha256": "029437a6b7a8e8714481afeab5b25012eb5b42565f8e5d08c5ccb25584c7a1e2",
                         "url": "https://github.com/321Proteus/reverb/releases/download/v0.1.0/reverb-ida9.3.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "categories": [
+                                    "file-parsers-and-loaders",
+                                    "malware-analysis",
+                                    "debugging-and-tracing"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "REverb is a Work-In-Progress virtual instrument reverse engineering and debugging toolkit.\nDetection, metadata extraction and host service for VST, VST3, AAX and CLAP plugins",
+                                "entryPoint": "reverb",
+                                "idaVersions": "==9.3",
+                                "keywords": [
+                                    "music",
+                                    "debug",
+                                    "host",
+                                    "metadata"
+                                ],
+                                "license": "GPL-3.0",
+                                "logoPath": "assets/logo.svg",
+                                "maintainers": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "name": "reverb",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/321Proteus/reverb"
+                                },
+                                "version": "0.1.0"
+                            }
+                        },
+                        "sha256": "e8937f1f90ad3c1b8be09f108eac4d9dc788c59161d28e10e7020dd268910c0f",
+                        "url": "https://github.com/321Proteus/reverb/releases/download/v0.2.0/reverb-ida9.3.zip"
                     },
                     {
                         "metadata": {
@@ -43597,6 +44057,61 @@
                                 "dependencies": [],
                                 "description": "REverb is a Work-In-Progress virtual instrument reverse engineering and debugging toolkit.\nDetection, metadata extraction and host service for VST, VST3, AAX and CLAP plugins",
                                 "entryPoint": "reverb",
+                                "idaVersions": "==9.4",
+                                "keywords": [
+                                    "music",
+                                    "debug",
+                                    "host",
+                                    "metadata"
+                                ],
+                                "license": "GPL-3.0",
+                                "logoPath": "assets/logo.svg",
+                                "maintainers": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "name": "reverb",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/321Proteus/reverb"
+                                },
+                                "version": "0.1.0"
+                            }
+                        },
+                        "sha256": "183a23237e6c8dd071e6239084c8d6902168e01ea313e4926e286814b865fc83",
+                        "url": "https://github.com/321Proteus/reverb/releases/download/v0.2.0/reverb-ida9.4.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "categories": [
+                                    "file-parsers-and-loaders",
+                                    "malware-analysis",
+                                    "debugging-and-tracing"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "REverb is a Work-In-Progress virtual instrument reverse engineering and debugging toolkit.\nDetection, metadata extraction and host service for VST, VST3, AAX and CLAP plugins",
+                                "entryPoint": "reverb",
                                 "idaVersions": "==9.5",
                                 "keywords": [
                                     "music",
@@ -43631,6 +44146,61 @@
                         },
                         "sha256": "e902714c19e38a3742be403cce8e3b21cbd74f00181330aabe2506b58ae92385",
                         "url": "https://github.com/321Proteus/reverb/releases/download/v0.1.0/reverb-ida9.5.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "categories": [
+                                    "file-parsers-and-loaders",
+                                    "malware-analysis",
+                                    "debugging-and-tracing"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "REverb is a Work-In-Progress virtual instrument reverse engineering and debugging toolkit.\nDetection, metadata extraction and host service for VST, VST3, AAX and CLAP plugins",
+                                "entryPoint": "reverb",
+                                "idaVersions": "==9.5",
+                                "keywords": [
+                                    "music",
+                                    "debug",
+                                    "host",
+                                    "metadata"
+                                ],
+                                "license": "GPL-3.0",
+                                "logoPath": "assets/logo.svg",
+                                "maintainers": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "name": "reverb",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/321Proteus/reverb"
+                                },
+                                "version": "0.1.0"
+                            }
+                        },
+                        "sha256": "45b70d15ebca2386361062592115bd061c9805167db2fe0c4a2970d553828a81",
+                        "url": "https://github.com/321Proteus/reverb/releases/download/v0.2.0/reverb-ida9.5.zip"
                     }
                 ]
             }

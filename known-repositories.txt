@@ -422,3 +422,6 @@ ccsimplyspolit/ida-smartdiff
 
 # Discovered on 2026-12-01 08:48:48
 kweatherman/ida2pdb
+
+# Discovered on 2026-12-02 12:52:42
+eeeehex/main-identify
