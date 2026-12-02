@@ -49440,6 +49440,120 @@
                         "sha256": "62f3f3d34a692f987bda29cea33bb2b87ab8ed693fdfe9ee5071cf71f2d95e91",
                         "url": "https://github.com/r0ny123/yarg/releases/download/v1.2.0/yarg-1.2.0.zip"
                     }
+                ],
+                "1.2.1": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "39289915+immortalp0ny@users.noreply.github.com",
+                                        "name": "immortalp0ny"
+                                    }
+                                ],
+                                "categories": [
+                                    "malware-analysis",
+                                    "api-scripting-and-automation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Yet another rule generator for Yara",
+                                "entryPoint": "yarg.py",
+                                "idaVersions": ">=9.3",
+                                "keywords": [
+                                    "yara",
+                                    "signature-generation",
+                                    "yara-rules",
+                                    "pattern-matching",
+                                    "reverse-engineering"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "yarg",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [
+                                    "ida-domain==0.6.0",
+                                    "capstone==5.0.9",
+                                    "yara-x==1.25.0"
+                                ],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/r0ny123/yarg"
+                                },
+                                "version": "1.2.1"
+                            }
+                        },
+                        "sha256": "f3c1929315f5808b4df069b113b389ef26fdffa9f7ff34e7154f4911ee9df498",
+                        "url": "https://codeload.github.com/r0ny123/yarg/legacy.zip/442676e04d49eaecd631ff582e38b10ef977a941"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "39289915+immortalp0ny@users.noreply.github.com",
+                                        "name": "immortalp0ny"
+                                    }
+                                ],
+                                "categories": [
+                                    "malware-analysis",
+                                    "api-scripting-and-automation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Yet another rule generator for Yara",
+                                "entryPoint": "yarg.py",
+                                "idaVersions": ">=9.3",
+                                "keywords": [
+                                    "yara",
+                                    "signature-generation",
+                                    "yara-rules",
+                                    "pattern-matching",
+                                    "reverse-engineering"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "yarg",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [
+                                    "ida-domain==0.6.0",
+                                    "capstone==5.0.9",
+                                    "yara-x==1.25.0"
+                                ],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/r0ny123/yarg"
+                                },
+                                "version": "1.2.1"
+                            }
+                        },
+                        "sha256": "1d03a8c6a97b5ba449d36a184d83283a55fc595d010f4e5aac3dd68958789d3d",
+                        "url": "https://github.com/r0ny123/yarg/releases/download/v1.2.1/yarg-1.2.1.zip"
+                    }
                 ]
             }
         },
