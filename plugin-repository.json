@@ -1103,6 +1103,60 @@
                         "sha256": "25b546b67a2ca2b0a7bd2b497cdbfaa3bdf3c2d90f9bf8655653d64925312fa9",
                         "url": "https://codeload.github.com/0xdea/augur/legacy.zip/b26eacec17949f842dae54baf014fce2decbf4e3"
                     }
+                ],
+                "1.2.1": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "raptor@0xdeadbeef.info",
+                                        "name": "Marco Ivaldi"
+                                    }
+                                ],
+                                "categories": [
+                                    "vulnerability-research-and-exploit-development",
+                                    "decompilation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Reverse engineering assistant that extracts strings and related pseudocode from a binary file.",
+                                "entryPoint": "ida-plugin-stub.py",
+                                "idaVersions": "==9.5",
+                                "keywords": [
+                                    "vulnerability-research",
+                                    "static-analysis",
+                                    "security",
+                                    "idalib",
+                                    "rust"
+                                ],
+                                "license": "MIT",
+                                "logoPath": ".img/logo.png",
+                                "maintainers": [],
+                                "name": "augur",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": "https://docs.rs/augur",
+                                    "repository": "https://github.com/0xdea/augur"
+                                },
+                                "version": "1.2.1"
+                            }
+                        },
+                        "sha256": "2f44bf7872319feaccd0b03a449d6d5093498df3fcee5b5a61b07e3bc76ce92a",
+                        "url": "https://codeload.github.com/0xdea/augur/legacy.zip/db9cfd58aba10a29129b1a051f2f3a72006edffc"
+                    }
                 ]
             }
         },
@@ -16132,6 +16186,60 @@
                         },
                         "sha256": "a1702a471dd77c3ab29a328db5acf18d5f5121e7b0760baa9edebd4e012397f4",
                         "url": "https://codeload.github.com/0xdea/haruspex/legacy.zip/b39c1689190f6d3d951f29bb3fa344e208a99719"
+                    }
+                ],
+                "1.2.1": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "raptor@0xdeadbeef.info",
+                                        "name": "Marco Ivaldi"
+                                    }
+                                ],
+                                "categories": [
+                                    "vulnerability-research-and-exploit-development",
+                                    "decompilation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Vulnerability research assistant that extracts pseudocode from the IDA Hex-Rays decompiler.",
+                                "entryPoint": "ida-plugin-stub.py",
+                                "idaVersions": "==9.5",
+                                "keywords": [
+                                    "vulnerability-research",
+                                    "static-analysis",
+                                    "security",
+                                    "idalib",
+                                    "rust"
+                                ],
+                                "license": "MIT",
+                                "logoPath": ".img/logo.png",
+                                "maintainers": [],
+                                "name": "haruspex",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": "https://docs.rs/haruspex",
+                                    "repository": "https://github.com/0xdea/haruspex"
+                                },
+                                "version": "1.2.1"
+                            }
+                        },
+                        "sha256": "d9064b567506442f8a0f8af4ed73e41c75f40379ed653622316dd3dea43eb4da",
+                        "url": "https://codeload.github.com/0xdea/haruspex/legacy.zip/a5a79be3e6e2aef18fd74221f7077f692b725442"
                     }
                 ]
             }
@@ -45153,6 +45261,59 @@
                         },
                         "sha256": "0b67cd03651d74c465d9a0a321726d874e3e4add69dec50d922f3d508a4adbb2",
                         "url": "https://codeload.github.com/0xdea/rhabdomancer/legacy.zip/50c9d0c223d3e0f5d174d2bdce69ed5eb8e98991"
+                    }
+                ],
+                "1.2.1": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "raptor@0xdeadbeef.info",
+                                        "name": "Marco Ivaldi"
+                                    }
+                                ],
+                                "categories": [
+                                    "vulnerability-research-and-exploit-development"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Vulnerability research assistant that locates calls to potentially insecure API functions in a binary file.",
+                                "entryPoint": "ida-plugin-stub.py",
+                                "idaVersions": "==9.5",
+                                "keywords": [
+                                    "vulnerability-research",
+                                    "static-analysis",
+                                    "security",
+                                    "idalib",
+                                    "rust"
+                                ],
+                                "license": "MIT",
+                                "logoPath": ".img/logo.png",
+                                "maintainers": [],
+                                "name": "rhabdomancer",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": "https://docs.rs/rhabdomancer",
+                                    "repository": "https://github.com/0xdea/rhabdomancer"
+                                },
+                                "version": "1.2.1"
+                            }
+                        },
+                        "sha256": "534fa46e34aa17aefcb745ae2cd506a7e842447b6b85f66137c1e80bfb5d8e00",
+                        "url": "https://codeload.github.com/0xdea/rhabdomancer/legacy.zip/d80bed856134d2da78e950296929a56733be5c83"
                     }
                 ]
             }
