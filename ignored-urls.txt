@@ -1197,3 +1197,6 @@ https://codeload.github.com/EEEEhex/main-identify/legacy.zip/f72760aa004b306615e
 
 # Discovered on 2026-12-03 01:08:56
 https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/a5c081b1f5589a0e729f2c5e067d7128470d4046
+
+# Discovered on 2026-12-03 12:52:38
+https://codeload.github.com/acheron2302/doki-ida/legacy.zip/05ceecd36c9cfad216bcabc44119c2dc6e0f807c

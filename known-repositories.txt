@@ -425,3 +425,6 @@ kweatherman/ida2pdb
 
 # Discovered on 2026-12-02 12:52:42
 eeeehex/main-identify
+
+# Discovered on 2026-12-03 12:52:38
+acheron2302/doki-ida
