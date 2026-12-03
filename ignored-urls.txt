@@ -1194,3 +1194,6 @@ https://codeload.github.com/ccsimplyspolit/ida-smartdiff/legacy.zip/854994405e5d
 # Discovered on 2026-12-02 12:52:42
 https://codeload.github.com/321Proteus/reverb/legacy.zip/8ad9c025be51b6f1f728e93960200ed291ca1213
 https://codeload.github.com/EEEEhex/main-identify/legacy.zip/f72760aa004b306615e142b545e8be54dc7d4ee6
+
+# Discovered on 2026-12-03 01:08:56
+https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/a5c081b1f5589a0e729f2c5e067d7128470d4046
