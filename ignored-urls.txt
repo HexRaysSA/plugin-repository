@@ -1200,3 +1200,7 @@ https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/a5c081b1f5589a0e729
 
 # Discovered on 2026-12-03 12:52:38
 https://codeload.github.com/acheron2302/doki-ida/legacy.zip/05ceecd36c9cfad216bcabc44119c2dc6e0f807c
+
+# Discovered on 2026-12-03 20:44:37
+https://codeload.github.com/acheron2302/doki-ida/legacy.zip/2bdca8c4afd1432d23b30c08662c904721b89653
+https://github.com/EitaPreulaJhol/ida_mcp/releases/download/v0.4.2/ida-mcp-legacy-0.4.2.zip
