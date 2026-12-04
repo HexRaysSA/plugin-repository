@@ -23259,60 +23259,6 @@
             "host": "https://github.com/hexrayssa/ida-mcp",
             "name": "ida-mcp",
             "versions": {
-                "2026.915.1": [
-                    {
-                        "metadata": {
-                            "IDAMetadataDescriptorVersion": 1,
-                            "plugin": {
-                                "authors": [
-                                    {
-                                        "email": "support@hex-rays.com",
-                                        "name": "Hex-Rays SA"
-                                    }
-                                ],
-                                "categories": [
-                                    "api-scripting-and-automation"
-                                ],
-                                "components": [],
-                                "configTemplates": [],
-                                "dependencies": [],
-                                "description": "Expose IDA GUI databases through IDA Nexus for the official IDA MCP server.",
-                                "entryPoint": "ida_mcp_plugin.py",
-                                "idaVersions": ">=9.4,<=9.5",
-                                "keywords": [
-                                    "python",
-                                    "automation",
-                                    "mcp",
-                                    "ai"
-                                ],
-                                "license": "MIT",
-                                "logoPath": null,
-                                "maintainers": [],
-                                "name": "ida-mcp",
-                                "platforms": [
-                                    "linux-aarch64",
-                                    "linux-x86_64",
-                                    "macos-aarch64",
-                                    "macos-x86_64",
-                                    "windows-aarch64",
-                                    "windows-x86_64"
-                                ],
-                                "pythonDependencies": [
-                                    "ida-nexus>=0.11.1"
-                                ],
-                                "requiresPython": null,
-                                "settings": [],
-                                "urls": {
-                                    "homepage": null,
-                                    "repository": "https://github.com/HexRaysSA/ida-mcp"
-                                },
-                                "version": "2026.915.1"
-                            }
-                        },
-                        "sha256": "e5106b8b9b26cc77e17b50df9f9ab2c1a2e758e4fc357a3fcfb7eef501c93a52",
-                        "url": "https://codeload.github.com/HexRaysSA/ida-mcp/legacy.zip/3c84505f928434311eebc5c94d8becaa09f2b805"
-                    }
-                ],
                 "2026.915.2": [
                     {
                         "metadata": {
@@ -24013,58 +23959,6 @@
                         },
                         "sha256": "b91f888e71559848999971ba731780ae1a7b429fc5e7162f41786cf9c9b2ec2b",
                         "url": "https://codeload.github.com/HexRaysSA/ida-mcp/legacy.zip/5d7a046b5adc9b290bf26209395e4cee136e5008"
-                    },
-                    {
-                        "metadata": {
-                            "IDAMetadataDescriptorVersion": 1,
-                            "plugin": {
-                                "authors": [
-                                    {
-                                        "email": "support@hex-rays.com",
-                                        "name": "Hex-Rays SA"
-                                    }
-                                ],
-                                "categories": [
-                                    "api-scripting-and-automation"
-                                ],
-                                "components": [],
-                                "configTemplates": [],
-                                "dependencies": [],
-                                "description": "Expose IDA GUI databases through IDA Nexus for the official IDA MCP server.",
-                                "entryPoint": "ida_mcp_plugin.py",
-                                "idaVersions": ">=9.4",
-                                "keywords": [
-                                    "python",
-                                    "automation",
-                                    "mcp",
-                                    "ai"
-                                ],
-                                "license": "MIT",
-                                "logoPath": null,
-                                "maintainers": [],
-                                "name": "ida-mcp",
-                                "platforms": [
-                                    "linux-aarch64",
-                                    "linux-x86_64",
-                                    "macos-aarch64",
-                                    "macos-x86_64",
-                                    "windows-aarch64",
-                                    "windows-x86_64"
-                                ],
-                                "pythonDependencies": [
-                                    "ida-nexus>=0.13.0"
-                                ],
-                                "requiresPython": ">=3.11",
-                                "settings": [],
-                                "urls": {
-                                    "homepage": null,
-                                    "repository": "https://github.com/HexRaysSA/ida-mcp"
-                                },
-                                "version": "20260924.0.2"
-                            }
-                        },
-                        "sha256": "2da42388d95755efba2288e235c359873e26a13a619f3d879f8a195c1cb76790",
-                        "url": "https://github.com/HexRaysSA/ida-mcp/releases/download/v20260924.0.2/ida-mcp-plugin-20260924.0.2.zip"
                     }
                 ],
                 "20260924.0.3": [
@@ -25127,6 +25021,112 @@
                         },
                         "sha256": "92a52aa13a69391aae7cb9a75e137fe80869f711a667c0ffed156e6fa72229b0",
                         "url": "https://github.com/HexRaysSA/ida-mcp/releases/download/v20261028.0.3/ida-mcp-plugin-20261028.0.3.zip"
+                    }
+                ],
+                "20261204.0.1": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "support@hex-rays.com",
+                                        "name": "Hex-Rays SA"
+                                    }
+                                ],
+                                "categories": [
+                                    "api-scripting-and-automation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Expose IDA GUI databases through IDA Nexus for the official IDA MCP server.",
+                                "entryPoint": "ida_mcp_plugin.py",
+                                "idaVersions": ">=9.4",
+                                "keywords": [
+                                    "python",
+                                    "automation",
+                                    "mcp",
+                                    "ai"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "ida-mcp",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [
+                                    "ida-nexus>=0.14.3"
+                                ],
+                                "requiresPython": ">=3.11",
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/HexRaysSA/ida-mcp"
+                                },
+                                "version": "20261204.0.1"
+                            }
+                        },
+                        "sha256": "4080c45c0255690ae2b7a3589b4a17795020673333dec0b3661608cbbef288a4",
+                        "url": "https://codeload.github.com/HexRaysSA/ida-mcp/legacy.zip/44a412a36369e08b2b1a5c2ea93616aab03ddcbf"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "support@hex-rays.com",
+                                        "name": "Hex-Rays SA"
+                                    }
+                                ],
+                                "categories": [
+                                    "api-scripting-and-automation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Expose IDA GUI databases through IDA Nexus for the official IDA MCP server.",
+                                "entryPoint": "ida_mcp_plugin.py",
+                                "idaVersions": ">=9.4",
+                                "keywords": [
+                                    "python",
+                                    "automation",
+                                    "mcp",
+                                    "ai"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "ida-mcp",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [
+                                    "ida-nexus>=0.14.3"
+                                ],
+                                "requiresPython": ">=3.11",
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/HexRaysSA/ida-mcp"
+                                },
+                                "version": "20261204.0.1"
+                            }
+                        },
+                        "sha256": "7d42d32ea85b4fcc5f9e09b8b1f98ad181940ce16a49632507c4ceb7713ff46f",
+                        "url": "https://github.com/HexRaysSA/ida-mcp/releases/download/v20261204.0.1/ida-mcp-plugin-20261204.0.1.zip"
                     }
                 ]
             }
@@ -27768,58 +27768,6 @@
                         },
                         "sha256": "65a41f6cc5690983693f87d34548122ad304512ff368dbd74f155013847575c2",
                         "url": "https://codeload.github.com/HexRaysSA/ida-nexus/legacy.zip/0476afb76dbcfb1a9e87f2a563639a5fbd80a27e"
-                    },
-                    {
-                        "metadata": {
-                            "IDAMetadataDescriptorVersion": 1,
-                            "plugin": {
-                                "authors": [
-                                    {
-                                        "email": "support@hex-rays.com",
-                                        "name": "Hex-Rays SA"
-                                    }
-                                ],
-                                "categories": [
-                                    "api-scripting-and-automation"
-                                ],
-                                "components": [],
-                                "configTemplates": [],
-                                "dependencies": [],
-                                "description": "Authenticated local Python execution for IDA GUI and command-line idalib sessions.",
-                                "entryPoint": "ida_nexus_plugin.py",
-                                "idaVersions": ">=9.4",
-                                "keywords": [
-                                    "python",
-                                    "automation",
-                                    "idalib",
-                                    "ai"
-                                ],
-                                "license": "MIT",
-                                "logoPath": null,
-                                "maintainers": [],
-                                "name": "ida-nexus",
-                                "platforms": [
-                                    "linux-aarch64",
-                                    "linux-x86_64",
-                                    "macos-aarch64",
-                                    "macos-x86_64",
-                                    "windows-aarch64",
-                                    "windows-x86_64"
-                                ],
-                                "pythonDependencies": [
-                                    "ida-nexus==0.12.1"
-                                ],
-                                "requiresPython": null,
-                                "settings": [],
-                                "urls": {
-                                    "homepage": null,
-                                    "repository": "https://github.com/HexRaysSA/ida-nexus"
-                                },
-                                "version": "0.12.1"
-                            }
-                        },
-                        "sha256": "8634d2a6732190f2d12057c7b3dbbc3ebcb3e70c25ae2e2939d7ffb7cc65e4e4",
-                        "url": "https://github.com/HexRaysSA/ida-nexus/releases/download/v0.12.1/ida-nexus-plugin-0.12.1.zip"
                     }
                 ],
                 "0.12.2": [
@@ -28776,7 +28724,7 @@
                         "url": "https://github.com/HexRaysSA/ida-nexus/releases/download/v0.14.2/ida-nexus-plugin-0.14.2.zip"
                     }
                 ],
-                "0.9.1": [
+                "0.14.3": [
                     {
                         "metadata": {
                             "IDAMetadataDescriptorVersion": 1,
@@ -28795,7 +28743,7 @@
                                 "dependencies": [],
                                 "description": "Authenticated local Python execution for IDA GUI and command-line idalib sessions.",
                                 "entryPoint": "ida_nexus_plugin.py",
-                                "idaVersions": ">=9.4,<=10.0,!=9.5",
+                                "idaVersions": ">=9.4",
                                 "keywords": [
                                     "python",
                                     "automation",
@@ -28815,7 +28763,7 @@
                                     "windows-x86_64"
                                 ],
                                 "pythonDependencies": [
-                                    "ida-nexus==0.9.1"
+                                    "ida-nexus==0.14.3"
                                 ],
                                 "requiresPython": null,
                                 "settings": [],
@@ -28823,11 +28771,63 @@
                                     "homepage": null,
                                     "repository": "https://github.com/HexRaysSA/ida-nexus"
                                 },
-                                "version": "0.9.1"
+                                "version": "0.14.3"
                             }
                         },
-                        "sha256": "bbbce546b5dca687b192010a0ecfc98e1a7986af253091a754dd84c2553df4bd",
-                        "url": "https://codeload.github.com/HexRaysSA/ida-nexus/legacy.zip/abac0b389fe280e66f17f74a17708ee38dc0bb0a"
+                        "sha256": "66df61e8cdbfc7eb743a9e0b6654d44bbaee5c5295663a485d62682011b4e561",
+                        "url": "https://codeload.github.com/HexRaysSA/ida-nexus/legacy.zip/7dee0f351410392f3da44be7aba8888b0c2c71af"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "support@hex-rays.com",
+                                        "name": "Hex-Rays SA"
+                                    }
+                                ],
+                                "categories": [
+                                    "api-scripting-and-automation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Authenticated local Python execution for IDA GUI and command-line idalib sessions.",
+                                "entryPoint": "ida_nexus_plugin.py",
+                                "idaVersions": ">=9.4",
+                                "keywords": [
+                                    "python",
+                                    "automation",
+                                    "idalib",
+                                    "ai"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "ida-nexus",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [
+                                    "ida-nexus==0.14.3"
+                                ],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/HexRaysSA/ida-nexus"
+                                },
+                                "version": "0.14.3"
+                            }
+                        },
+                        "sha256": "cd920262704f5a38dd2904b11ff4d7be13b45febf15837c97c62acb289a3d1f8",
+                        "url": "https://github.com/HexRaysSA/ida-nexus/releases/download/v0.14.3/ida-nexus-plugin-0.14.3.zip"
                     }
                 ]
             }
@@ -38859,6 +38859,104 @@
                         },
                         "sha256": "b19f6e578926f695c913fd274394908c07010dc23441b71f42bf8d4e3d850a8c",
                         "url": "https://github.com/EEEEhex/main-identify/releases/download/v0.7.6/main-identify-v0.7.6.zip"
+                    }
+                ],
+                "0.8.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "EEEEhex@noreply.com",
+                                        "name": "EEEEhex"
+                                    }
+                                ],
+                                "categories": [
+                                    "file-parsers-and-loaders"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "A plugin for locating the `main` entry point in C, Go, and Rust programs.",
+                                "entryPoint": "main_identify.py",
+                                "idaVersions": ">=9.1,<=9.5",
+                                "keywords": [
+                                    "reverse-engineering",
+                                    "main"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "MainIdentify",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/EEEEhex/main-identify"
+                                },
+                                "version": "0.8.0"
+                            }
+                        },
+                        "sha256": "30112e4e4ad1583381f6773af48aa93743d881bf05949fb99e4a600dd95a00f7",
+                        "url": "https://codeload.github.com/EEEEhex/main-identify/legacy.zip/aa9f229b06773cea2c81eb1aefab466101ba4ffb"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "EEEEhex@noreply.com",
+                                        "name": "EEEEhex"
+                                    }
+                                ],
+                                "categories": [
+                                    "file-parsers-and-loaders"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "A plugin for locating the `main` entry point in C, Go, and Rust programs.",
+                                "entryPoint": "main_identify.py",
+                                "idaVersions": ">=9.1,<=9.5",
+                                "keywords": [
+                                    "reverse-engineering",
+                                    "main"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "MainIdentify",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/EEEEhex/main-identify"
+                                },
+                                "version": "0.8.0"
+                            }
+                        },
+                        "sha256": "68762cd7d5cb39e8fe40a862f63060f45b740016123302b9c72a868077d5f9f3",
+                        "url": "https://github.com/EEEEhex/main-identify/releases/download/v0.8.0/main-identify-v0.8.0.zip"
                     }
                 ]
             }
