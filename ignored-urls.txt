@@ -1204,3 +1204,6 @@ https://codeload.github.com/acheron2302/doki-ida/legacy.zip/05ceecd36c9cfad216bc
 # Discovered on 2026-12-03 20:44:37
 https://codeload.github.com/acheron2302/doki-ida/legacy.zip/2bdca8c4afd1432d23b30c08662c904721b89653
 https://github.com/EitaPreulaJhol/ida_mcp/releases/download/v0.4.2/ida-mcp-legacy-0.4.2.zip
+
+# Discovered on 2026-12-04 12:42:51
+https://codeload.github.com/321Proteus/reverb/legacy.zip/3c085ef507404ed9f01db375d57134b01ef97770

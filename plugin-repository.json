@@ -4360,6 +4360,59 @@
                         "sha256": "0e266e9e3490f06ce08e53c32aaf1ed383b075fe5c306c8116c489193790125d",
                         "url": "https://codeload.github.com/Aplace0927/Camleon/legacy.zip/c0102018058f50d021d30ec54624429402dc4848"
                     }
+                ],
+                "0.1.1": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "",
+                                        "name": "Aplace"
+                                    }
+                                ],
+                                "categories": [
+                                    "decompilation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Makes OCaml 5 native (ocamlopt, x86-64) binaries readable in IDA",
+                                "entryPoint": "camleon_entry.py",
+                                "idaVersions": ">=9.0",
+                                "keywords": [
+                                    "ocaml",
+                                    "ocaml5",
+                                    "ocamlopt",
+                                    "decompiler",
+                                    "x86-64"
+                                ],
+                                "license": "MIT",
+                                "logoPath": "assets/logo-light.svg",
+                                "maintainers": [],
+                                "name": "Camleon",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/Aplace0927/Camleon"
+                                },
+                                "version": "0.1.1"
+                            }
+                        },
+                        "sha256": "17e19b8b68ff5614d82e6828b3f7f7b5da8940a6af25312b044e21a456390359",
+                        "url": "https://codeload.github.com/Aplace0927/Camleon/legacy.zip/18c5a6d8690995bd2b4da5507f077d16e78e42ba"
+                    }
                 ]
             }
         },
@@ -44785,6 +44838,228 @@
                         },
                         "sha256": "45b70d15ebca2386361062592115bd061c9805167db2fe0c4a2970d553828a81",
                         "url": "https://github.com/321Proteus/reverb/releases/download/v0.2.0/reverb-ida9.5.zip"
+                    }
+                ],
+                "0.3.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "categories": [
+                                    "file-parsers-and-loaders",
+                                    "malware-analysis",
+                                    "debugging-and-tracing"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "REverb is a Work-In-Progress virtual instrument reverse engineering and debugging toolkit.\nDetection, metadata extraction and host service for VST, VST3, AAX and CLAP plugins",
+                                "entryPoint": "reverb",
+                                "idaVersions": "==9.2",
+                                "keywords": [
+                                    "music",
+                                    "debug",
+                                    "host",
+                                    "metadata"
+                                ],
+                                "license": "GPL-3.0",
+                                "logoPath": "assets/logo.svg",
+                                "maintainers": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "name": "reverb",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/321Proteus/reverb"
+                                },
+                                "version": "0.3.0"
+                            }
+                        },
+                        "sha256": "835dabe58a5c30a8f26ec045408e170f76221b5f55ef396148ac79b5eb41acf7",
+                        "url": "https://github.com/321Proteus/reverb/releases/download/v0.3.0/reverb-ida9.2.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "categories": [
+                                    "file-parsers-and-loaders",
+                                    "malware-analysis",
+                                    "debugging-and-tracing"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "REverb is a Work-In-Progress virtual instrument reverse engineering and debugging toolkit.\nDetection, metadata extraction and host service for VST, VST3, AAX and CLAP plugins",
+                                "entryPoint": "reverb",
+                                "idaVersions": "==9.3",
+                                "keywords": [
+                                    "music",
+                                    "debug",
+                                    "host",
+                                    "metadata"
+                                ],
+                                "license": "GPL-3.0",
+                                "logoPath": "assets/logo.svg",
+                                "maintainers": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "name": "reverb",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/321Proteus/reverb"
+                                },
+                                "version": "0.3.0"
+                            }
+                        },
+                        "sha256": "410e78024664faeccb7794028cd4db888855e1c0f4deabbc31f341c9f0fca668",
+                        "url": "https://github.com/321Proteus/reverb/releases/download/v0.3.0/reverb-ida9.3.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "categories": [
+                                    "file-parsers-and-loaders",
+                                    "malware-analysis",
+                                    "debugging-and-tracing"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "REverb is a Work-In-Progress virtual instrument reverse engineering and debugging toolkit.\nDetection, metadata extraction and host service for VST, VST3, AAX and CLAP plugins",
+                                "entryPoint": "reverb",
+                                "idaVersions": "==9.4",
+                                "keywords": [
+                                    "music",
+                                    "debug",
+                                    "host",
+                                    "metadata"
+                                ],
+                                "license": "GPL-3.0",
+                                "logoPath": "assets/logo.svg",
+                                "maintainers": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "name": "reverb",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/321Proteus/reverb"
+                                },
+                                "version": "0.3.0"
+                            }
+                        },
+                        "sha256": "9cbf035f2395b6ae0606d150e772900ddc090c8654cc67897c9fb9e475a4425e",
+                        "url": "https://github.com/321Proteus/reverb/releases/download/v0.3.0/reverb-ida9.4.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "categories": [
+                                    "file-parsers-and-loaders",
+                                    "malware-analysis",
+                                    "debugging-and-tracing"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "REverb is a Work-In-Progress virtual instrument reverse engineering and debugging toolkit.\nDetection, metadata extraction and host service for VST, VST3, AAX and CLAP plugins",
+                                "entryPoint": "reverb",
+                                "idaVersions": "==9.5",
+                                "keywords": [
+                                    "music",
+                                    "debug",
+                                    "host",
+                                    "metadata"
+                                ],
+                                "license": "GPL-3.0",
+                                "logoPath": "assets/logo.svg",
+                                "maintainers": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "name": "reverb",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/321Proteus/reverb"
+                                },
+                                "version": "0.3.0"
+                            }
+                        },
+                        "sha256": "44cb517251575df66c9e0289a941b636b4209f919fe908d42a7972e3cf335e05",
+                        "url": "https://github.com/321Proteus/reverb/releases/download/v0.3.0/reverb-ida9.5.zip"
                     }
                 ]
             }
