@@ -38708,6 +38708,102 @@
                                 "version": "0.7.6"
                             }
                         },
+                        "sha256": "b7836e9b83f51230ae82c31c441fdeff3d6785b980bb33013a3be45d5cb8c802",
+                        "url": "https://codeload.github.com/EEEEhex/main-identify/legacy.zip/6aba9bb072ff3f0f8b076c7559b62b66ca9cc6ff"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "EEEEhex@noreply.com",
+                                        "name": "EEEEhex"
+                                    }
+                                ],
+                                "categories": [
+                                    "file-parsers-and-loaders"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "A plugin for locating the `main` entry point in C, Go, and Rust programs.",
+                                "entryPoint": "main_identify.py",
+                                "idaVersions": ">=9.1,<=9.5",
+                                "keywords": [
+                                    "reverse-engineering",
+                                    "main"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "MainIdentify",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/EEEEhex/main-identify"
+                                },
+                                "version": "0.7.6"
+                            }
+                        },
+                        "sha256": "e288c9f8fbdcbfe022eb8bfb9e94ac20e3738a05030468cd17d62d5316ab0702",
+                        "url": "https://github.com/EEEEhex/main-identify/releases/download/v0.7.6-1/main-identify-v0.7.6-1.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "EEEEhex@noreply.com",
+                                        "name": "EEEEhex"
+                                    }
+                                ],
+                                "categories": [
+                                    "file-parsers-and-loaders"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "A plugin for locating the `main` entry point in C, Go, and Rust programs.",
+                                "entryPoint": "main_identify.py",
+                                "idaVersions": ">=9.1,<=9.5",
+                                "keywords": [
+                                    "reverse-engineering",
+                                    "main"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "MainIdentify",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/EEEEhex/main-identify"
+                                },
+                                "version": "0.7.6"
+                            }
+                        },
                         "sha256": "b19f6e578926f695c913fd274394908c07010dc23441b71f42bf8d4e3d850a8c",
                         "url": "https://github.com/EEEEhex/main-identify/releases/download/v0.7.6/main-identify-v0.7.6.zip"
                     }
