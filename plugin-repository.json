@@ -7288,6 +7288,68 @@
             }
         },
         {
+            "host": "https://github.com/w00tzenheimer/d810-ng",
+            "name": "d810-ng",
+            "versions": {
+                "0.6.7": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "w00tzenheimer@gmail.com",
+                                        "name": "w00tzenheimer"
+                                    },
+                                    {
+                                        "email": "mabdelkader@gmail.com",
+                                        "name": "Mahmoud Abdelkader"
+                                    },
+                                    {
+                                        "email": "boris.batteux@eshard.com",
+                                        "name": "Boris Batteux"
+                                    }
+                                ],
+                                "categories": [
+                                    "decompilation",
+                                    "debugging-and-tracing"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "D810-ng (Next Generation) is an updated, tested, refactored, and optimized IDA Pro plugin that serves as a framework and deobfuscation harness used to deobfuscate code at decompilation time by modifying IDA Pro microcode.",
+                                "entryPoint": "src/d810ng.py",
+                                "idaVersions": ">=9.0",
+                                "keywords": [],
+                                "license": null,
+                                "logoPath": "resources/d810ng-logo.png",
+                                "maintainers": [],
+                                "name": "d810-ng",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/w00tzenheimer/d810-ng"
+                                },
+                                "version": "0.6.7"
+                            }
+                        },
+                        "sha256": "fb1ef8b3e08593cb9ed3c4b8f23b30d0c67606f21963f4858eaa5ca19d113c76",
+                        "url": "https://codeload.github.com/w00tzenheimer/d810-ng/legacy.zip/b357aa35aa42d1e1da9c58471c2a66ec12889818"
+                    }
+                ]
+            }
+        },
+        {
             "host": "https://github.com/hexrayssa/ida-dbimporter",
             "name": "DBImporter",
             "versions": {

@@ -1207,3 +1207,15 @@ https://github.com/EitaPreulaJhol/ida_mcp/releases/download/v0.4.2/ida-mcp-legac
 
 # Discovered on 2026-12-04 12:42:51
 https://codeload.github.com/321Proteus/reverb/legacy.zip/3c085ef507404ed9f01db375d57134b01ef97770
+
+# Discovered on 2026-12-04 20:41:01
+https://codeload.github.com/Pistonight/catppuccin-ida/legacy.zip/563f6de106007caa0092b9fc6bd56b647120193b
+https://codeload.github.com/Pistonight/catppuccin-ida/legacy.zip/58bc28754e1529e8a56aa2eedfe4511366a15af7
+https://codeload.github.com/Pistonight/catppuccin-ida/legacy.zip/7bd7d2ad100fb1d77859d43251962c28ed2b2a54
+https://codeload.github.com/Pistonight/catppuccin-ida/legacy.zip/c84f7ec1c5cca46f361bb46d4417a909f2e0b008
+https://codeload.github.com/Pistonight/catppuccin-ida/legacy.zip/f42932186eba4fc2bbb06c842d28e881a5fa85a3
+https://github.com/Pistonight/catppuccin-ida/releases/download/v0.1.0/catppuccin-ida.zip
+https://github.com/Pistonight/catppuccin-ida/releases/download/v0.2.0/catppuccin-ida.zip
+https://github.com/Pistonight/catppuccin-ida/releases/download/v0.2.1/catppuccin-ida.zip
+https://github.com/Pistonight/catppuccin-ida/releases/download/v0.2.2/catppuccin-ida.zip
+https://github.com/Pistonight/catppuccin-ida/releases/download/v0.3.0/catppuccin-ida-v0.3.0.zip
