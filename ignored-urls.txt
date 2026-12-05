@@ -1219,3 +1219,6 @@ https://github.com/Pistonight/catppuccin-ida/releases/download/v0.2.0/catppuccin
 https://github.com/Pistonight/catppuccin-ida/releases/download/v0.2.1/catppuccin-ida.zip
 https://github.com/Pistonight/catppuccin-ida/releases/download/v0.2.2/catppuccin-ida.zip
 https://github.com/Pistonight/catppuccin-ida/releases/download/v0.3.0/catppuccin-ida-v0.3.0.zip
+
+# Discovered on 2026-12-05 12:39:29
+https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/a872fff0760152c44e2949d34b5e102010098c55
