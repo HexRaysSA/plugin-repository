@@ -1222,3 +1222,6 @@ https://github.com/Pistonight/catppuccin-ida/releases/download/v0.3.0/catppuccin
 
 # Discovered on 2026-12-05 12:39:29
 https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/a872fff0760152c44e2949d34b5e102010098c55
+
+# Discovered on 2026-12-06 12:38:42
+https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/162a28c45134749728937e97f8de85bac0f71a67
