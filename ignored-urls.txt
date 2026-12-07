@@ -1243,3 +1243,7 @@ https://github.com/acheron2302/trex-ida/releases/download/1.5/trexida-windows-ms
 https://github.com/acheron2302/trex-ida/releases/download/v1/trexida-windows-msvc-v9.2.0-sdk.1.zip
 https://github.com/acheron2302/trex-ida/releases/download/v1/trexida-windows-msvc-v9.3.1-sdk.1.zip
 https://github.com/acheron2302/trex-ida/releases/download/v1/trexida-windows-msvc-v9.4.0-sdk.1.zip
+
+# Discovered on 2026-12-07 16:38:52
+https://codeload.github.com/321Proteus/reverb/legacy.zip/1d914bddc9be609eaf767164ef546fe645a0b9b2
+https://github.com/Class-now/ida-hotspots/releases/download/v1.0.1/hotspots-v1.0.1-judging-sample.zip
