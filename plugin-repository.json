@@ -4719,6 +4719,67 @@
             }
         },
         {
+            "host": "https://github.com/pistonight/catppuccin-ida",
+            "name": "catppuccin",
+            "versions": {
+                "0.4.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "pistonknight@outlook.com",
+                                        "name": "Pistonight"
+                                    }
+                                ],
+                                "categories": [
+                                    "ui-ux-and-visualization"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Catppuccin theme",
+                                "entryPoint": "catppuccin_ida_main.py",
+                                "idaVersions": ">=9.4",
+                                "keywords": [
+                                    "theme",
+                                    "catppuccin",
+                                    "color-scheme",
+                                    "dark-theme",
+                                    "icons",
+                                    "syntax-highlighting",
+                                    "pseudocode"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "catppuccin",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": ">=3.14",
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/Pistonight/catppuccin-ida"
+                                },
+                                "version": "0.4.0"
+                            }
+                        },
+                        "sha256": "4efb054efae62a2d320259a9d0b00e8e10ab4a337a2d4d70925998ac8a4217e0",
+                        "url": "https://github.com/Pistonight/catppuccin-ida/releases/download/v0.4.0/catppuccin-ida-v0.4.0.zip"
+                    }
+                ]
+            }
+        },
+        {
             "host": "https://github.com/nightshift-labs-ai/cfiscope",
             "name": "cfiscope",
             "versions": {

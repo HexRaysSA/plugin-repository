@@ -1225,3 +1225,6 @@ https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/a872fff0760152c44e2
 
 # Discovered on 2026-12-06 12:38:42
 https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/162a28c45134749728937e97f8de85bac0f71a67
+
+# Discovered on 2026-12-07 08:41:27
+https://codeload.github.com/Pistonight/catppuccin-ida/legacy.zip/cd97e7c7590425efa7e3dcdf37ad52f208b419ea
