@@ -431,3 +431,14 @@ acheron2302/doki-ida
 
 # Discovered on 2026-12-07 08:41:27
 pistonight/catppuccin-ida
+
+# Added manually 2026-12-07
+suzixunyue/ida-script-mcp
+ExpOrx/IDAChef
+shwetsoni/idanime
+milankovo/checksec
+milankovo/ida-segment-offset
+milankovo/listing-toggles
+milankovo/restart-ida
+milankovo/struct-gap-helper
+acheron2302/trex-ida
