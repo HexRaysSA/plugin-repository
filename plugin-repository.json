@@ -27265,60 +27265,6 @@
             "host": "https://github.com/hexrayssa/ida-nexus",
             "name": "ida-nexus",
             "versions": {
-                "0.10.0": [
-                    {
-                        "metadata": {
-                            "IDAMetadataDescriptorVersion": 1,
-                            "plugin": {
-                                "authors": [
-                                    {
-                                        "email": "support@hex-rays.com",
-                                        "name": "Hex-Rays SA"
-                                    }
-                                ],
-                                "categories": [
-                                    "api-scripting-and-automation"
-                                ],
-                                "components": [],
-                                "configTemplates": [],
-                                "dependencies": [],
-                                "description": "Authenticated local Python execution for IDA GUI and command-line idalib sessions.",
-                                "entryPoint": "ida_nexus_plugin.py",
-                                "idaVersions": ">=9.4,<=10.0,!=9.5",
-                                "keywords": [
-                                    "python",
-                                    "automation",
-                                    "idalib",
-                                    "ai"
-                                ],
-                                "license": "MIT",
-                                "logoPath": null,
-                                "maintainers": [],
-                                "name": "ida-nexus",
-                                "platforms": [
-                                    "linux-aarch64",
-                                    "linux-x86_64",
-                                    "macos-aarch64",
-                                    "macos-x86_64",
-                                    "windows-aarch64",
-                                    "windows-x86_64"
-                                ],
-                                "pythonDependencies": [
-                                    "ida-nexus==0.10.0"
-                                ],
-                                "requiresPython": null,
-                                "settings": [],
-                                "urls": {
-                                    "homepage": null,
-                                    "repository": "https://github.com/HexRaysSA/ida-nexus"
-                                },
-                                "version": "0.10.0"
-                            }
-                        },
-                        "sha256": "640aac30388e7682265b851d9c0e95e40d670d70dbdd8d2d3b58dda14c4b047d",
-                        "url": "https://codeload.github.com/HexRaysSA/ida-nexus/legacy.zip/fa430886b984582499aa11ea05e341ea64186121"
-                    }
-                ],
                 "0.10.1": [
                     {
                         "metadata": {
@@ -28073,58 +28019,6 @@
                         },
                         "sha256": "96e8c7449627cacc510d914014693e6a63fd6a623e5a77c97f204145be13d774",
                         "url": "https://codeload.github.com/HexRaysSA/ida-nexus/legacy.zip/15a59cc887fc9d07fa45a52179da174f845f08d5"
-                    },
-                    {
-                        "metadata": {
-                            "IDAMetadataDescriptorVersion": 1,
-                            "plugin": {
-                                "authors": [
-                                    {
-                                        "email": "support@hex-rays.com",
-                                        "name": "Hex-Rays SA"
-                                    }
-                                ],
-                                "categories": [
-                                    "api-scripting-and-automation"
-                                ],
-                                "components": [],
-                                "configTemplates": [],
-                                "dependencies": [],
-                                "description": "Authenticated local Python execution for IDA GUI and command-line idalib sessions.",
-                                "entryPoint": "ida_nexus_plugin.py",
-                                "idaVersions": ">=9.4",
-                                "keywords": [
-                                    "python",
-                                    "automation",
-                                    "idalib",
-                                    "ai"
-                                ],
-                                "license": "MIT",
-                                "logoPath": null,
-                                "maintainers": [],
-                                "name": "ida-nexus",
-                                "platforms": [
-                                    "linux-aarch64",
-                                    "linux-x86_64",
-                                    "macos-aarch64",
-                                    "macos-x86_64",
-                                    "windows-aarch64",
-                                    "windows-x86_64"
-                                ],
-                                "pythonDependencies": [
-                                    "ida-nexus==0.12.2"
-                                ],
-                                "requiresPython": null,
-                                "settings": [],
-                                "urls": {
-                                    "homepage": null,
-                                    "repository": "https://github.com/HexRaysSA/ida-nexus"
-                                },
-                                "version": "0.12.2"
-                            }
-                        },
-                        "sha256": "701bffab9167b8e42d47bf40646946016f341c7847a83bf5ec4712af97f10ea8",
-                        "url": "https://github.com/HexRaysSA/ida-nexus/releases/download/v0.12.2/ida-nexus-plugin-0.12.2.zip"
                     }
                 ],
                 "0.13.0": [
@@ -29079,6 +28973,112 @@
                         },
                         "sha256": "cd920262704f5a38dd2904b11ff4d7be13b45febf15837c97c62acb289a3d1f8",
                         "url": "https://github.com/HexRaysSA/ida-nexus/releases/download/v0.14.3/ida-nexus-plugin-0.14.3.zip"
+                    }
+                ],
+                "0.14.4": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "support@hex-rays.com",
+                                        "name": "Hex-Rays SA"
+                                    }
+                                ],
+                                "categories": [
+                                    "api-scripting-and-automation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Authenticated local Python execution for IDA GUI and command-line idalib sessions.",
+                                "entryPoint": "ida_nexus_plugin.py",
+                                "idaVersions": ">=9.4",
+                                "keywords": [
+                                    "python",
+                                    "automation",
+                                    "idalib",
+                                    "ai"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "ida-nexus",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [
+                                    "ida-nexus==0.14.4"
+                                ],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/HexRaysSA/ida-nexus"
+                                },
+                                "version": "0.14.4"
+                            }
+                        },
+                        "sha256": "2728e14ac0d1807a96c77ad92d4fea0c7d04b606693def886d87f4d0b487271b",
+                        "url": "https://codeload.github.com/HexRaysSA/ida-nexus/legacy.zip/c20d8bdaff77492fd2965bd2b45489f27ab0da6e"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "support@hex-rays.com",
+                                        "name": "Hex-Rays SA"
+                                    }
+                                ],
+                                "categories": [
+                                    "api-scripting-and-automation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Authenticated local Python execution for IDA GUI and command-line idalib sessions.",
+                                "entryPoint": "ida_nexus_plugin.py",
+                                "idaVersions": ">=9.4",
+                                "keywords": [
+                                    "python",
+                                    "automation",
+                                    "idalib",
+                                    "ai"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "ida-nexus",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [
+                                    "ida-nexus==0.14.4"
+                                ],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/HexRaysSA/ida-nexus"
+                                },
+                                "version": "0.14.4"
+                            }
+                        },
+                        "sha256": "8dbefffc91afc31a0d4427e035f2099991fd6c070103d4ee6b8f62d3763bfb9e",
+                        "url": "https://github.com/HexRaysSA/ida-nexus/releases/download/v0.14.4/ida-nexus-plugin-0.14.4.zip"
                     }
                 ]
             }
@@ -45570,6 +45570,228 @@
                         },
                         "sha256": "44cb517251575df66c9e0289a941b636b4209f919fe908d42a7972e3cf335e05",
                         "url": "https://github.com/321Proteus/reverb/releases/download/v0.3.0/reverb-ida9.5.zip"
+                    }
+                ],
+                "0.4.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "categories": [
+                                    "file-parsers-and-loaders",
+                                    "malware-analysis",
+                                    "debugging-and-tracing"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "REverb is a Work-In-Progress virtual instrument reverse engineering and debugging toolkit.\nDetection, metadata extraction and host service for VST, VST3, AAX and CLAP plugins",
+                                "entryPoint": "reverb",
+                                "idaVersions": "==9.2",
+                                "keywords": [
+                                    "music",
+                                    "debug",
+                                    "host",
+                                    "metadata"
+                                ],
+                                "license": "GPL-3.0",
+                                "logoPath": "assets/logo.svg",
+                                "maintainers": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "name": "reverb",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/321Proteus/reverb"
+                                },
+                                "version": "0.4.0"
+                            }
+                        },
+                        "sha256": "23c67ba6b2552f5275fd8ea8a97f26fc892fa5d350f39e7e9901d55d045d0d42",
+                        "url": "https://github.com/321Proteus/reverb/releases/download/v0.4.0/reverb-ida9.2.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "categories": [
+                                    "file-parsers-and-loaders",
+                                    "malware-analysis",
+                                    "debugging-and-tracing"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "REverb is a Work-In-Progress virtual instrument reverse engineering and debugging toolkit.\nDetection, metadata extraction and host service for VST, VST3, AAX and CLAP plugins",
+                                "entryPoint": "reverb",
+                                "idaVersions": "==9.3",
+                                "keywords": [
+                                    "music",
+                                    "debug",
+                                    "host",
+                                    "metadata"
+                                ],
+                                "license": "GPL-3.0",
+                                "logoPath": "assets/logo.svg",
+                                "maintainers": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "name": "reverb",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/321Proteus/reverb"
+                                },
+                                "version": "0.4.0"
+                            }
+                        },
+                        "sha256": "189a69c3e3b590a0cb152e6bc002be11013eb97018b7364fc4b396d157d50852",
+                        "url": "https://github.com/321Proteus/reverb/releases/download/v0.4.0/reverb-ida9.3.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "categories": [
+                                    "file-parsers-and-loaders",
+                                    "malware-analysis",
+                                    "debugging-and-tracing"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "REverb is a Work-In-Progress virtual instrument reverse engineering and debugging toolkit.\nDetection, metadata extraction and host service for VST, VST3, AAX and CLAP plugins",
+                                "entryPoint": "reverb",
+                                "idaVersions": "==9.4",
+                                "keywords": [
+                                    "music",
+                                    "debug",
+                                    "host",
+                                    "metadata"
+                                ],
+                                "license": "GPL-3.0",
+                                "logoPath": "assets/logo.svg",
+                                "maintainers": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "name": "reverb",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/321Proteus/reverb"
+                                },
+                                "version": "0.4.0"
+                            }
+                        },
+                        "sha256": "aa70abfa9fc218747e402321df14faddf272f66ef5f21d2f19696c0ae9868f5d",
+                        "url": "https://github.com/321Proteus/reverb/releases/download/v0.4.0/reverb-ida9.4.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "categories": [
+                                    "file-parsers-and-loaders",
+                                    "malware-analysis",
+                                    "debugging-and-tracing"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "REverb is a Work-In-Progress virtual instrument reverse engineering and debugging toolkit.\nDetection, metadata extraction and host service for VST, VST3, AAX and CLAP plugins",
+                                "entryPoint": "reverb",
+                                "idaVersions": "==9.5",
+                                "keywords": [
+                                    "music",
+                                    "debug",
+                                    "host",
+                                    "metadata"
+                                ],
+                                "license": "GPL-3.0",
+                                "logoPath": "assets/logo.svg",
+                                "maintainers": [
+                                    {
+                                        "email": "bgproteus@gmail.com",
+                                        "name": "Bart\u0142omiej Gajda"
+                                    }
+                                ],
+                                "name": "reverb",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/321Proteus/reverb"
+                                },
+                                "version": "0.4.0"
+                            }
+                        },
+                        "sha256": "462ec98db87bfbdfc8dc1bdc6523b0593b694046633bc02b39245e7ba03af5eb",
+                        "url": "https://github.com/321Proteus/reverb/releases/download/v0.4.0/reverb-ida9.5.zip"
                     }
                 ]
             }
