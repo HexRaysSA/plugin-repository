@@ -1228,3 +1228,18 @@ https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/162a28c451347497289
 
 # Discovered on 2026-12-07 08:41:27
 https://codeload.github.com/Pistonight/catppuccin-ida/legacy.zip/cd97e7c7590425efa7e3dcdf37ad52f208b419ea
+
+# Discovered on 2026-12-07 12:43:53
+https://codeload.github.com/ExpOrx/IDAChef/legacy.zip/63d64cdb8a52b13785e4a1b85837502bb9148cb7
+https://codeload.github.com/SuZiXunYue/ida-script-mcp/legacy.zip/47582915551c06e4ef469bf32d7ed160166e9df1
+https://codeload.github.com/SuZiXunYue/ida-script-mcp/legacy.zip/54556cd3886a5c24ca7a35bf50ab4ea328983c68
+https://codeload.github.com/SuZiXunYue/ida-script-mcp/legacy.zip/5eb171d89de6920e0e77da6442b320e9aa127ea7
+https://codeload.github.com/SuZiXunYue/ida-script-mcp/legacy.zip/c7967a199e969313fa211da06e905552c5c681b8
+https://codeload.github.com/SuZiXunYue/ida-script-mcp/legacy.zip/cfe2fcf80940354dce937397d7ed40f5a65fa494
+https://codeload.github.com/acheron2302/trex-ida/legacy.zip/92d143a0822fa2fa540351b4b914f93542192754
+https://codeload.github.com/acheron2302/trex-ida/legacy.zip/9f72ca8a93846e6cc7287f7bf520bb800c38743f
+https://github.com/acheron2302/trex-ida/releases/download/1.5/trexida-windows-msvc-v9.4.0-sdk.1.zip
+https://github.com/acheron2302/trex-ida/releases/download/1.5/trexida-windows-msvc-v9.5.0-release.zip
+https://github.com/acheron2302/trex-ida/releases/download/v1/trexida-windows-msvc-v9.2.0-sdk.1.zip
+https://github.com/acheron2302/trex-ida/releases/download/v1/trexida-windows-msvc-v9.3.1-sdk.1.zip
+https://github.com/acheron2302/trex-ida/releases/download/v1/trexida-windows-msvc-v9.4.0-sdk.1.zip

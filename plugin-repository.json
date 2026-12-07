@@ -6136,6 +6136,67 @@
             }
         },
         {
+            "host": "https://github.com/milankovo/checksec",
+            "name": "checksec",
+            "versions": {
+                "1.0.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "checksec@noreply.github.com",
+                                        "name": "Milankovo"
+                                    }
+                                ],
+                                "categories": [
+                                    "vulnerability-research-and-exploit-development"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Selected security properties of PE, ELF, and Mach-O binaries, derived from IDA database metadata.",
+                                "entryPoint": "checksec.py",
+                                "idaVersions": ">=9.5",
+                                "keywords": [
+                                    "checksec",
+                                    "security",
+                                    "elf",
+                                    "pe",
+                                    "macho",
+                                    "relro",
+                                    "nx",
+                                    "pie",
+                                    "canary"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "checksec",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/milankovo/checksec"
+                                },
+                                "version": "1.0.0"
+                            }
+                        },
+                        "sha256": "de6ed7acc959a421de10afaef543f4facfb0137f08cad736a917cf6d843076c9",
+                        "url": "https://codeload.github.com/milankovo/checksec/legacy.zip/41e9fe45d2bd5c51366ff46e90caef0fa17e2088"
+                    }
+                ]
+            }
+        },
+        {
             "host": "https://github.com/oxikkk/ida-clang-include",
             "name": "clang-include",
             "versions": {
@@ -37662,6 +37723,65 @@
             }
         },
         {
+            "host": "https://github.com/milankovo/listing-toggles",
+            "name": "listing-toggles",
+            "versions": {
+                "1.0.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "listing-toggles@noreply.github.com",
+                                        "name": "Milankovo"
+                                    }
+                                ],
+                                "categories": [
+                                    "ui-ux-and-visualization",
+                                    "api-scripting-and-automation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Opcode bytes and stack pointer deltas on a hotkey, in whichever listing mode you are actually in",
+                                "entryPoint": "listing_toggles.py",
+                                "idaVersions": ">=9.0",
+                                "keywords": [
+                                    "disassembly",
+                                    "opcode",
+                                    "stack pointer",
+                                    "graph",
+                                    "options",
+                                    "utility"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "listing-toggles",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/milankovo/listing-toggles"
+                                },
+                                "version": "1.0.0"
+                            }
+                        },
+                        "sha256": "26d70c442643d67680b5084ca276d2f009244e0a1bd19319321c22819703da1e",
+                        "url": "https://codeload.github.com/milankovo/listing-toggles/legacy.zip/10473a0a8cbb5f124d184a9f5f1a5c829cad681f"
+                    }
+                ]
+            }
+        },
+        {
             "host": "https://github.com/pgarba/ida-llm-explainer",
             "name": "llm-explainer",
             "versions": {
@@ -44488,6 +44608,108 @@
             }
         },
         {
+            "host": "https://github.com/milankovo/restart-ida",
+            "name": "restart-ida",
+            "versions": {
+                "1.0.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "restart-ida@noreply.github.com",
+                                        "name": "Milankovo"
+                                    }
+                                ],
+                                "categories": [
+                                    "api-scripting-and-automation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Save the current database and restart IDA against the same IDB.",
+                                "entryPoint": "restart_ida.py",
+                                "idaVersions": ">=9.0",
+                                "keywords": [
+                                    "restart",
+                                    "reload",
+                                    "relaunch"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "restart-ida",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/milankovo/restart-ida"
+                                },
+                                "version": "1.0.0"
+                            }
+                        },
+                        "sha256": "d1adab6e3b7685dc1f73ac2903a5c31749fc460e47357d991a2c5cef0aee8ec8",
+                        "url": "https://codeload.github.com/milankovo/restart-ida/legacy.zip/5a82afc2dd86a25791327ff1041fa39825b0b815"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "restart-ida@noreply.github.com",
+                                        "name": "Milankovo"
+                                    }
+                                ],
+                                "categories": [
+                                    "api-scripting-and-automation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Save the current database and restart IDA against the same IDB.",
+                                "entryPoint": "restart_ida.py",
+                                "idaVersions": ">=9.0",
+                                "keywords": [
+                                    "restart",
+                                    "reload",
+                                    "relaunch"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "restart-ida",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/milankovo/restart-ida"
+                                },
+                                "version": "1.0.0"
+                            }
+                        },
+                        "sha256": "74dbf495783b7e31eaad55c1a160c7e45611e850c045ab38262619d78fdcac5a",
+                        "url": "https://github.com/milankovo/restart-ida/releases/download/v1.0.0/restart-ida-1.0.0.zip"
+                    }
+                ]
+            }
+        },
+        {
             "host": "https://github.com/revengai/plugin-ida",
             "name": "revengai",
             "versions": {
@@ -46154,6 +46376,63 @@
             }
         },
         {
+            "host": "https://github.com/milankovo/ida-segment-offset",
+            "name": "segment-offset",
+            "versions": {
+                "1.0.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "segment-offset@noreply.github.com",
+                                        "name": "Milankovo"
+                                    }
+                                ],
+                                "categories": [
+                                    "api-scripting-and-automation",
+                                    "ui-ux-and-visualization"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Convert an operand into an offset from the start address of its segment",
+                                "entryPoint": "segment_offset.py",
+                                "idaVersions": ">=9.0",
+                                "keywords": [
+                                    "offset",
+                                    "segment",
+                                    "operand",
+                                    "utility"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "segment-offset",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/milankovo/ida-segment-offset"
+                                },
+                                "version": "1.0.0"
+                            }
+                        },
+                        "sha256": "77aa3c00b41ce15d25a98b89a5518e480f8e1a4cc55268e664424e44c9516c5a",
+                        "url": "https://codeload.github.com/milankovo/ida-segment-offset/legacy.zip/1d9cff198e2b424549a7cb1fc51cbbd36c00831c"
+                    }
+                ]
+            }
+        },
+        {
             "host": "https://github.com/n0pex3/sharingan",
             "name": "sharingan",
             "versions": {
@@ -47260,6 +47539,114 @@
                         },
                         "sha256": "e0bc7f8f2601d6296940bdcb76a2b5ef01a8ce8d5c734535c66c930c596c45a7",
                         "url": "https://codeload.github.com/milankovo/struct-compare/legacy.zip/82f2c8b426217918edddd0115548d61566f50986"
+                    }
+                ]
+            }
+        },
+        {
+            "host": "https://github.com/milankovo/struct-gap-helper",
+            "name": "struct-gap-helper",
+            "versions": {
+                "1.0.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "struct-gap-helper@noreply.github.com",
+                                        "name": "Milankovo"
+                                    }
+                                ],
+                                "categories": [
+                                    "api-scripting-and-automation",
+                                    "decompilation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Create the real structure field behind a gap access in the pseudocode view",
+                                "entryPoint": "struct_gap_helper.py",
+                                "idaVersions": ">=9.3",
+                                "keywords": [
+                                    "struct",
+                                    "gap",
+                                    "hexrays",
+                                    "pseudocode",
+                                    "utility"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "struct-gap-helper",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/milankovo/struct-gap-helper"
+                                },
+                                "version": "1.0.0"
+                            }
+                        },
+                        "sha256": "0e36e1714a215bb28fd3028427d514b4bfcc895b091c7a41c23ebe62eba0c45b",
+                        "url": "https://codeload.github.com/milankovo/struct-gap-helper/legacy.zip/6a9bd53361f32818581e927be928394d8d079fde"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "struct-gap-helper@noreply.github.com",
+                                        "name": "Milankovo"
+                                    }
+                                ],
+                                "categories": [
+                                    "api-scripting-and-automation",
+                                    "decompilation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Create the real structure field behind a gap access in the pseudocode view",
+                                "entryPoint": "struct_gap_helper.py",
+                                "idaVersions": ">=9.3",
+                                "keywords": [
+                                    "struct",
+                                    "gap",
+                                    "hexrays",
+                                    "pseudocode",
+                                    "utility"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "struct-gap-helper",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/milankovo/struct-gap-helper"
+                                },
+                                "version": "1.0.0"
+                            }
+                        },
+                        "sha256": "486c144760fb0b554cb9b7be1f65c7bcf5e8e2075382cf3062326a5ae35277f2",
+                        "url": "https://github.com/milankovo/struct-gap-helper/releases/download/v1.0.0/struct-gap-helper.zip"
                     }
                 ]
             }
