@@ -1247,3 +1247,6 @@ https://github.com/acheron2302/trex-ida/releases/download/v1/trexida-windows-msv
 # Discovered on 2026-12-07 16:38:52
 https://codeload.github.com/321Proteus/reverb/legacy.zip/1d914bddc9be609eaf767164ef546fe645a0b9b2
 https://github.com/Class-now/ida-hotspots/releases/download/v1.0.1/hotspots-v1.0.1-judging-sample.zip
+
+# Discovered on 2026-12-08 00:49:41
+https://github.com/EitaPreulaJhol/ida_mcp/releases/download/v0.4.3/ida-mcp-legacy-0.4.3.zip

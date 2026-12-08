@@ -8074,78 +8074,6 @@
                         },
                         "sha256": "19c77c0f75354e499b44632d3edccd21deb29eca88a184840aeb0497c28a353a",
                         "url": "https://codeload.github.com/marcosd4h/DeepExtractIDA/legacy.zip/7a77e2f8fbe99c487cb375d1f06d6fab9b9d5cb8"
-                    },
-                    {
-                        "metadata": {
-                            "IDAMetadataDescriptorVersion": 1,
-                            "plugin": {
-                                "authors": [
-                                    {
-                                        "email": "moviedo@gmail.com",
-                                        "name": "Marcos Oviedo"
-                                    }
-                                ],
-                                "categories": [
-                                    "decompilation",
-                                    "vulnerability-research-and-exploit-development",
-                                    "api-scripting-and-automation",
-                                    "malware-analysis",
-                                    "other"
-                                ],
-                                "components": [],
-                                "configTemplates": [],
-                                "dependencies": [],
-                                "description": "A headless IDA Pro plugin that extracts PE binaries into structured SQLite databases and AI-ready C++ source files\u2014capturing metadata, decompiled code, cross-references, vtable hierarchies, and dangerous API calls. DeepExtract powers autonomous vulnerability discovery agents, grounds manual code review in tools like Claude Code and Cursor with clean decompiled exports, and enables enterprise-scale threat hunting across thousands of executables.",
-                                "entryPoint": "main.py",
-                                "idaVersions": ">=9.0,<=9.2",
-                                "keywords": [
-                                    "decompiler",
-                                    "extraction",
-                                    "sqlite",
-                                    "ai",
-                                    "headless",
-                                    "vulnerability-research",
-                                    "binary-analysis",
-                                    "pe-analysis",
-                                    "cross-references",
-                                    "vtable",
-                                    "callgraph",
-                                    "batch-processing",
-                                    "llm",
-                                    "agentic",
-                                    "threat-hunting",
-                                    "code-export",
-                                    "langgraph",
-                                    "mcp",
-                                    "model-context-protocol",
-                                    "cyber-reasoning-system",
-                                    "static-analysis",
-                                    "loop-analysis",
-                                    "vtable-reconstruction",
-                                    "semantic-analysis",
-                                    "data-flow",
-                                    "dotnet",
-                                    "clr-metadata"
-                                ],
-                                "license": "MIT",
-                                "logoPath": "images/logo.png",
-                                "maintainers": [],
-                                "name": "DeepExtract",
-                                "platforms": [
-                                    "windows-x86_64"
-                                ],
-                                "pythonDependencies": [],
-                                "requiresPython": null,
-                                "settings": [],
-                                "urls": {
-                                    "homepage": null,
-                                    "repository": "https://github.com/marcosd4h/DeepExtractIDA"
-                                },
-                                "version": "0.0.8"
-                            }
-                        },
-                        "sha256": "5119ab84094f2aab1cacc0d72f30baabb709ba485b2eb2e0d829561841ee0285",
-                        "url": "https://github.com/marcosd4h/DeepExtractIDA/releases/download/v0.0.8/DeepExtractIDA.zip"
                     }
                 ],
                 "0.0.9": [
@@ -9386,6 +9314,152 @@
                         },
                         "sha256": "03c5092c89f59ead46fb9daf79adcf9680c5e0a31d3449f68be1d5e8a1672744",
                         "url": "https://github.com/marcosd4h/DeepExtractIDA/releases/download/v0.9.17/DeepExtractIDA.zip"
+                    }
+                ],
+                "0.9.18": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "moviedo@gmail.com",
+                                        "name": "Marcos Oviedo"
+                                    }
+                                ],
+                                "categories": [
+                                    "decompilation",
+                                    "vulnerability-research-and-exploit-development",
+                                    "api-scripting-and-automation",
+                                    "malware-analysis",
+                                    "other"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "A headless IDA Pro plugin that extracts PE binaries into structured SQLite databases and AI-ready C++ source files\u2014capturing metadata, decompiled code, cross-references, vtable hierarchies, and dangerous API calls. DeepExtract powers autonomous vulnerability discovery agents, grounds manual code review in tools like Claude Code and Cursor with clean decompiled exports, and enables enterprise-scale threat hunting across thousands of executables.",
+                                "entryPoint": "main.py",
+                                "idaVersions": ">=9.1,<=9.5",
+                                "keywords": [
+                                    "decompiler",
+                                    "extraction",
+                                    "sqlite",
+                                    "ai",
+                                    "headless",
+                                    "vulnerability-research",
+                                    "binary-analysis",
+                                    "pe-analysis",
+                                    "cross-references",
+                                    "vtable",
+                                    "callgraph",
+                                    "batch-processing",
+                                    "llm",
+                                    "agentic",
+                                    "threat-hunting",
+                                    "code-export",
+                                    "langgraph",
+                                    "mcp",
+                                    "model-context-protocol",
+                                    "cyber-reasoning-system",
+                                    "static-analysis",
+                                    "loop-analysis",
+                                    "vtable-reconstruction",
+                                    "semantic-analysis",
+                                    "data-flow",
+                                    "dotnet",
+                                    "clr-metadata"
+                                ],
+                                "license": "MIT",
+                                "logoPath": "images/logo.png",
+                                "maintainers": [],
+                                "name": "DeepExtract",
+                                "platforms": [
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/marcosd4h/DeepExtractIDA"
+                                },
+                                "version": "0.9.18"
+                            }
+                        },
+                        "sha256": "6b75207cc12bc1daf4a6916fc6d6296779010ae327dc58eb302e377c7d69b567",
+                        "url": "https://codeload.github.com/marcosd4h/DeepExtractIDA/legacy.zip/0c20e566b3e11352a6661d303cce41090c3389b9"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "moviedo@gmail.com",
+                                        "name": "Marcos Oviedo"
+                                    }
+                                ],
+                                "categories": [
+                                    "decompilation",
+                                    "vulnerability-research-and-exploit-development",
+                                    "api-scripting-and-automation",
+                                    "malware-analysis",
+                                    "other"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "A headless IDA Pro plugin that extracts PE binaries into structured SQLite databases and AI-ready C++ source files\u2014capturing metadata, decompiled code, cross-references, vtable hierarchies, and dangerous API calls. DeepExtract powers autonomous vulnerability discovery agents, grounds manual code review in tools like Claude Code and Cursor with clean decompiled exports, and enables enterprise-scale threat hunting across thousands of executables.",
+                                "entryPoint": "main.py",
+                                "idaVersions": ">=9.1,<=9.5",
+                                "keywords": [
+                                    "decompiler",
+                                    "extraction",
+                                    "sqlite",
+                                    "ai",
+                                    "headless",
+                                    "vulnerability-research",
+                                    "binary-analysis",
+                                    "pe-analysis",
+                                    "cross-references",
+                                    "vtable",
+                                    "callgraph",
+                                    "batch-processing",
+                                    "llm",
+                                    "agentic",
+                                    "threat-hunting",
+                                    "code-export",
+                                    "langgraph",
+                                    "mcp",
+                                    "model-context-protocol",
+                                    "cyber-reasoning-system",
+                                    "static-analysis",
+                                    "loop-analysis",
+                                    "vtable-reconstruction",
+                                    "semantic-analysis",
+                                    "data-flow",
+                                    "dotnet",
+                                    "clr-metadata"
+                                ],
+                                "license": "MIT",
+                                "logoPath": "images/logo.png",
+                                "maintainers": [],
+                                "name": "DeepExtract",
+                                "platforms": [
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/marcosd4h/DeepExtractIDA"
+                                },
+                                "version": "0.9.18"
+                            }
+                        },
+                        "sha256": "7ede3876fd9103e031bce8907afd7f227b7daa2ac67309b403a73b9716dcfa21",
+                        "url": "https://github.com/marcosd4h/DeepExtractIDA/releases/download/v0.9.18/DeepExtractIDA.zip"
                     }
                 ],
                 "0.9.8": [
@@ -23510,60 +23584,6 @@
             "host": "https://github.com/hexrayssa/ida-mcp",
             "name": "ida-mcp",
             "versions": {
-                "2026.915.2": [
-                    {
-                        "metadata": {
-                            "IDAMetadataDescriptorVersion": 1,
-                            "plugin": {
-                                "authors": [
-                                    {
-                                        "email": "support@hex-rays.com",
-                                        "name": "Hex-Rays SA"
-                                    }
-                                ],
-                                "categories": [
-                                    "api-scripting-and-automation"
-                                ],
-                                "components": [],
-                                "configTemplates": [],
-                                "dependencies": [],
-                                "description": "Expose IDA GUI databases through IDA Nexus for the official IDA MCP server.",
-                                "entryPoint": "ida_mcp_plugin.py",
-                                "idaVersions": ">=9.4,<=9.5",
-                                "keywords": [
-                                    "python",
-                                    "automation",
-                                    "mcp",
-                                    "ai"
-                                ],
-                                "license": "MIT",
-                                "logoPath": null,
-                                "maintainers": [],
-                                "name": "ida-mcp",
-                                "platforms": [
-                                    "linux-aarch64",
-                                    "linux-x86_64",
-                                    "macos-aarch64",
-                                    "macos-x86_64",
-                                    "windows-aarch64",
-                                    "windows-x86_64"
-                                ],
-                                "pythonDependencies": [
-                                    "ida-nexus>=0.11.1"
-                                ],
-                                "requiresPython": null,
-                                "settings": [],
-                                "urls": {
-                                    "homepage": null,
-                                    "repository": "https://github.com/HexRaysSA/ida-mcp"
-                                },
-                                "version": "2026.915.2"
-                            }
-                        },
-                        "sha256": "cf3337950a55620310c90cefe0ad1dfe35ef63106ebcbddff286a0d81e06fadb",
-                        "url": "https://codeload.github.com/HexRaysSA/ida-mcp/legacy.zip/05942c848bc4c3be31cabb661900a8ac4196a125"
-                    }
-                ],
                 "2026.915.3": [
                     {
                         "metadata": {
@@ -24264,58 +24284,6 @@
                         },
                         "sha256": "071aead1d1c5e8b72f1ed93456621b1c579348c6cf552123367ec789d1baa546",
                         "url": "https://codeload.github.com/HexRaysSA/ida-mcp/legacy.zip/052782bd657e56f77a6a2ae2f281c6c9ef3d6373"
-                    },
-                    {
-                        "metadata": {
-                            "IDAMetadataDescriptorVersion": 1,
-                            "plugin": {
-                                "authors": [
-                                    {
-                                        "email": "support@hex-rays.com",
-                                        "name": "Hex-Rays SA"
-                                    }
-                                ],
-                                "categories": [
-                                    "api-scripting-and-automation"
-                                ],
-                                "components": [],
-                                "configTemplates": [],
-                                "dependencies": [],
-                                "description": "Expose IDA GUI databases through IDA Nexus for the official IDA MCP server.",
-                                "entryPoint": "ida_mcp_plugin.py",
-                                "idaVersions": ">=9.4",
-                                "keywords": [
-                                    "python",
-                                    "automation",
-                                    "mcp",
-                                    "ai"
-                                ],
-                                "license": "MIT",
-                                "logoPath": null,
-                                "maintainers": [],
-                                "name": "ida-mcp",
-                                "platforms": [
-                                    "linux-aarch64",
-                                    "linux-x86_64",
-                                    "macos-aarch64",
-                                    "macos-x86_64",
-                                    "windows-aarch64",
-                                    "windows-x86_64"
-                                ],
-                                "pythonDependencies": [
-                                    "ida-nexus>=0.13.0"
-                                ],
-                                "requiresPython": ">=3.11",
-                                "settings": [],
-                                "urls": {
-                                    "homepage": null,
-                                    "repository": "https://github.com/HexRaysSA/ida-mcp"
-                                },
-                                "version": "20260924.0.3"
-                            }
-                        },
-                        "sha256": "f3e840a3fa7dee304193a309514184e6f245feb33820b0ce50c94187bc8633cb",
-                        "url": "https://github.com/HexRaysSA/ida-mcp/releases/download/v20260924.0.3/ida-mcp-plugin-20260924.0.3.zip"
                     }
                 ],
                 "20260929.0.1": [
@@ -25379,6 +25347,112 @@
                         "sha256": "7d42d32ea85b4fcc5f9e09b8b1f98ad181940ce16a49632507c4ceb7713ff46f",
                         "url": "https://github.com/HexRaysSA/ida-mcp/releases/download/v20261204.0.1/ida-mcp-plugin-20261204.0.1.zip"
                     }
+                ],
+                "20261207.0.1": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "support@hex-rays.com",
+                                        "name": "Hex-Rays SA"
+                                    }
+                                ],
+                                "categories": [
+                                    "api-scripting-and-automation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Expose IDA GUI databases through IDA Nexus for the official IDA MCP server.",
+                                "entryPoint": "ida_mcp_plugin.py",
+                                "idaVersions": ">=9.4",
+                                "keywords": [
+                                    "python",
+                                    "automation",
+                                    "mcp",
+                                    "ai"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "ida-mcp",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [
+                                    "ida-nexus>=0.14.4"
+                                ],
+                                "requiresPython": ">=3.11",
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/HexRaysSA/ida-mcp"
+                                },
+                                "version": "20261207.0.1"
+                            }
+                        },
+                        "sha256": "e5f6c098c0af116adc80392eb5e5a0f6cdb55c119fcfc47b741fda771ca69de0",
+                        "url": "https://codeload.github.com/HexRaysSA/ida-mcp/legacy.zip/70c62ef21e97f723f1aa23d1cbf46056cb30d137"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "support@hex-rays.com",
+                                        "name": "Hex-Rays SA"
+                                    }
+                                ],
+                                "categories": [
+                                    "api-scripting-and-automation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Expose IDA GUI databases through IDA Nexus for the official IDA MCP server.",
+                                "entryPoint": "ida_mcp_plugin.py",
+                                "idaVersions": ">=9.4",
+                                "keywords": [
+                                    "python",
+                                    "automation",
+                                    "mcp",
+                                    "ai"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "ida-mcp",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [
+                                    "ida-nexus>=0.14.4"
+                                ],
+                                "requiresPython": ">=3.11",
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/HexRaysSA/ida-mcp"
+                                },
+                                "version": "20261207.0.1"
+                            }
+                        },
+                        "sha256": "4834733d89d7b48c9dfce0a00d203ad63f81f41c4aebf4c6f2b9a8409be3d46b",
+                        "url": "https://github.com/HexRaysSA/ida-mcp/releases/download/v20261207.0.1/ida-mcp-plugin-20261207.0.1.zip"
+                    }
                 ]
             }
         },
@@ -25792,6 +25866,108 @@
                         },
                         "sha256": "59313fa197c52b990106d6477fdb4d458f0a9445282ff31008e8c8d2f1bb3d60",
                         "url": "https://github.com/EitaPreulaJhol/ida_mcp/releases/download/v0.4.2/ida_mcp-0.4.2.zip"
+                    }
+                ],
+                "0.4.3": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "carlos.pdesanti@gmail.com",
+                                        "name": "EitaPreulaJhol"
+                                    }
+                                ],
+                                "categories": [
+                                    "api-scripting-and-automation",
+                                    "integration-with-third-parties-interoperability"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Expose a running IDA Pro session to AI coding agents over the Model Context Protocol (MCP).",
+                                "entryPoint": "ida_mcp_loader.py",
+                                "idaVersions": ">=8.5,<=10.0",
+                                "keywords": [
+                                    "mcp",
+                                    "model-context-protocol",
+                                    "ai",
+                                    "automation",
+                                    "reverse-engineering"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "ida-mcp-bridge",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/EitaPreulaJhol/ida_mcp"
+                                },
+                                "version": "0.4.3"
+                            }
+                        },
+                        "sha256": "2bd805821f4c08c1c4c902cfab08ba7f60cd970120dd61da0ad25fbd9256e09b",
+                        "url": "https://codeload.github.com/EitaPreulaJhol/ida_mcp/legacy.zip/ea160e7e2e3a89d01ac66a3ce5e9b7f7242f85fc"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "carlos.pdesanti@gmail.com",
+                                        "name": "EitaPreulaJhol"
+                                    }
+                                ],
+                                "categories": [
+                                    "api-scripting-and-automation",
+                                    "integration-with-third-parties-interoperability"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Expose a running IDA Pro session to AI coding agents over the Model Context Protocol (MCP).",
+                                "entryPoint": "ida_mcp_loader.py",
+                                "idaVersions": ">=8.5,<=10.0",
+                                "keywords": [
+                                    "mcp",
+                                    "model-context-protocol",
+                                    "ai",
+                                    "automation",
+                                    "reverse-engineering"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "ida-mcp-bridge",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/EitaPreulaJhol/ida_mcp"
+                                },
+                                "version": "0.4.3"
+                            }
+                        },
+                        "sha256": "a3525ecb20c04e35567d3350f000036964ae681af6aa9a21907eb3651ff6102c",
+                        "url": "https://github.com/EitaPreulaJhol/ida_mcp/releases/download/v0.4.3/ida_mcp-0.4.3.zip"
                     }
                 ]
             }
