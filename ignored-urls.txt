@@ -1256,3 +1256,6 @@ https://codeload.github.com/acheron2302/trex-ida/legacy.zip/60a9839c486c555d53df
 https://codeload.github.com/yuyuko233/ScyllaHide-IDA9/legacy.zip/9642fa5a0bcc25f504b56db9c1550a521c8ed943
 https://github.com/yuyuko233/ScyllaHide-IDA9/releases/download/v1.4.769/ScyllaHide_IDA9.0_v1.4.769.zip
 https://github.com/yuyuko233/ScyllaHide-IDA9/releases/download/v1.4.769/ScyllaHide_IDA9.4_v1.4.769.zip
+
+# Discovered on 2026-12-08 12:41:50
+https://codeload.github.com/acheron2302/trex-ida/legacy.zip/d1cadaa4ebadbf2588987ba82ce7491290b9c0bd

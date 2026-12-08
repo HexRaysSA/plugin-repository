@@ -50092,6 +50092,234 @@
             }
         },
         {
+            "host": "https://github.com/acheron2302/trex-ida",
+            "name": "trexida-9-2",
+            "versions": {
+                "1.6.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "acheron2302@protonmail.com",
+                                        "name": "kishou_yusa"
+                                    }
+                                ],
+                                "categories": [
+                                    "decompilation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Reconstructs C types for the variables of a stripped binary from Hex-Rays microcode and writes the recovered structs, unions and pointers back into the IDA database. C++ port of TRex (USENIX Security '25).",
+                                "entryPoint": "trexida",
+                                "idaVersions": "==9.2",
+                                "keywords": [
+                                    "type-reconstruction",
+                                    "struct-recovery",
+                                    "decompilation",
+                                    "hex-rays",
+                                    "microcode",
+                                    "trex"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "trexida-9-2",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/acheron2302/trex-ida"
+                                },
+                                "version": "1.6.0"
+                            }
+                        },
+                        "sha256": "efcb3853a4bb99532ef0109ab3ff448947454ab1c90511f71c1db0b51f13bc98",
+                        "url": "https://github.com/acheron2302/trex-ida/releases/download/v1.6.0/trexida-v1.6.0-ida9.2.zip"
+                    }
+                ]
+            }
+        },
+        {
+            "host": "https://github.com/acheron2302/trex-ida",
+            "name": "trexida-9-3",
+            "versions": {
+                "1.6.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "acheron2302@protonmail.com",
+                                        "name": "kishou_yusa"
+                                    }
+                                ],
+                                "categories": [
+                                    "decompilation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Reconstructs C types for the variables of a stripped binary from Hex-Rays microcode and writes the recovered structs, unions and pointers back into the IDA database. C++ port of TRex (USENIX Security '25).",
+                                "entryPoint": "trexida",
+                                "idaVersions": "==9.3",
+                                "keywords": [
+                                    "type-reconstruction",
+                                    "struct-recovery",
+                                    "decompilation",
+                                    "hex-rays",
+                                    "microcode",
+                                    "trex"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "trexida-9-3",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/acheron2302/trex-ida"
+                                },
+                                "version": "1.6.0"
+                            }
+                        },
+                        "sha256": "dc110f331c39a2ad7e21bdc9822cd2ded56daca230753ffc0c488c610674f6e8",
+                        "url": "https://github.com/acheron2302/trex-ida/releases/download/v1.6.0/trexida-v1.6.0-ida9.3.zip"
+                    }
+                ]
+            }
+        },
+        {
+            "host": "https://github.com/acheron2302/trex-ida",
+            "name": "trexida-9-4",
+            "versions": {
+                "1.6.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "acheron2302@protonmail.com",
+                                        "name": "kishou_yusa"
+                                    }
+                                ],
+                                "categories": [
+                                    "decompilation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Reconstructs C types for the variables of a stripped binary from Hex-Rays microcode and writes the recovered structs, unions and pointers back into the IDA database. C++ port of TRex (USENIX Security '25).",
+                                "entryPoint": "trexida",
+                                "idaVersions": "==9.4",
+                                "keywords": [
+                                    "type-reconstruction",
+                                    "struct-recovery",
+                                    "decompilation",
+                                    "hex-rays",
+                                    "microcode",
+                                    "trex"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "trexida-9-4",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/acheron2302/trex-ida"
+                                },
+                                "version": "1.6.0"
+                            }
+                        },
+                        "sha256": "09ddeb9a802ef4d16c1ef607b3310170ff43ab23e36bb0a376fcc2d147870a7f",
+                        "url": "https://github.com/acheron2302/trex-ida/releases/download/v1.6.0/trexida-v1.6.0-ida9.4.zip"
+                    }
+                ]
+            }
+        },
+        {
+            "host": "https://github.com/acheron2302/trex-ida",
+            "name": "trexida-9-5",
+            "versions": {
+                "1.6.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "acheron2302@protonmail.com",
+                                        "name": "kishou_yusa"
+                                    }
+                                ],
+                                "categories": [
+                                    "decompilation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Reconstructs C types for the variables of a stripped binary from Hex-Rays microcode and writes the recovered structs, unions and pointers back into the IDA database. C++ port of TRex (USENIX Security '25).",
+                                "entryPoint": "trexida",
+                                "idaVersions": "==9.5",
+                                "keywords": [
+                                    "type-reconstruction",
+                                    "struct-recovery",
+                                    "decompilation",
+                                    "hex-rays",
+                                    "microcode",
+                                    "trex"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "trexida-9-5",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/acheron2302/trex-ida"
+                                },
+                                "version": "1.6.0"
+                            }
+                        },
+                        "sha256": "ef582640199317bfef30a59358d553761a1e7c409b1cd84a412589563d653156",
+                        "url": "https://github.com/acheron2302/trex-ida/releases/download/v1.6.0/trexida-v1.6.0-ida9.5.zip"
+                    }
+                ]
+            }
+        },
+        {
             "host": "https://github.com/chenxvb/unicorn-trace",
             "name": "unicorn-tracer-arm64",
             "versions": {
