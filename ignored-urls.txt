@@ -1259,3 +1259,6 @@ https://github.com/yuyuko233/ScyllaHide-IDA9/releases/download/v1.4.769/ScyllaHi
 
 # Discovered on 2026-12-08 12:41:50
 https://codeload.github.com/acheron2302/trex-ida/legacy.zip/d1cadaa4ebadbf2588987ba82ce7491290b9c0bd
+
+# Discovered on 2026-12-09 04:44:34
+https://codeload.github.com/acheron2302/doki-ida/legacy.zip/17a456be6fc077d2dfe86f5c4f4cf227ec08df89
