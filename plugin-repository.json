@@ -6423,6 +6423,62 @@
                         "sha256": "232a09909f961ac9695402a4d655c200597c0bc6bb69ffb2050c458dcea09782",
                         "url": "https://codeload.github.com/oxiKKK/ida-clang-include/legacy.zip/bb266fe28b5194dc8a510427b9532d4dfd9ce1cd"
                     }
+                ],
+                "1.3.1": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "oxsscze@gmail.com",
+                                        "name": "oxiKKK"
+                                    }
+                                ],
+                                "categories": [
+                                    "api-scripting-and-automation",
+                                    "ui-ux-and-visualization"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Import C and C++ headers into Local Types from a dockable UI with previewed refreshes and clang-compatible parser settings",
+                                "entryPoint": "ida_clang_include.py",
+                                "idaVersions": ">=7.0,<=9.5",
+                                "keywords": [
+                                    "clang",
+                                    "idaclang",
+                                    "local-types",
+                                    "c",
+                                    "c++",
+                                    "headers",
+                                    "type-import"
+                                ],
+                                "license": "MIT",
+                                "logoPath": ".img/logo.png",
+                                "maintainers": [],
+                                "name": "clang-include",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/oxiKKK/ida-clang-include"
+                                },
+                                "version": "1.3.1"
+                            }
+                        },
+                        "sha256": "1672d6f97bacb92355648bcdfe47fdf64dd48100f87ad5756e8131a35e3f2a5f",
+                        "url": "https://codeload.github.com/oxiKKK/ida-clang-include/legacy.zip/2ce1241dfd32af3988554a07f8ded7f9685c2dd2"
+                    }
                 ]
             }
         },
@@ -11077,6 +11133,59 @@
                         "sha256": "045c3e3e4fbf16511d9590f301368e097b2b59f6d644792c374cd01d0480ad99",
                         "url": "https://codeload.github.com/oxiKKK/ida-edit-function-prototype/legacy.zip/b3b1468b5c38c32392356dcdb6c10211ca317a50"
                     }
+                ],
+                "1.0.1": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "oxsscze@gmail.com",
+                                        "name": "oxiKKK"
+                                    }
+                                ],
+                                "categories": [
+                                    "api-scripting-and-automation",
+                                    "ui-ux-and-visualization"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Edit a function prototype and symbol name together from one dialog",
+                                "entryPoint": "edit_function_prototype.py",
+                                "idaVersions": ">=9.0,<=9.5",
+                                "keywords": [
+                                    "functions",
+                                    "types",
+                                    "rename",
+                                    "prototype"
+                                ],
+                                "license": "MIT",
+                                "logoPath": ".img/logo.png",
+                                "maintainers": [],
+                                "name": "edit-function-prototype",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/oxiKKK/ida-edit-function-prototype"
+                                },
+                                "version": "1.0.1"
+                            }
+                        },
+                        "sha256": "76d0a8338084f52511bbcadf56762872aa290634b1f9be4c515921ff0338a372",
+                        "url": "https://codeload.github.com/oxiKKK/ida-edit-function-prototype/legacy.zip/a4546ce40b87a5aefffb9d8dd4b8160fffa152ee"
+                    }
                 ]
             }
         },
@@ -13135,6 +13244,57 @@
                         },
                         "sha256": "c81aa77af8ad5305dd1fa67cfc00c468f97efe2c7189b02900eb8ee671e0baab",
                         "url": "https://codeload.github.com/oxiKKK/ida-function-string-associate/legacy.zip/0475a1a9fbcd2c83097188d29f39b0012e555461"
+                    }
+                ],
+                "1.0.2": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "oxsscze@gmail.com",
+                                        "name": "oxiKKK"
+                                    }
+                                ],
+                                "categories": [
+                                    "decompilation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Auto-generates function comments from referenced string literals",
+                                "entryPoint": "function_string_associate.py",
+                                "idaVersions": ">=9.0,<=9.5",
+                                "keywords": [
+                                    "strings",
+                                    "comments",
+                                    "function-string-associate"
+                                ],
+                                "license": "UNLICENSED",
+                                "logoPath": ".img/logo.png",
+                                "maintainers": [],
+                                "name": "function-string-associate",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/oxiKKK/ida-function-string-associate"
+                                },
+                                "version": "1.0.2"
+                            }
+                        },
+                        "sha256": "81ab73d56c4dec0b023dfe6311095f6673e1bc66d289c953b79ce8cd497c5ba5",
+                        "url": "https://codeload.github.com/oxiKKK/ida-function-string-associate/legacy.zip/cf2aae19b50dae35e17eb690dc6f4f415555c711"
                     }
                 ]
             }
@@ -51491,6 +51651,60 @@
                         },
                         "sha256": "ae46e39873964bb36a5627ca8d711586735ada9a234edbc9eade3d39e2d008b0",
                         "url": "https://codeload.github.com/oxiKKK/ida-vtable-tools/legacy.zip/2c5afc0153a9de7f4845fa2ce56f2ebb7455c66d"
+                    }
+                ],
+                "1.2.1": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "oxsscze@gmail.com",
+                                        "name": "oxiKKK"
+                                    }
+                                ],
+                                "categories": [
+                                    "api-scripting-and-automation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Adds right-click actions for probable vtable entries so you can rename methods, dump interface skeletons, inspect slot info, set the 'this' parameter, and more...",
+                                "entryPoint": "vtable_context_tools.py",
+                                "idaVersions": ">=9.0,<=9.5",
+                                "keywords": [
+                                    "vtable",
+                                    "context-menu",
+                                    "rename",
+                                    "dump",
+                                    "this-pointer",
+                                    "jump-to"
+                                ],
+                                "license": "UNLICENSED",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "vtable-context-tools",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/oxiKKK/ida-vtable-tools"
+                                },
+                                "version": "1.2.1"
+                            }
+                        },
+                        "sha256": "fc338d42eb2f391843494046ffb506b3dda74ce1a5326f4f976e484976764654",
+                        "url": "https://codeload.github.com/oxiKKK/ida-vtable-tools/legacy.zip/dc322d8b9d1f9dd16dd7743f38fa0fb47bc93e49"
                     }
                 ]
             }
