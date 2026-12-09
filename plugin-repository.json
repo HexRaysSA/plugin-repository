@@ -10496,7 +10496,7 @@
                                 "dependencies": [],
                                 "description": "Anime character themes (color palettes, stickers and wallpapers) for IDA Pro, ported from doki-theme.",
                                 "entryPoint": "doki_theme",
-                                "idaVersions": ">=9.2,<=9.5",
+                                "idaVersions": "==9.2",
                                 "keywords": [
                                     "theme",
                                     "color-palette",
@@ -10524,8 +10524,155 @@
                                 "version": "1.7.0"
                             }
                         },
-                        "sha256": "42419f167a0f34cd0883161cadb080bd7b58a3c3fac422b3ee780e19ba13839a",
-                        "url": "https://github.com/acheron2302/doki-ida/releases/download/v1.7.0/doki-theme-1.7.0.zip"
+                        "sha256": "d211911b0ed1c17858986336159282b28d5f32cb7c937619e392d7515ec41524",
+                        "url": "https://github.com/acheron2302/doki-ida/releases/download/v1.7.0/doki-theme-ida9.2-1.7.0.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "acheron2302@protonmail.com",
+                                        "name": "kishou_yusa"
+                                    }
+                                ],
+                                "categories": [
+                                    "ui-ux-and-visualization"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Anime character themes (color palettes, stickers and wallpapers) for IDA Pro, ported from doki-theme.",
+                                "entryPoint": "doki_theme",
+                                "idaVersions": "==9.3",
+                                "keywords": [
+                                    "theme",
+                                    "color-palette",
+                                    "sticker",
+                                    "wallpaper",
+                                    "ui-ux",
+                                    "appearance",
+                                    "doki-theme",
+                                    "anime"
+                                ],
+                                "license": "MIT",
+                                "logoPath": "doki-theme.png",
+                                "maintainers": [],
+                                "name": "doki-theme",
+                                "platforms": [
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/acheron2302/doki-ida"
+                                },
+                                "version": "1.7.0"
+                            }
+                        },
+                        "sha256": "ba27a54c3a9ec55f6f36df7ed964cd24288dc598564a9a58d8424461fe830b90",
+                        "url": "https://github.com/acheron2302/doki-ida/releases/download/v1.7.0/doki-theme-ida9.3-1.7.0.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "acheron2302@protonmail.com",
+                                        "name": "kishou_yusa"
+                                    }
+                                ],
+                                "categories": [
+                                    "ui-ux-and-visualization"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Anime character themes (color palettes, stickers and wallpapers) for IDA Pro, ported from doki-theme.",
+                                "entryPoint": "doki_theme",
+                                "idaVersions": "==9.4",
+                                "keywords": [
+                                    "theme",
+                                    "color-palette",
+                                    "sticker",
+                                    "wallpaper",
+                                    "ui-ux",
+                                    "appearance",
+                                    "doki-theme",
+                                    "anime"
+                                ],
+                                "license": "MIT",
+                                "logoPath": "doki-theme.png",
+                                "maintainers": [],
+                                "name": "doki-theme",
+                                "platforms": [
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/acheron2302/doki-ida"
+                                },
+                                "version": "1.7.0"
+                            }
+                        },
+                        "sha256": "9279c1343a2273ed96879c098f3a162c937273e9d02be0faea21934cb2da25f9",
+                        "url": "https://github.com/acheron2302/doki-ida/releases/download/v1.7.0/doki-theme-ida9.4-1.7.0.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "acheron2302@protonmail.com",
+                                        "name": "kishou_yusa"
+                                    }
+                                ],
+                                "categories": [
+                                    "ui-ux-and-visualization"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Anime character themes (color palettes, stickers and wallpapers) for IDA Pro, ported from doki-theme.",
+                                "entryPoint": "doki_theme",
+                                "idaVersions": "==9.5",
+                                "keywords": [
+                                    "theme",
+                                    "color-palette",
+                                    "sticker",
+                                    "wallpaper",
+                                    "ui-ux",
+                                    "appearance",
+                                    "doki-theme",
+                                    "anime"
+                                ],
+                                "license": "MIT",
+                                "logoPath": "doki-theme.png",
+                                "maintainers": [],
+                                "name": "doki-theme",
+                                "platforms": [
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/acheron2302/doki-ida"
+                                },
+                                "version": "1.7.0"
+                            }
+                        },
+                        "sha256": "933fb0d1599dbdc79de93fda3ac197fee5da98090db3aa366918af2bb1d60a81",
+                        "url": "https://github.com/acheron2302/doki-ida/releases/download/v1.7.0/doki-theme-ida9.5-1.7.0.zip"
                     }
                 ]
             }

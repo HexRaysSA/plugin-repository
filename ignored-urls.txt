@@ -1262,3 +1262,31 @@ https://codeload.github.com/acheron2302/trex-ida/legacy.zip/d1cadaa4ebadbf258898
 
 # Discovered on 2026-12-09 04:44:34
 https://codeload.github.com/acheron2302/doki-ida/legacy.zip/17a456be6fc077d2dfe86f5c4f4cf227ec08df89
+
+# Discovered on 2026-12-09 08:44:58
+https://codeload.github.com/OmniaSpectrumOfficial/ida-hcli/legacy.zip/02adae21e1e13766be07a60c057eaae19804558c
+https://codeload.github.com/OmniaSpectrumOfficial/ida-hcli/legacy.zip/0425ed4c7dd1e5550d71cb2b9242855b2ab19cd2
+https://codeload.github.com/OmniaSpectrumOfficial/ida-hcli/legacy.zip/05a6b0babfb082f034149093e3449d9091cfe829
+https://codeload.github.com/OmniaSpectrumOfficial/ida-hcli/legacy.zip/08cb8086be8168c6e7f9b7a1fa11d6ce6a8eb125
+https://codeload.github.com/OmniaSpectrumOfficial/ida-hcli/legacy.zip/2c4878d066d60059a9a52521b7871aa313d1d184
+https://codeload.github.com/OmniaSpectrumOfficial/ida-hcli/legacy.zip/312fa80461ad85fb76f32f8b4b005118afe202ba
+https://codeload.github.com/OmniaSpectrumOfficial/ida-hcli/legacy.zip/340fb597baea31e6494d6c39405b713fe86a000a
+https://codeload.github.com/OmniaSpectrumOfficial/ida-hcli/legacy.zip/35444c7d2bf800c0a305ea65c8e9dcfd52e85ca8
+https://codeload.github.com/OmniaSpectrumOfficial/ida-hcli/legacy.zip/38b60ca9d631cc22686efa1ff40de4cbb38ed28c
+https://codeload.github.com/OmniaSpectrumOfficial/ida-hcli/legacy.zip/39a9ba25939af38d1839c3af8ebe7a391142e234
+https://codeload.github.com/OmniaSpectrumOfficial/ida-hcli/legacy.zip/4c4c907d06a5026d5e4c7f291b0bc2d9c427a34b
+https://codeload.github.com/OmniaSpectrumOfficial/ida-hcli/legacy.zip/5cf6ec3238a2b86b79a0f48b2d646a338fe54e37
+https://codeload.github.com/OmniaSpectrumOfficial/ida-hcli/legacy.zip/63162eb064b2f9183cf06568573ddbd73d803ca3
+https://codeload.github.com/OmniaSpectrumOfficial/ida-hcli/legacy.zip/94a85eacf796df97d7e2ca3467ea97ed7429c151
+https://codeload.github.com/OmniaSpectrumOfficial/ida-hcli/legacy.zip/a9dcf331cd6fe638c175556436717fba942ac5e1
+https://codeload.github.com/OmniaSpectrumOfficial/ida-hcli/legacy.zip/c54a92e94591f2b2bf2ee26ea4b85a3abb063afe
+https://codeload.github.com/OmniaSpectrumOfficial/ida-hcli/legacy.zip/ca341eefa9e64b50001bdc63a21f8326b76033a7
+https://codeload.github.com/OmniaSpectrumOfficial/ida-hcli/legacy.zip/d41c1a57dd6cd76b218194e3be86dcce68ffaa0c
+https://codeload.github.com/OmniaSpectrumOfficial/ida-hcli/legacy.zip/d8f8b718292aab335b1a75391c417c2a5a8c5379
+https://codeload.github.com/OmniaSpectrumOfficial/ida-hcli/legacy.zip/dc9e3b851d508e64353faa2db180854a752f0cd4
+https://codeload.github.com/OmniaSpectrumOfficial/ida-hcli/legacy.zip/dcd8d05d65e3e9a687cff9b8a5ae57806f86eac2
+https://codeload.github.com/OmniaSpectrumOfficial/ida-hcli/legacy.zip/df82b2026f0a4202a1b7c30c6db498bbc0f598b6
+https://codeload.github.com/OmniaSpectrumOfficial/ida-hcli/legacy.zip/e347ff323910f3a2e9fdb43443ebc079991a11ed
+https://codeload.github.com/OmniaSpectrumOfficial/ida-hcli/legacy.zip/eaaf16e5878e44c6d51884469ec4bf8393984d69
+https://codeload.github.com/OmniaSpectrumOfficial/ida-hcli/legacy.zip/ff80ef538a7012f4d6cef5b04d0d90e2e51cc802
+https://codeload.github.com/acheron2302/doki-ida/legacy.zip/47469f7bb67d6605826f5c7a2aebdf7ca4e39953
