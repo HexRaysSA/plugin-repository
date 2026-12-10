@@ -41934,6 +41934,288 @@
             }
         },
         {
+            "host": "https://github.com/n0pcc/namespace_folder",
+            "name": "namespace_folder",
+            "versions": {
+                "0.1.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "0x90@n0p.cc",
+                                        "name": "Patrick Wollgast"
+                                    }
+                                ],
+                                "categories": [
+                                    "ui-ux-and-visualization"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Places functions in folders named after their C++ namespaces and classes, and keeps them there as functions are renamed, created and deleted",
+                                "entryPoint": "namespace_folder_entry.py",
+                                "idaVersions": ">=9.5",
+                                "keywords": [
+                                    "c++",
+                                    "namespace",
+                                    "folders",
+                                    "functions"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "namespace_folder",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [
+                                    "ida-domain>=0.6.0",
+                                    "ida-settings>=3.5"
+                                ],
+                                "requiresPython": ">=3.11",
+                                "settings": [
+                                    {
+                                        "choices": null,
+                                        "default": true,
+                                        "documentation": "Enable function folders for namespaces and classes",
+                                        "key": "enabled",
+                                        "name": "Enabled",
+                                        "prompt": true,
+                                        "required": false,
+                                        "secret": false,
+                                        "type": "boolean",
+                                        "validation_pattern": null
+                                    },
+                                    {
+                                        "choices": null,
+                                        "default": "2",
+                                        "documentation": "Maximum depth of nested function folders. Must be a positive integer (1 or greater). Components beyond this depth stay embedded in the function name rather than becoming folders. There is no value for unlimited depth \u2014 pick a large number if you want every namespace component folded.",
+                                        "key": "max_depth",
+                                        "name": "Max Depth",
+                                        "prompt": true,
+                                        "required": false,
+                                        "secret": false,
+                                        "type": "string",
+                                        "validation_pattern": "^[1-9][0-9]*$"
+                                    },
+                                    {
+                                        "choices": null,
+                                        "default": true,
+                                        "documentation": "Leave a function where it is when it sits in a folder that neither its name nor its debug info derives",
+                                        "key": "respect_user_folders",
+                                        "name": "Respect User Folders",
+                                        "prompt": true,
+                                        "required": false,
+                                        "secret": false,
+                                        "type": "boolean",
+                                        "validation_pattern": null
+                                    }
+                                ],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/n0pcc/namespace_folder"
+                                },
+                                "version": "0.1.0"
+                            }
+                        },
+                        "sha256": "4a2502d3e11d8728bff14bafc985582313c9d1984a8cbce4736caf6358551152",
+                        "url": "https://codeload.github.com/n0pcc/namespace_folder/legacy.zip/3ddb2d4ec782d2ceba31ac6512f37ab470b72f72"
+                    }
+                ],
+                "0.2.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "0x90@n0p.cc",
+                                        "name": "Patrick Wollgast"
+                                    }
+                                ],
+                                "categories": [
+                                    "ui-ux-and-visualization"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Places functions in folders named after their C++ namespaces and classes, and keeps them there as functions are renamed, created and deleted",
+                                "entryPoint": "namespace_folder_entry.py",
+                                "idaVersions": ">=9.5",
+                                "keywords": [
+                                    "c++",
+                                    "namespace",
+                                    "folders",
+                                    "functions"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "namespace_folder",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [
+                                    "ida-domain>=0.6.0",
+                                    "ida-settings>=3.5"
+                                ],
+                                "requiresPython": ">=3.12",
+                                "settings": [
+                                    {
+                                        "choices": null,
+                                        "default": false,
+                                        "documentation": "Enable the plugin in a database that opens without a stored choice. A database switched on or off keeps its choice.",
+                                        "key": "auto_run",
+                                        "name": "Auto Run",
+                                        "prompt": true,
+                                        "required": false,
+                                        "secret": false,
+                                        "type": "boolean",
+                                        "validation_pattern": null
+                                    },
+                                    {
+                                        "choices": null,
+                                        "default": "2",
+                                        "documentation": "Maximum depth of nested function folders. Must be a positive integer (1 or greater). Components beyond this depth stay embedded in the function name rather than becoming folders. There is no value for unlimited depth \u2014 pick a large number if you want every namespace component folded.",
+                                        "key": "max_depth",
+                                        "name": "Max Depth",
+                                        "prompt": true,
+                                        "required": false,
+                                        "secret": false,
+                                        "type": "string",
+                                        "validation_pattern": "^[1-9][0-9]*$"
+                                    },
+                                    {
+                                        "choices": null,
+                                        "default": true,
+                                        "documentation": "Leave a function where it is when it sits in a folder that neither its name nor its debug info derives",
+                                        "key": "respect_user_folders",
+                                        "name": "Respect User Folders",
+                                        "prompt": true,
+                                        "required": false,
+                                        "secret": false,
+                                        "type": "boolean",
+                                        "validation_pattern": null
+                                    }
+                                ],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/n0pcc/namespace_folder"
+                                },
+                                "version": "0.2.0"
+                            }
+                        },
+                        "sha256": "890c8ee96b27829bddc5056cda877a55ced596efc327992b57052dd923161a90",
+                        "url": "https://codeload.github.com/n0pcc/namespace_folder/legacy.zip/e0a15e586cf4a2f8748354df99bf8fc602a9cb49"
+                    }
+                ],
+                "0.2.1": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "0x90@n0p.cc",
+                                        "name": "Patrick Wollgast"
+                                    }
+                                ],
+                                "categories": [
+                                    "ui-ux-and-visualization"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Places functions in folders named after their C++ namespaces and classes, and keeps them there as functions are renamed, created and deleted",
+                                "entryPoint": "namespace_folder_entry.py",
+                                "idaVersions": ">=9.5",
+                                "keywords": [
+                                    "c++",
+                                    "namespace",
+                                    "folders",
+                                    "functions"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "namespace_folder",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [
+                                    "ida-domain>=0.6.0",
+                                    "ida-settings>=3.5"
+                                ],
+                                "requiresPython": ">=3.12",
+                                "settings": [
+                                    {
+                                        "choices": null,
+                                        "default": false,
+                                        "documentation": "Enable the plugin in a database that opens without a stored choice. A database switched on or off keeps its choice.",
+                                        "key": "auto_run",
+                                        "name": "Auto Run",
+                                        "prompt": true,
+                                        "required": false,
+                                        "secret": false,
+                                        "type": "boolean",
+                                        "validation_pattern": null
+                                    },
+                                    {
+                                        "choices": null,
+                                        "default": "2",
+                                        "documentation": "Maximum depth of nested function folders. Must be a positive integer (1 or greater). Components beyond this depth stay embedded in the function name rather than becoming folders. There is no value for unlimited depth \u2014 pick a large number if you want every namespace component folded.",
+                                        "key": "max_depth",
+                                        "name": "Max Depth",
+                                        "prompt": true,
+                                        "required": false,
+                                        "secret": false,
+                                        "type": "string",
+                                        "validation_pattern": "^[1-9][0-9]*$"
+                                    },
+                                    {
+                                        "choices": null,
+                                        "default": true,
+                                        "documentation": "Leave a function where it is when it sits in a folder that neither its name nor its debug info derives",
+                                        "key": "respect_user_folders",
+                                        "name": "Respect User Folders",
+                                        "prompt": true,
+                                        "required": false,
+                                        "secret": false,
+                                        "type": "boolean",
+                                        "validation_pattern": null
+                                    }
+                                ],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/n0pcc/namespace_folder"
+                                },
+                                "version": "0.2.1"
+                            }
+                        },
+                        "sha256": "af5f3bcd02770a096139624423ed7001d41b7656cd10663a2b576867942f451a",
+                        "url": "https://codeload.github.com/n0pcc/namespace_folder/legacy.zip/dbc6d0e15fbf37c3a72f9bf9b51b656abc1c4a86"
+                    }
+                ]
+            }
+        },
+        {
             "host": "https://github.com/williballenthin/idawilli",
             "name": "navband-visited",
             "versions": {

@@ -442,3 +442,6 @@ milankovo/listing-toggles
 milankovo/restart-ida
 milankovo/struct-gap-helper
 acheron2302/trex-ida
+
+# Discovered on 2026-12-10 08:46:24
+n0pcc/namespace_folder
