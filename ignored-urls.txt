@@ -1293,3 +1293,8 @@ https://codeload.github.com/acheron2302/doki-ida/legacy.zip/47469f7bb67d6605826f
 
 # Discovered on 2026-12-10 12:48:14
 https://codeload.github.com/rt265/LazyIDA/legacy.zip/f3feb2dcd9882d7d8f63249e51f84c71199b9f40
+
+# Discovered on 2026-12-11 16:42:43
+https://codeload.github.com/rt265/HappyIDA/legacy.zip/3c115343b54d77d3d75307aa31b5e0fb156c326d
+https://codeload.github.com/rt265/HappyIDA/legacy.zip/a8663e01d36af024b6fac95692d845ff0803f82b
+https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/9779198552728637b8e25e0eb3791fe1ed38958f
