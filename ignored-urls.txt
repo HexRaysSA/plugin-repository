@@ -1298,3 +1298,6 @@ https://codeload.github.com/rt265/LazyIDA/legacy.zip/f3feb2dcd9882d7d8f63249e51f
 https://codeload.github.com/rt265/HappyIDA/legacy.zip/3c115343b54d77d3d75307aa31b5e0fb156c326d
 https://codeload.github.com/rt265/HappyIDA/legacy.zip/a8663e01d36af024b6fac95692d845ff0803f82b
 https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/9779198552728637b8e25e0eb3791fe1ed38958f
+
+# Discovered on 2026-12-12 16:40:57
+https://codeload.github.com/19h/ida-codedump/legacy.zip/a81367c034fc069686923b4f7bdcb8ba5124217a
