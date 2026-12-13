@@ -1301,3 +1301,6 @@ https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/9779198552728637b8e
 
 # Discovered on 2026-12-12 16:40:57
 https://codeload.github.com/19h/ida-codedump/legacy.zip/a81367c034fc069686923b4f7bdcb8ba5124217a
+
+# Discovered on 2026-12-13 04:43:16
+https://codeload.github.com/HullaBrian/ida-ttd/legacy.zip/663b1272b32d957a108a3f478413ffed13dbd187
