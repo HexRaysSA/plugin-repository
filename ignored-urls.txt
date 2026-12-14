@@ -1307,3 +1307,25 @@ https://codeload.github.com/HullaBrian/ida-ttd/legacy.zip/663b1272b32d957a108a3f
 
 # Discovered on 2026-12-14 08:45:50
 https://codeload.github.com/acheron2302/trex-ida/legacy.zip/377df81033e6c1c066ac6851bb9687164e0c55db
+
+# Discovered on 2026-12-14 16:40:54
+https://github.com/RevEngAI/plugin-ida/releases/download/v3.31.0/reveng_ida_plugin_linux_x86_64_py3.10.zip
+https://github.com/RevEngAI/plugin-ida/releases/download/v3.31.0/reveng_ida_plugin_linux_x86_64_py3.11.zip
+https://github.com/RevEngAI/plugin-ida/releases/download/v3.31.0/reveng_ida_plugin_linux_x86_64_py3.12.zip
+https://github.com/RevEngAI/plugin-ida/releases/download/v3.31.0/reveng_ida_plugin_linux_x86_64_py3.13.zip
+https://github.com/RevEngAI/plugin-ida/releases/download/v3.31.0/reveng_ida_plugin_linux_x86_64_py3.14.zip
+https://github.com/RevEngAI/plugin-ida/releases/download/v3.31.0/reveng_ida_plugin_macos_arm64_py3.10.zip
+https://github.com/RevEngAI/plugin-ida/releases/download/v3.31.0/reveng_ida_plugin_macos_arm64_py3.11.zip
+https://github.com/RevEngAI/plugin-ida/releases/download/v3.31.0/reveng_ida_plugin_macos_arm64_py3.12.zip
+https://github.com/RevEngAI/plugin-ida/releases/download/v3.31.0/reveng_ida_plugin_macos_arm64_py3.13.zip
+https://github.com/RevEngAI/plugin-ida/releases/download/v3.31.0/reveng_ida_plugin_macos_arm64_py3.14.zip
+https://github.com/RevEngAI/plugin-ida/releases/download/v3.31.0/reveng_ida_plugin_macos_x86_64_py3.10.zip
+https://github.com/RevEngAI/plugin-ida/releases/download/v3.31.0/reveng_ida_plugin_macos_x86_64_py3.11.zip
+https://github.com/RevEngAI/plugin-ida/releases/download/v3.31.0/reveng_ida_plugin_macos_x86_64_py3.12.zip
+https://github.com/RevEngAI/plugin-ida/releases/download/v3.31.0/reveng_ida_plugin_macos_x86_64_py3.13.zip
+https://github.com/RevEngAI/plugin-ida/releases/download/v3.31.0/reveng_ida_plugin_macos_x86_64_py3.14.zip
+https://github.com/RevEngAI/plugin-ida/releases/download/v3.31.0/reveng_ida_plugin_windows_x86_64_py3.10.zip
+https://github.com/RevEngAI/plugin-ida/releases/download/v3.31.0/reveng_ida_plugin_windows_x86_64_py3.11.zip
+https://github.com/RevEngAI/plugin-ida/releases/download/v3.31.0/reveng_ida_plugin_windows_x86_64_py3.12.zip
+https://github.com/RevEngAI/plugin-ida/releases/download/v3.31.0/reveng_ida_plugin_windows_x86_64_py3.13.zip
+https://github.com/RevEngAI/plugin-ida/releases/download/v3.31.0/reveng_ida_plugin_windows_x86_64_py3.14.zip

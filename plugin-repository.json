@@ -46040,6 +46040,69 @@
                         "sha256": "2b59bfda258384612dcd8dd2d08048bef19853fb1b25c8179b5d62fb03d137ec",
                         "url": "https://codeload.github.com/RevEngAI/plugin-ida/legacy.zip/52c5b7c795d747445e61579393e492d641efc0f3"
                     }
+                ],
+                "3.31.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "contact@reveng.ai",
+                                        "name": "RevEng.AI"
+                                    }
+                                ],
+                                "categories": [
+                                    "decompilation",
+                                    "integration-with-third-parties-interoperability",
+                                    "malware-analysis",
+                                    "other"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "The RevEng.AI plugin integrates AI-powered code analysis and decompilation features into IDA Pro, enhancing reverse engineering workflows with advanced machine learning capabilities.",
+                                "entryPoint": "reai_toolkit_entry.py",
+                                "idaVersions": ">=9.0,<=9.5",
+                                "keywords": [
+                                    "reveng.ai",
+                                    "ai",
+                                    "function-matching",
+                                    "binary-similarity",
+                                    "auto-unstrip",
+                                    "ai-decompiler"
+                                ],
+                                "license": "GPL-3.0",
+                                "logoPath": "reai_toolkit/app/components/resources/reveng_ai_logo.jpg",
+                                "maintainers": [],
+                                "name": "revengai",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [
+                                    "requests==2.32.5",
+                                    "loguru==0.7.3",
+                                    "pydantic==2.12.3",
+                                    "revengai==5.0.0",
+                                    "libbs==3.8.1"
+                                ],
+                                "requiresPython": ">=3.10",
+                                "settings": [],
+                                "urls": {
+                                    "homepage": "https://reveng.ai",
+                                    "repository": "https://github.com/RevEngAI/plugin-ida"
+                                },
+                                "version": "3.31.0"
+                            }
+                        },
+                        "sha256": "9a01ad9e5a395c22bcaa0eb0d7a2fc78c3c4ea3e6a4bda0b813fd4c23ffa8beb",
+                        "url": "https://codeload.github.com/RevEngAI/plugin-ida/legacy.zip/a69b0a7c5fd06c02a9983dc3fa2b4557f5c793a9"
+                    }
                 ]
             }
         },
