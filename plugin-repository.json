@@ -51108,6 +51108,57 @@
                         "sha256": "efcb3853a4bb99532ef0109ab3ff448947454ab1c90511f71c1db0b51f13bc98",
                         "url": "https://github.com/acheron2302/trex-ida/releases/download/v1.6.0/trexida-v1.6.0-ida9.2.zip"
                     }
+                ],
+                "1.7.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "acheron2302@protonmail.com",
+                                        "name": "kishou_yusa"
+                                    }
+                                ],
+                                "categories": [
+                                    "decompilation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Reconstructs C types for the variables of a stripped binary from Hex-Rays microcode and writes the recovered structs, unions and pointers back into the IDA database. C++ port of TRex (USENIX Security '25).",
+                                "entryPoint": "trexida",
+                                "idaVersions": "==9.2",
+                                "keywords": [
+                                    "type-reconstruction",
+                                    "struct-recovery",
+                                    "decompilation",
+                                    "hex-rays",
+                                    "microcode",
+                                    "trex"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "trexida-9-2",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/acheron2302/trex-ida"
+                                },
+                                "version": "1.7.0"
+                            }
+                        },
+                        "sha256": "5f56471bbb11f50aae88f0557106c0eb91dedcf58d457e9eaf5b271e84eb6320",
+                        "url": "https://github.com/acheron2302/trex-ida/releases/download/v1.7.0/trexida-v1.7.0-ida9.2.zip"
+                    }
                 ]
             }
         },
@@ -51164,6 +51215,57 @@
                         },
                         "sha256": "dc110f331c39a2ad7e21bdc9822cd2ded56daca230753ffc0c488c610674f6e8",
                         "url": "https://github.com/acheron2302/trex-ida/releases/download/v1.6.0/trexida-v1.6.0-ida9.3.zip"
+                    }
+                ],
+                "1.7.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "acheron2302@protonmail.com",
+                                        "name": "kishou_yusa"
+                                    }
+                                ],
+                                "categories": [
+                                    "decompilation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Reconstructs C types for the variables of a stripped binary from Hex-Rays microcode and writes the recovered structs, unions and pointers back into the IDA database. C++ port of TRex (USENIX Security '25).",
+                                "entryPoint": "trexida",
+                                "idaVersions": "==9.3",
+                                "keywords": [
+                                    "type-reconstruction",
+                                    "struct-recovery",
+                                    "decompilation",
+                                    "hex-rays",
+                                    "microcode",
+                                    "trex"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "trexida-9-3",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/acheron2302/trex-ida"
+                                },
+                                "version": "1.7.0"
+                            }
+                        },
+                        "sha256": "c9e29b98fcf74038eb64905b429ac1c9597178f0a08b6886b5c4f42725f65236",
+                        "url": "https://github.com/acheron2302/trex-ida/releases/download/v1.7.0/trexida-v1.7.0-ida9.3.zip"
                     }
                 ]
             }
@@ -51222,6 +51324,57 @@
                         "sha256": "09ddeb9a802ef4d16c1ef607b3310170ff43ab23e36bb0a376fcc2d147870a7f",
                         "url": "https://github.com/acheron2302/trex-ida/releases/download/v1.6.0/trexida-v1.6.0-ida9.4.zip"
                     }
+                ],
+                "1.7.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "acheron2302@protonmail.com",
+                                        "name": "kishou_yusa"
+                                    }
+                                ],
+                                "categories": [
+                                    "decompilation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Reconstructs C types for the variables of a stripped binary from Hex-Rays microcode and writes the recovered structs, unions and pointers back into the IDA database. C++ port of TRex (USENIX Security '25).",
+                                "entryPoint": "trexida",
+                                "idaVersions": "==9.4",
+                                "keywords": [
+                                    "type-reconstruction",
+                                    "struct-recovery",
+                                    "decompilation",
+                                    "hex-rays",
+                                    "microcode",
+                                    "trex"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "trexida-9-4",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/acheron2302/trex-ida"
+                                },
+                                "version": "1.7.0"
+                            }
+                        },
+                        "sha256": "f968dbc0e992c91edaf22e3a96cbe7a839d59257fe5b01a17a4f0cb578a64a0f",
+                        "url": "https://github.com/acheron2302/trex-ida/releases/download/v1.7.0/trexida-v1.7.0-ida9.4.zip"
+                    }
                 ]
             }
         },
@@ -51278,6 +51431,57 @@
                         },
                         "sha256": "ef582640199317bfef30a59358d553761a1e7c409b1cd84a412589563d653156",
                         "url": "https://github.com/acheron2302/trex-ida/releases/download/v1.6.0/trexida-v1.6.0-ida9.5.zip"
+                    }
+                ],
+                "1.7.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "acheron2302@protonmail.com",
+                                        "name": "kishou_yusa"
+                                    }
+                                ],
+                                "categories": [
+                                    "decompilation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Reconstructs C types for the variables of a stripped binary from Hex-Rays microcode and writes the recovered structs, unions and pointers back into the IDA database. C++ port of TRex (USENIX Security '25).",
+                                "entryPoint": "trexida",
+                                "idaVersions": "==9.5",
+                                "keywords": [
+                                    "type-reconstruction",
+                                    "struct-recovery",
+                                    "decompilation",
+                                    "hex-rays",
+                                    "microcode",
+                                    "trex"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "trexida-9-5",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/acheron2302/trex-ida"
+                                },
+                                "version": "1.7.0"
+                            }
+                        },
+                        "sha256": "5c7e58c283e41e22b8cbdc73bbd38f1f174a6a176042841bb91a6481b042902e",
+                        "url": "https://github.com/acheron2302/trex-ida/releases/download/v1.7.0/trexida-v1.7.0-ida9.5.zip"
                     }
                 ]
             }
