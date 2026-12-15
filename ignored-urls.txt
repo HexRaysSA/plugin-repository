@@ -1364,3 +1364,6 @@ https://github.com/allthingsida/idasql/releases/download/v0.0.21/idasql-v0.0.21-
 https://github.com/allthingsida/idasql/releases/download/v0.0.21/idasql-v0.0.21-ida94-cli.zip
 https://github.com/allthingsida/idasql/releases/download/v0.0.21/idasql-v0.0.21-ida95-arm64-plugin.zip
 https://github.com/allthingsida/idasql/releases/download/v0.0.21/idasql-v0.0.21-ida95-cli.zip
+
+# Discovered on 2026-12-15 04:44:35
+https://codeload.github.com/HullaBrian/ida-ttd/legacy.zip/0c514c1d6a2226703954d279633423113747c55e
