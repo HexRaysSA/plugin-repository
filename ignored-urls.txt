@@ -1367,3 +1367,6 @@ https://github.com/allthingsida/idasql/releases/download/v0.0.21/idasql-v0.0.21-
 
 # Discovered on 2026-12-15 04:44:35
 https://codeload.github.com/HullaBrian/ida-ttd/legacy.zip/0c514c1d6a2226703954d279633423113747c55e
+
+# Discovered on 2026-12-16 16:39:31
+https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/31ba05cfdd78c00e2c639174e8f2a3754d2a3ea3
