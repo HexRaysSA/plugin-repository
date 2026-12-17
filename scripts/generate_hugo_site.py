@@ -22,6 +22,7 @@ from pathlib import Path
 import rich.console
 import rich.progress
 from hcli.lib.ida.plugin.repo.file import JSONFilePluginRepo
+from install_ref import install_refs
 from rich.logging import RichHandler
 
 logger = logging.getLogger(__name__)
@@ -458,6 +459,7 @@ Email: {email}
 def generate_plugin_pages(repo_path: Path, content_path: Path) -> None:
     repo = JSONFilePluginRepo.from_file(repo_path / "plugin-repository.json")
     plugins = repo.get_plugins()
+    refs = install_refs([(p.name, p.host) for p in plugins])
 
     for plugin in rich.progress.track(
         plugins, description="Generating plugin pages", transient=True, console=stderr_console
@@ -497,7 +499,7 @@ title: "{metadata.name}"
 
         plugin_content += f"""<div style="background-color: #f0f8ff; border-left: 4px solid #2196F3; padding: 12px 16px; margin: 16px 0;">
 <strong>Installation</strong>
-<pre style="margin: 8px 0 0 0; background: none; padding: 0;"><code>hcli plugin install {plugin.name}</code></pre>
+<pre style="margin: 8px 0 0 0; background: none; padding: 0;"><code>hcli plugin install {refs[(plugin.name, plugin.host)]}</code></pre>
 </div>
 
 """
