@@ -1391,3 +1391,7 @@ https://codeload.github.com/Wolf-Open/efiXplorer/legacy.zip/241dd3c5bac312d73466
 https://codeload.github.com/Wolf-Open/efiXplorer/legacy.zip/596960fde83f5b8a051e8b03e6f5f696420bc4ae
 https://codeload.github.com/Wolf-Open/efiXplorer/legacy.zip/69a6e1a082ce1bb74cc19d6aa2ba8baa51fb8f72
 https://codeload.github.com/Wolf-Open/efiXplorer/legacy.zip/7cba3e3266891170f08a7f73cce893a628b00486
+
+# Discovered on 2026-12-17 20:40:29
+https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/1ca2cdc2da66a3a23123278d36eee5bfd0a144c0
+https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/6561de5cdb3a16829c89e65a6cdffee58c7fc5c2
