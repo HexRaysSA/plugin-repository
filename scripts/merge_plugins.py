@@ -49,6 +49,8 @@ import semantic_version
 from pydantic import BaseModel
 from rich.logging import RichHandler
 
+from install_ref import install_refs
+
 logger = logging.getLogger(__name__)
 stderr_console = rich.console.Console(stderr=True)
 
@@ -128,6 +130,8 @@ class Plugin(BaseModel):
     metadata: PluginMetadata
     categories: list[str] = []
     versions: dict | None = None
+    # See install_ref.py. None for legacy plugins, which hcli cannot install.
+    install_ref: str | None = None
 
 
 class CombinedOutput(BaseModel):
@@ -841,6 +845,8 @@ def do_merge(
     # ── Transform HCLI plugins ────────────────────────────────────────────────
     output_plugins: list[Plugin] = []
     hcli_count = 0
+    # Over the whole HCLI index: that is what hcli resolves names against.
+    refs = install_refs([(p["name"], p["host"]) for p in hcli_plugins_raw])
 
     for key, p in hcli_map.items():
         parsed = parse_github_url(p.get("host", ""))
@@ -854,6 +860,7 @@ def do_merge(
         tags_from_a = (api_map.get(repo_key, {}).get("metadata") or {}).get("tags") or []
         transformed = transform_hcli_plugin(p, meta, tags_map, readme_url, changelog_url, tags_from_a, get_added_at(owner, repo))
         if transformed:
+            transformed.install_ref = refs[(p["name"], p["host"])]
             output_plugins.append(transformed)
             hcli_count += 1
 
