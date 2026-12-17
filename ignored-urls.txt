@@ -1385,3 +1385,9 @@ https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.2.1/binexport-lin
 https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.2.1/binexport-macos-arm64.zip
 https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.2.1/binexport-macos-x86_64.zip
 https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.2.1/binexport-windows-x86_64.zip
+
+# Discovered on 2026-12-17 08:39:43
+https://codeload.github.com/Wolf-Open/efiXplorer/legacy.zip/241dd3c5bac312d73466c33f9534d5bc8c5277bd
+https://codeload.github.com/Wolf-Open/efiXplorer/legacy.zip/596960fde83f5b8a051e8b03e6f5f696420bc4ae
+https://codeload.github.com/Wolf-Open/efiXplorer/legacy.zip/69a6e1a082ce1bb74cc19d6aa2ba8baa51fb8f72
+https://codeload.github.com/Wolf-Open/efiXplorer/legacy.zip/7cba3e3266891170f08a7f73cce893a628b00486
