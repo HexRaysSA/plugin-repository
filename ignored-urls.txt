@@ -1370,3 +1370,10 @@ https://codeload.github.com/HullaBrian/ida-ttd/legacy.zip/0c514c1d6a2226703954d2
 
 # Discovered on 2026-12-16 16:39:31
 https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/31ba05cfdd78c00e2c639174e8f2a3754d2a3ea3
+
+# Discovered on 2026-12-17 00:47:22
+https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.2.0/binexport-linux-arm64.zip
+https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.2.0/binexport-linux-x86_64.zip
+https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.2.0/binexport-macos-arm64.zip
+https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.2.0/binexport-macos-x86_64.zip
+https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.2.0/binexport-windows-x86_64.zip
