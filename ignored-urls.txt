@@ -1377,3 +1377,11 @@ https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.2.0/binexport-lin
 https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.2.0/binexport-macos-arm64.zip
 https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.2.0/binexport-macos-x86_64.zip
 https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.2.0/binexport-windows-x86_64.zip
+
+# Discovered on 2026-12-17 04:38:54
+https://codeload.github.com/HullaBrian/ida-ttd/legacy.zip/eed0abb9b690f497cce3c1450142728c0828da82
+https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.2.1/binexport-linux-arm64.zip
+https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.2.1/binexport-linux-x86_64.zip
+https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.2.1/binexport-macos-arm64.zip
+https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.2.1/binexport-macos-x86_64.zip
+https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.2.1/binexport-windows-x86_64.zip
