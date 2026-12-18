@@ -1407,3 +1407,15 @@ https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.4.0/binexport-lin
 https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.4.0/binexport-macos-arm64.zip
 https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.4.0/binexport-macos-x86_64.zip
 https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.4.0/binexport-windows-x86_64.zip
+
+# Discovered on 2026-12-18 04:39:31
+https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.5.0/binexport-linux-arm64.zip
+https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.5.0/binexport-linux-x86_64.zip
+https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.5.0/binexport-macos-arm64.zip
+https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.5.0/binexport-macos-x86_64.zip
+https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.5.0/binexport-windows-x86_64.zip
+https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.5.1/binexport-linux-arm64.zip
+https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.5.1/binexport-linux-x86_64.zip
+https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.5.1/binexport-macos-arm64.zip
+https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.5.1/binexport-macos-x86_64.zip
+https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.5.1/binexport-windows-x86_64.zip
