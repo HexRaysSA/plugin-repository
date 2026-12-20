@@ -1391,67 +1391,6 @@
                         },
                         "sha256": "1278ea45a84bd3fc1e56404d4babff67569f94f06ca9891873d827ff46bc5231",
                         "url": "https://codeload.github.com/mahmoudimus/bindiff-ng/legacy.zip/7143dbc50a61add940ef87a9473e94f04e928918"
-                    },
-                    {
-                        "metadata": {
-                            "IDAMetadataDescriptorVersion": 1,
-                            "plugin": {
-                                "authors": [
-                                    {
-                                        "email": "m{_no-spam_}@mahmoudimus.com",
-                                        "name": "Mahmoud Abdelkader"
-                                    }
-                                ],
-                                "categories": [
-                                    "vulnerability-research-and-exploit-development",
-                                    "malware-analysis",
-                                    "decompilation",
-                                    "collaboration-and-productivity"
-                                ],
-                                "components": [],
-                                "configTemplates": [],
-                                "dependencies": [],
-                                "description": "Structural comparison of executable objects. Identifies identical and similar functions across two disassemblies, ports names, comments and local names between them, and highlights what changed between two builds of the same binary. This is the Python plugin, built on Cython bindings to the BinDiff core engine.",
-                                "entryPoint": "python/ida_plugin/bindiff_plugin.py",
-                                "idaVersions": ">=9.0,<=9.4",
-                                "keywords": [
-                                    "binary-diffing",
-                                    "patch-analysis",
-                                    "binary-similarity",
-                                    "function-matching",
-                                    "symbol-porting",
-                                    "malware-analysis",
-                                    "vulnerability-research"
-                                ],
-                                "license": "Apache-2.0",
-                                "logoPath": null,
-                                "maintainers": [],
-                                "name": "BinDiff-NG",
-                                "platforms": [
-                                    "linux-aarch64",
-                                    "linux-x86_64",
-                                    "macos-aarch64",
-                                    "macos-x86_64",
-                                    "windows-aarch64",
-                                    "windows-x86_64"
-                                ],
-                                "pythonDependencies": [
-                                    "bindiff-ng @ https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.1.1/bindiff_ng-8.1.1-cp313-cp313-macosx_10_15_universal2.whl ; sys_platform == 'darwin' and python_version == '3.13'",
-                                    "bindiff-ng @ https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.1.1/bindiff_ng-8.1.1-cp313-cp313-manylinux_2_28_aarch64.whl ; sys_platform == 'linux' and platform_machine == 'aarch64' and python_version == '3.13'",
-                                    "bindiff-ng @ https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.1.1/bindiff_ng-8.1.1-cp313-cp313-manylinux_2_28_x86_64.whl ; sys_platform == 'linux' and platform_machine == 'x86_64' and python_version == '3.13'",
-                                    "bindiff-ng @ https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.1.1/bindiff_ng-8.1.1-cp313-cp313-win_amd64.whl ; sys_platform == 'win32' and python_version == '3.13'"
-                                ],
-                                "requiresPython": null,
-                                "settings": [],
-                                "urls": {
-                                    "homepage": "https://github.com/google/bindiff",
-                                    "repository": "https://github.com/mahmoudimus/bindiff-ng"
-                                },
-                                "version": "8.1.1"
-                            }
-                        },
-                        "sha256": "4f0158e5a14dbd375d42b739e627d4541e162d24b93ea578798e9afb1dc030ed",
-                        "url": "https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.1.1/bindiff-plugin-v8.1.1.zip"
                     }
                 ],
                 "8.1.2": [
@@ -2523,6 +2462,125 @@
                         },
                         "sha256": "3028eed2dcc74bff79bc43e36ab672c4807acbc95c563103d769120e01c915e5",
                         "url": "https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.5.1/bindiff-plugin-v8.5.1.zip"
+                    }
+                ],
+                "8.6.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "m{_no-spam_}@mahmoudimus.com",
+                                        "name": "Mahmoud Abdelkader"
+                                    }
+                                ],
+                                "categories": [
+                                    "vulnerability-research-and-exploit-development",
+                                    "malware-analysis",
+                                    "decompilation",
+                                    "collaboration-and-productivity"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Structural comparison of executable objects. Identifies identical and similar functions across two disassemblies, ports names, comments and local names between them, and highlights what changed between two builds of the same binary. This is the Python plugin, built on Cython bindings to the BinDiff core engine.",
+                                "entryPoint": "python/ida_plugin/bindiff_plugin.py",
+                                "idaVersions": ">=9.0,<=9.4",
+                                "keywords": [
+                                    "binary-diffing",
+                                    "patch-analysis",
+                                    "binary-similarity",
+                                    "function-matching",
+                                    "symbol-porting",
+                                    "malware-analysis",
+                                    "vulnerability-research"
+                                ],
+                                "license": "Apache-2.0",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "BinDiff-NG",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": "https://github.com/google/bindiff",
+                                    "repository": "https://github.com/mahmoudimus/bindiff-ng"
+                                },
+                                "version": "8.6.0"
+                            }
+                        },
+                        "sha256": "36ccf03096892d8084f0cad5367ac8876031c2341385e451db2ab00ede54603a",
+                        "url": "https://codeload.github.com/mahmoudimus/bindiff-ng/legacy.zip/49aae9711f35d409ae2cad9d6115def5e463f173"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "m{_no-spam_}@mahmoudimus.com",
+                                        "name": "Mahmoud Abdelkader"
+                                    }
+                                ],
+                                "categories": [
+                                    "vulnerability-research-and-exploit-development",
+                                    "malware-analysis",
+                                    "decompilation",
+                                    "collaboration-and-productivity"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Structural comparison of executable objects. Identifies identical and similar functions across two disassemblies, ports names, comments and local names between them, and highlights what changed between two builds of the same binary. This is the Python plugin, built on Cython bindings to the BinDiff core engine.",
+                                "entryPoint": "python/ida_plugin/bindiff_plugin.py",
+                                "idaVersions": ">=9.0,<=9.4",
+                                "keywords": [
+                                    "binary-diffing",
+                                    "patch-analysis",
+                                    "binary-similarity",
+                                    "function-matching",
+                                    "symbol-porting",
+                                    "malware-analysis",
+                                    "vulnerability-research"
+                                ],
+                                "license": "Apache-2.0",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "BinDiff-NG",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [
+                                    "bindiff-ng @ https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.6.0/bindiff_ng-8.6.0-cp310-abi3-macosx_10_15_universal2.whl ; sys_platform == 'darwin' and python_version >= '3.10'",
+                                    "bindiff-ng @ https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.6.0/bindiff_ng-8.6.0-cp310-abi3-manylinux_2_28_aarch64.whl ; sys_platform == 'linux' and platform_machine == 'aarch64' and python_version >= '3.10'",
+                                    "bindiff-ng @ https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.6.0/bindiff_ng-8.6.0-cp310-abi3-manylinux_2_28_x86_64.whl ; sys_platform == 'linux' and platform_machine == 'x86_64' and python_version >= '3.10'",
+                                    "bindiff-ng @ https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.6.0/bindiff_ng-8.6.0-cp310-abi3-win_amd64.whl ; sys_platform == 'win32' and python_version >= '3.10'"
+                                ],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": "https://github.com/google/bindiff",
+                                    "repository": "https://github.com/mahmoudimus/bindiff-ng"
+                                },
+                                "version": "8.6.0"
+                            }
+                        },
+                        "sha256": "f35785e8d9c4fc248605fb089a611c8da531117312ddc749a3bffe75f9a033de",
+                        "url": "https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.6.0/bindiff-plugin-v8.6.0.zip"
                     }
                 ]
             }
