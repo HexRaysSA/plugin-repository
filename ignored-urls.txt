@@ -1442,3 +1442,6 @@ https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.7.0/binexport-win
 
 # Discovered on 2026-12-21 09:59:37
 https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/fd64b99bcc456481925f7a271abb3d6d69bfea20
+
+# Discovered on 2026-12-21 20:39:08
+https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/70483379f948838479c4a87b35872fcfe677a94a
