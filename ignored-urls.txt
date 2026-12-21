@@ -1439,3 +1439,6 @@ https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.7.0/binexport-lin
 https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.7.0/binexport-macos-arm64.zip
 https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.7.0/binexport-macos-x86_64.zip
 https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.7.0/binexport-windows-x86_64.zip
+
+# Discovered on 2026-12-21 09:59:37
+https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/fd64b99bcc456481925f7a271abb3d6d69bfea20
