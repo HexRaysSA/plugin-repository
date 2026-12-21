@@ -7,6 +7,8 @@
 #      github-metadata.json   GitHub repo metadata (stars, forks, dates, topics)
 #   Catalog-entry dates (added_at) are reconstructed from the git history of the
 #   HCLI index (plugin-repository.json) — no separate known-repositories input.
+#      download stats         Optional: download counts per HCLI plugin from the
+#                             Hex-Rays API (see download_stats.py)
 #
 # Output:
 #   combined.json     All plugins (HCLI + legacy), enriched and ready for the UI
@@ -20,6 +22,7 @@
 #     --api api-plugins.json \
 #     --metadata public/plugins/github.com/repositories-metadata.json \
 #     --mirror-dir public/plugins/ \
+#     --download-stats https://api.eu.hex-rays.com/api/plugins/community/stats \
 #     --out public/plugins/
 #
 # /// script
@@ -49,6 +52,7 @@ import semantic_version
 from pydantic import BaseModel
 from rich.logging import RichHandler
 
+from download_stats import load_download_stats
 from install_ref import install_refs
 
 logger = logging.getLogger(__name__)
@@ -104,6 +108,11 @@ class DynamicMetadata(BaseModel):
     default_branch: str = "master"
     owner_avatar_url: str | None = None
     owner_type: str | None = None
+    # Download redirects from the Hex-Rays API: the stats window (30 days) and all time.
+    # None when unknown (legacy plugins, which hcli cannot install, or no stats this
+    # build); 0 when the plugin was simply not downloaded.
+    downloads_recent: int | None = None
+    downloads_total: int | None = None
 
 
 class PluginMetadata(BaseModel):
@@ -718,6 +727,7 @@ def do_merge(
     metadata_path: Path | None,
     out_path: Path,
     mirror_dir: Path | None = None,
+    download_stats_source: str | None = None,
 ) -> None:
     # ── Load inputs ──────────────────────────────────────────────────────────
     logger.info("Loading inputs...")
@@ -760,6 +770,7 @@ def do_merge(
 
     tags_map = build_tags_map(tags_array)
     added_at_map = build_added_at_map(hcli_path)
+    download_stats = load_download_stats(download_stats_source)
 
     def get_added_at(owner: str, repo: str) -> str | None:
         return added_at_map.get(f"{owner}/{repo}".lower())
@@ -861,6 +872,9 @@ def do_merge(
         transformed = transform_hcli_plugin(p, meta, tags_map, readme_url, changelog_url, tags_from_a, get_added_at(owner, repo))
         if transformed:
             transformed.install_ref = refs[(p["name"], p["host"])]
+            if download_stats is not None:
+                dyn = transformed.metadata.dynamic_metadata
+                dyn.downloads_recent, dyn.downloads_total = download_stats.get((p["name"], p["host"]), (0, 0))
             output_plugins.append(transformed)
             hcli_count += 1
 
@@ -889,6 +903,15 @@ def do_merge(
     # typo or owner/repo case mismatch would otherwise yield zero coverage silently.
     added_count = sum(1 for p in output_plugins if p.metadata.dynamic_metadata.added_at)
     logger.info("Catalog-entry dates: %d/%d plugins have added_at", added_count, len(output_plugins))
+    if download_stats is not None:
+        downloaded = sum(1 for p in output_plugins if p.metadata.dynamic_metadata.downloads_total)
+        logger.info("Download stats: %d/%d HCLI plugins have downloads", downloaded, hcli_count)
+        # Stats keys the index no longer has: renamed or removed plugins, or a host
+        # spelled differently from the index — the last one would hide real counts.
+        index_keys = {(p["name"], p["host"]) for p in hcli_plugins_raw}
+        unmatched = [k for k in download_stats if k not in index_keys]
+        if unmatched:
+            logger.info("Download stats for %d plugins not in the index: %s", len(unmatched), unmatched[:10])
     if added_at_map and added_count == 0:
         logger.warning("index history yielded %d dates but no plugin matched — check owner/repo keys",
                        len(added_at_map))
@@ -937,6 +960,9 @@ def main() -> None:
                         help="Output directory for combined.json")
     parser.add_argument("--mirror-dir", type=Path, default=None,
                         help="Local mirror directory (e.g. public/plugins/) — avoids GitHub HTTP requests for HCLI plugins")
+    parser.add_argument("--download-stats", default=None,
+                        help="Download stats URL (the API's /api/plugins/community/stats) — optional; "
+                             "unreachable means no counts, never a failed build")
     parser.add_argument("--verbose", action="store_true")
     args = parser.parse_args()
 
@@ -965,6 +991,7 @@ def main() -> None:
         metadata_path=args.metadata,
         out_path=args.out,
         mirror_dir=args.mirror_dir,
+        download_stats_source=args.download_stats,
     )
 
 

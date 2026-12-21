@@ -64,6 +64,7 @@ merge-plugins:
         --api api-plugins.json \
         --metadata public/plugins/github.com/repositories-metadata.json \
         --mirror-dir public/plugins/ \
+        --download-stats https://api.eu.hex-rays.com/api/plugins/community/stats \
         --out public/plugins/
 
 
