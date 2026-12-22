@@ -1448,3 +1448,13 @@ https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/70483379f948838479c
 
 # Discovered on 2026-12-22 04:39:02
 https://codeload.github.com/allthingsida/idasql/legacy.zip/589c0036369b0fc1d4058ecf3c1186dd7c0c72a3
+
+# Discovered on 2026-12-22 08:39:33
+https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/cd4ec526db748eb889f6ade172d86fa0f197b1d8
+https://github.com/allthingsida/idasql/releases/download/v0.0.22/idasql-v0.0.22-ida92-cli.zip
+https://github.com/allthingsida/idasql/releases/download/v0.0.22/idasql-v0.0.22-ida93-arm64-plugin.zip
+https://github.com/allthingsida/idasql/releases/download/v0.0.22/idasql-v0.0.22-ida93-cli.zip
+https://github.com/allthingsida/idasql/releases/download/v0.0.22/idasql-v0.0.22-ida94-arm64-plugin.zip
+https://github.com/allthingsida/idasql/releases/download/v0.0.22/idasql-v0.0.22-ida94-cli.zip
+https://github.com/allthingsida/idasql/releases/download/v0.0.22/idasql-v0.0.22-ida95-arm64-plugin.zip
+https://github.com/allthingsida/idasql/releases/download/v0.0.22/idasql-v0.0.22-ida95-cli.zip
