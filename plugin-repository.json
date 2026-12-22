@@ -24895,60 +24895,6 @@
             "host": "https://github.com/hexrayssa/ida-mcp",
             "name": "ida-mcp",
             "versions": {
-                "2026.915.3": [
-                    {
-                        "metadata": {
-                            "IDAMetadataDescriptorVersion": 1,
-                            "plugin": {
-                                "authors": [
-                                    {
-                                        "email": "support@hex-rays.com",
-                                        "name": "Hex-Rays SA"
-                                    }
-                                ],
-                                "categories": [
-                                    "api-scripting-and-automation"
-                                ],
-                                "components": [],
-                                "configTemplates": [],
-                                "dependencies": [],
-                                "description": "Expose IDA GUI databases through IDA Nexus for the official IDA MCP server.",
-                                "entryPoint": "ida_mcp_plugin.py",
-                                "idaVersions": ">=9.4,<=9.5",
-                                "keywords": [
-                                    "python",
-                                    "automation",
-                                    "mcp",
-                                    "ai"
-                                ],
-                                "license": "MIT",
-                                "logoPath": null,
-                                "maintainers": [],
-                                "name": "ida-mcp",
-                                "platforms": [
-                                    "linux-aarch64",
-                                    "linux-x86_64",
-                                    "macos-aarch64",
-                                    "macos-x86_64",
-                                    "windows-aarch64",
-                                    "windows-x86_64"
-                                ],
-                                "pythonDependencies": [
-                                    "ida-nexus>=0.11.2"
-                                ],
-                                "requiresPython": null,
-                                "settings": [],
-                                "urls": {
-                                    "homepage": null,
-                                    "repository": "https://github.com/HexRaysSA/ida-mcp"
-                                },
-                                "version": "2026.915.3"
-                            }
-                        },
-                        "sha256": "25582760db22f3927b6423b1b1f2d35d3da8a399751a3ee50e072efd4704b699",
-                        "url": "https://codeload.github.com/HexRaysSA/ida-mcp/legacy.zip/3b768cd7feff55cb5f3c206a3be554a1702a7134"
-                    }
-                ],
                 "2026.916.1": [
                     {
                         "metadata": {
@@ -25649,58 +25595,6 @@
                         },
                         "sha256": "f79defdf29f7105e7aa8e013ebdaa868a44b1c758151402c0371d0cacbd45f57",
                         "url": "https://codeload.github.com/HexRaysSA/ida-mcp/legacy.zip/cb2735f4ef8fbb31c666c411f4c8819ff42e25cb"
-                    },
-                    {
-                        "metadata": {
-                            "IDAMetadataDescriptorVersion": 1,
-                            "plugin": {
-                                "authors": [
-                                    {
-                                        "email": "support@hex-rays.com",
-                                        "name": "Hex-Rays SA"
-                                    }
-                                ],
-                                "categories": [
-                                    "api-scripting-and-automation"
-                                ],
-                                "components": [],
-                                "configTemplates": [],
-                                "dependencies": [],
-                                "description": "Expose IDA GUI databases through IDA Nexus for the official IDA MCP server.",
-                                "entryPoint": "ida_mcp_plugin.py",
-                                "idaVersions": ">=9.4",
-                                "keywords": [
-                                    "python",
-                                    "automation",
-                                    "mcp",
-                                    "ai"
-                                ],
-                                "license": "MIT",
-                                "logoPath": null,
-                                "maintainers": [],
-                                "name": "ida-mcp",
-                                "platforms": [
-                                    "linux-aarch64",
-                                    "linux-x86_64",
-                                    "macos-aarch64",
-                                    "macos-x86_64",
-                                    "windows-aarch64",
-                                    "windows-x86_64"
-                                ],
-                                "pythonDependencies": [
-                                    "ida-nexus>=0.13.0"
-                                ],
-                                "requiresPython": ">=3.11",
-                                "settings": [],
-                                "urls": {
-                                    "homepage": null,
-                                    "repository": "https://github.com/HexRaysSA/ida-mcp"
-                                },
-                                "version": "20260929.0.1"
-                            }
-                        },
-                        "sha256": "b5e9856bc2e0f72a8b2d2cf11c49a8d3d9efe643509ac75ada97da1ac1ee487d",
-                        "url": "https://github.com/HexRaysSA/ida-mcp/releases/download/v20260929.0.1/ida-mcp-plugin-20260929.0.1.zip"
                     }
                 ],
                 "20260930.0.1": [
@@ -26763,6 +26657,112 @@
                         },
                         "sha256": "4834733d89d7b48c9dfce0a00d203ad63f81f41c4aebf4c6f2b9a8409be3d46b",
                         "url": "https://github.com/HexRaysSA/ida-mcp/releases/download/v20261207.0.1/ida-mcp-plugin-20261207.0.1.zip"
+                    }
+                ],
+                "20261222.0.1": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "support@hex-rays.com",
+                                        "name": "Hex-Rays SA"
+                                    }
+                                ],
+                                "categories": [
+                                    "api-scripting-and-automation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Expose IDA GUI databases through IDA Nexus for the official IDA MCP server.",
+                                "entryPoint": "ida_mcp_plugin.py",
+                                "idaVersions": ">=9.4",
+                                "keywords": [
+                                    "python",
+                                    "automation",
+                                    "mcp",
+                                    "ai"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "ida-mcp",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [
+                                    "ida-nexus>=0.15.0"
+                                ],
+                                "requiresPython": ">=3.11",
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/HexRaysSA/ida-mcp"
+                                },
+                                "version": "20261222.0.1"
+                            }
+                        },
+                        "sha256": "08519cdf6231c26ca19f14e01d4363d1734cdab7895280a6cc029c3d2abeb77b",
+                        "url": "https://codeload.github.com/HexRaysSA/ida-mcp/legacy.zip/a0af4f052f455ec6c0d10ae0c7687b7cf48bee05"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "support@hex-rays.com",
+                                        "name": "Hex-Rays SA"
+                                    }
+                                ],
+                                "categories": [
+                                    "api-scripting-and-automation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Expose IDA GUI databases through IDA Nexus for the official IDA MCP server.",
+                                "entryPoint": "ida_mcp_plugin.py",
+                                "idaVersions": ">=9.4",
+                                "keywords": [
+                                    "python",
+                                    "automation",
+                                    "mcp",
+                                    "ai"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "ida-mcp",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [
+                                    "ida-nexus>=0.15.0"
+                                ],
+                                "requiresPython": ">=3.11",
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/HexRaysSA/ida-mcp"
+                                },
+                                "version": "20261222.0.1"
+                            }
+                        },
+                        "sha256": "c1e65da6feeab48551a36d6962d2bebfe17622af8774d17e873206c24ea1be8e",
+                        "url": "https://github.com/HexRaysSA/ida-mcp/releases/download/v20261222.0.1/ida-mcp-plugin-20261222.0.1.zip"
                     }
                 ]
             }
@@ -28752,60 +28752,6 @@
             "host": "https://github.com/hexrayssa/ida-nexus",
             "name": "ida-nexus",
             "versions": {
-                "0.10.1": [
-                    {
-                        "metadata": {
-                            "IDAMetadataDescriptorVersion": 1,
-                            "plugin": {
-                                "authors": [
-                                    {
-                                        "email": "support@hex-rays.com",
-                                        "name": "Hex-Rays SA"
-                                    }
-                                ],
-                                "categories": [
-                                    "api-scripting-and-automation"
-                                ],
-                                "components": [],
-                                "configTemplates": [],
-                                "dependencies": [],
-                                "description": "Authenticated local Python execution for IDA GUI and command-line idalib sessions.",
-                                "entryPoint": "ida_nexus_plugin.py",
-                                "idaVersions": ">=9.4,<=10.0,!=9.5",
-                                "keywords": [
-                                    "python",
-                                    "automation",
-                                    "idalib",
-                                    "ai"
-                                ],
-                                "license": "MIT",
-                                "logoPath": null,
-                                "maintainers": [],
-                                "name": "ida-nexus",
-                                "platforms": [
-                                    "linux-aarch64",
-                                    "linux-x86_64",
-                                    "macos-aarch64",
-                                    "macos-x86_64",
-                                    "windows-aarch64",
-                                    "windows-x86_64"
-                                ],
-                                "pythonDependencies": [
-                                    "ida-nexus==0.10.1"
-                                ],
-                                "requiresPython": null,
-                                "settings": [],
-                                "urls": {
-                                    "homepage": null,
-                                    "repository": "https://github.com/HexRaysSA/ida-nexus"
-                                },
-                                "version": "0.10.1"
-                            }
-                        },
-                        "sha256": "62a033d1252be5851efa4422544f7d91f9e7440bc240c693831a8d6d13ed8391",
-                        "url": "https://codeload.github.com/HexRaysSA/ida-nexus/legacy.zip/0232dc60fa549fc5065d2cc4afc5afea8404ba41"
-                    }
-                ],
                 "0.10.2": [
                     {
                         "metadata": {
@@ -29560,58 +29506,6 @@
                         },
                         "sha256": "506c11bf2a8654f28b108494eed8f619c0045a026b57de36d1352845f6e3acfa",
                         "url": "https://codeload.github.com/HexRaysSA/ida-nexus/legacy.zip/c470ed0a2c1671ce8ee5217d0131f4bcd79d58df"
-                    },
-                    {
-                        "metadata": {
-                            "IDAMetadataDescriptorVersion": 1,
-                            "plugin": {
-                                "authors": [
-                                    {
-                                        "email": "support@hex-rays.com",
-                                        "name": "Hex-Rays SA"
-                                    }
-                                ],
-                                "categories": [
-                                    "api-scripting-and-automation"
-                                ],
-                                "components": [],
-                                "configTemplates": [],
-                                "dependencies": [],
-                                "description": "Authenticated local Python execution for IDA GUI and command-line idalib sessions.",
-                                "entryPoint": "ida_nexus_plugin.py",
-                                "idaVersions": ">=9.4",
-                                "keywords": [
-                                    "python",
-                                    "automation",
-                                    "idalib",
-                                    "ai"
-                                ],
-                                "license": "MIT",
-                                "logoPath": null,
-                                "maintainers": [],
-                                "name": "ida-nexus",
-                                "platforms": [
-                                    "linux-aarch64",
-                                    "linux-x86_64",
-                                    "macos-aarch64",
-                                    "macos-x86_64",
-                                    "windows-aarch64",
-                                    "windows-x86_64"
-                                ],
-                                "pythonDependencies": [
-                                    "ida-nexus==0.13.0"
-                                ],
-                                "requiresPython": null,
-                                "settings": [],
-                                "urls": {
-                                    "homepage": null,
-                                    "repository": "https://github.com/HexRaysSA/ida-nexus"
-                                },
-                                "version": "0.13.0"
-                            }
-                        },
-                        "sha256": "776c9dc6ffb25330f9e080566958d474fe77bfe2f77aa927ecf1ad5f555e1a77",
-                        "url": "https://github.com/HexRaysSA/ida-nexus/releases/download/v0.13.0/ida-nexus-plugin-0.13.0.zip"
                     }
                 ],
                 "0.13.1": [
@@ -30566,6 +30460,112 @@
                         },
                         "sha256": "8dbefffc91afc31a0d4427e035f2099991fd6c070103d4ee6b8f62d3763bfb9e",
                         "url": "https://github.com/HexRaysSA/ida-nexus/releases/download/v0.14.4/ida-nexus-plugin-0.14.4.zip"
+                    }
+                ],
+                "0.15.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "support@hex-rays.com",
+                                        "name": "Hex-Rays SA"
+                                    }
+                                ],
+                                "categories": [
+                                    "api-scripting-and-automation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Authenticated local Python execution for IDA GUI and command-line idalib sessions.",
+                                "entryPoint": "ida_nexus_plugin.py",
+                                "idaVersions": ">=9.4",
+                                "keywords": [
+                                    "python",
+                                    "automation",
+                                    "idalib",
+                                    "ai"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "ida-nexus",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [
+                                    "ida-nexus>=0.15.0"
+                                ],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/HexRaysSA/ida-nexus"
+                                },
+                                "version": "0.15.0"
+                            }
+                        },
+                        "sha256": "20107d2101f96a3398e6a8deaa06335cd8719090952bf6f7a6ac0489b80dffbd",
+                        "url": "https://codeload.github.com/HexRaysSA/ida-nexus/legacy.zip/8f731caa05efbd6286fca2552bfbbf6c6c05e7e3"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "support@hex-rays.com",
+                                        "name": "Hex-Rays SA"
+                                    }
+                                ],
+                                "categories": [
+                                    "api-scripting-and-automation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Authenticated local Python execution for IDA GUI and command-line idalib sessions.",
+                                "entryPoint": "ida_nexus_plugin.py",
+                                "idaVersions": ">=9.4",
+                                "keywords": [
+                                    "python",
+                                    "automation",
+                                    "idalib",
+                                    "ai"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "ida-nexus",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [
+                                    "ida-nexus>=0.15.0"
+                                ],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/HexRaysSA/ida-nexus"
+                                },
+                                "version": "0.15.0"
+                            }
+                        },
+                        "sha256": "a41564fcc3067b2136858de840d953a4ab0e949d74fbed4202bdc288a4614ae1",
+                        "url": "https://github.com/HexRaysSA/ida-nexus/releases/download/v0.15.0/ida-nexus-plugin-0.15.0.zip"
                     }
                 ]
             }
