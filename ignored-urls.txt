@@ -1445,3 +1445,6 @@ https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/fd64b99bcc456481925
 
 # Discovered on 2026-12-21 20:39:08
 https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/70483379f948838479c4a87b35872fcfe677a94a
+
+# Discovered on 2026-12-22 04:39:02
+https://codeload.github.com/allthingsida/idasql/legacy.zip/589c0036369b0fc1d4058ecf3c1186dd7c0c72a3
