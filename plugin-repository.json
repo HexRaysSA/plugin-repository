@@ -50714,6 +50714,70 @@
                         "sha256": "17e10614ffd591b40be2ce196316c497cdf8209cb65e4e82a32c940fe3f82ab3",
                         "url": "https://codeload.github.com/mahmoudimus/ida-sigmaker/legacy.zip/0b3b9496e98f00531951c1eb7a2dac1f07470033"
                     }
+                ],
+                "2.0.0-rc.3": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "m{_no-spam_}@mahmoudimus.com",
+                                        "name": "Mahmoud Abdelkader"
+                                    }
+                                ],
+                                "categories": [
+                                    "collaboration-and-productivity",
+                                    "decompilation",
+                                    "debugging-and-tracing"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Create and search resilient byte signatures for functions and addresses in IDA Pro, with processor-aware operand wildcarding for x86, x64, ARMv6-M Thumb, ARMv7 A32, AArch64, MIPS, and MIPSEL binaries.",
+                                "entryPoint": "plugin.py",
+                                "idaVersions": ">=9.0,<=10.0",
+                                "keywords": [
+                                    "binary-patterns",
+                                    "function-identification",
+                                    "x86",
+                                    "x64",
+                                    "arm",
+                                    "armv7",
+                                    "aarch64",
+                                    "thumb",
+                                    "mips",
+                                    "mipsel",
+                                    "signature-generation",
+                                    "signature-search"
+                                ],
+                                "license": "MIT",
+                                "logoPath": "assets/sigmaker-logo.png",
+                                "maintainers": [],
+                                "name": "SigMaker",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [
+                                    "sigmaker==2.0.0-rc.3"
+                                ],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": "https://mahmoudimus.com",
+                                    "repository": "https://github.com/mahmoudimus/ida-sigmaker"
+                                },
+                                "version": "2.0.0-rc.3"
+                            }
+                        },
+                        "sha256": "05a2b58148279dfc1602c4d74e71233c49f4c69910cbd55737c4e3ca95dd99f8",
+                        "url": "https://codeload.github.com/mahmoudimus/ida-sigmaker/legacy.zip/4f1e4222e573f253e21191298bc5d16c521cc573"
+                    }
                 ]
             }
         },
