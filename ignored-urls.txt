@@ -1461,3 +1461,6 @@ https://github.com/allthingsida/idasql/releases/download/v0.0.22/idasql-v0.0.22-
 
 # Discovered on 2026-12-22 12:40:54
 https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/a5a8e972b550758ecbac7230c012cf4d2aeb2a47
+
+# Discovered on 2026-12-22 20:39:39
+https://codeload.github.com/allthingsida/strikeout/legacy.zip/0204cf28d36658b7153590c04c0e29d566cdc018
