@@ -8613,6 +8613,73 @@
                         "sha256": "bf3df37fd262b5949841a98494f08df1e35ca3d420f3f115c68c2cd5376f6db4",
                         "url": "https://codeload.github.com/w00tzenheimer/d810-ng/legacy.zip/a5901cc2c18399e79f64e9b1c32cacb06921a7d2"
                     }
+                ],
+                "1.0.3": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "w00tzenheimer@gmail.com",
+                                        "name": "w00tzenheimer"
+                                    },
+                                    {
+                                        "email": "mabdelkader@gmail.com",
+                                        "name": "Mahmoud Abdelkader"
+                                    },
+                                    {
+                                        "email": "boris.batteux@eshard.com",
+                                        "name": "Boris Batteux"
+                                    }
+                                ],
+                                "categories": [
+                                    "decompilation",
+                                    "debugging-and-tracing",
+                                    "deobfuscation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "D810-ng (Next Generation) is an updated, tested, refactored, and optimized IDA Pro plugin that serves as a framework and deobfuscation harness used to deobfuscate code at decompilation time by modifying IDA Pro microcode.",
+                                "entryPoint": "d810ng.py",
+                                "idaVersions": ">=9.0",
+                                "keywords": [
+                                    "deobfuscation",
+                                    "hex-rays",
+                                    "microcode",
+                                    "mixed-boolean-arithmetic",
+                                    "mba",
+                                    "control-flow-flattening",
+                                    "unflattening"
+                                ],
+                                "license": "AGPL-3.0-only",
+                                "logoPath": "resources/d810ng-logo.png",
+                                "maintainers": [],
+                                "name": "d810-ng",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [
+                                    "d810-ng==1.0.3"
+                                ],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/w00tzenheimer/d810-ng"
+                                },
+                                "version": "1.0.3"
+                            }
+                        },
+                        "sha256": "0f99a222ebe8b5c8f4956c0371dc110f47de72d4ed4a2572ecc439b26d70d249",
+                        "url": "https://codeload.github.com/w00tzenheimer/d810-ng/legacy.zip/3587090b071915e21e32105c6432aa6f16b4c270"
+                    }
                 ]
             }
         },

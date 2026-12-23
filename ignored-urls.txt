@@ -1475,3 +1475,6 @@ https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.8.0/binexport-win
 
 # Discovered on 2026-12-23 04:38:40
 https://codeload.github.com/buksnai/ida-cyberchef/legacy.zip/9ec70a25f2d6daeb9c633c522c52e2805744e4eb
+
+# Discovered on 2026-12-23 08:38:46
+https://codeload.github.com/buksnaiti/ida-cyberchef/legacy.zip/9ec70a25f2d6daeb9c633c522c52e2805744e4eb
