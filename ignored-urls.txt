@@ -1472,3 +1472,6 @@ https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.8.0/binexport-lin
 https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.8.0/binexport-macos-arm64.zip
 https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.8.0/binexport-macos-x86_64.zip
 https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.8.0/binexport-windows-x86_64.zip
+
+# Discovered on 2026-12-23 04:38:40
+https://codeload.github.com/buksnai/ida-cyberchef/legacy.zip/9ec70a25f2d6daeb9c633c522c52e2805744e4eb
