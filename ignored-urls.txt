@@ -1478,3 +1478,9 @@ https://codeload.github.com/buksnai/ida-cyberchef/legacy.zip/9ec70a25f2d6daeb9c6
 
 # Discovered on 2026-12-23 08:38:46
 https://codeload.github.com/buksnaiti/ida-cyberchef/legacy.zip/9ec70a25f2d6daeb9c633c522c52e2805744e4eb
+
+# Discovered on 2026-12-23 16:40:21
+https://codeload.github.com/buzzer-re/Rikugan/legacy.zip/faab1b301dbb78158983c424a250d8006732f23f
+https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/89bfe7a40c4882439217155058732d5b8a61f83d
+https://github.com/buzzer-re/Rikugan/releases/download/v2.1.0/rikugan-2.1.0-binja-windows-x86_64.zip
+https://github.com/buzzer-re/Rikugan/releases/download/v2.1.0/rikugan-2.1.0-ida-windows-x86_64.zip
