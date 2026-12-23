@@ -445,3 +445,6 @@ acheron2302/trex-ida
 
 # Discovered on 2026-12-10 08:46:24
 n0pcc/namespace_folder
+
+# Discovered on 2026-12-23 00:49:23
+allthingsida/strikeout

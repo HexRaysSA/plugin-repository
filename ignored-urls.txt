@@ -1464,3 +1464,11 @@ https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/a5a8e972b550758ecba
 
 # Discovered on 2026-12-22 20:39:39
 https://codeload.github.com/allthingsida/strikeout/legacy.zip/0204cf28d36658b7153590c04c0e29d566cdc018
+
+# Discovered on 2026-12-23 00:49:23
+https://codeload.github.com/allthingsida/strikeout/legacy.zip/20f9f1fa9dc584254e60062cef631f32bf562c9e
+https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.8.0/binexport-linux-arm64.zip
+https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.8.0/binexport-linux-x86_64.zip
+https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.8.0/binexport-macos-arm64.zip
+https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.8.0/binexport-macos-x86_64.zip
+https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.8.0/binexport-windows-x86_64.zip

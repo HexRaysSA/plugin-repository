@@ -1507,67 +1507,6 @@
                         },
                         "sha256": "93599e1ea64ab285ea7b8982d0cefdd09501242e6fb2876dbac51b071259ec0c",
                         "url": "https://codeload.github.com/mahmoudimus/bindiff-ng/legacy.zip/8a95a39e033a149172bc3ead03deb2357aa25b87"
-                    },
-                    {
-                        "metadata": {
-                            "IDAMetadataDescriptorVersion": 1,
-                            "plugin": {
-                                "authors": [
-                                    {
-                                        "email": "m{_no-spam_}@mahmoudimus.com",
-                                        "name": "Mahmoud Abdelkader"
-                                    }
-                                ],
-                                "categories": [
-                                    "vulnerability-research-and-exploit-development",
-                                    "malware-analysis",
-                                    "decompilation",
-                                    "collaboration-and-productivity"
-                                ],
-                                "components": [],
-                                "configTemplates": [],
-                                "dependencies": [],
-                                "description": "Structural comparison of executable objects. Identifies identical and similar functions across two disassemblies, ports names, comments and local names between them, and highlights what changed between two builds of the same binary. This is the Python plugin, built on Cython bindings to the BinDiff core engine.",
-                                "entryPoint": "python/ida_plugin/bindiff_plugin.py",
-                                "idaVersions": ">=9.0,<=9.4",
-                                "keywords": [
-                                    "binary-diffing",
-                                    "patch-analysis",
-                                    "binary-similarity",
-                                    "function-matching",
-                                    "symbol-porting",
-                                    "malware-analysis",
-                                    "vulnerability-research"
-                                ],
-                                "license": "Apache-2.0",
-                                "logoPath": null,
-                                "maintainers": [],
-                                "name": "BinDiff-NG",
-                                "platforms": [
-                                    "linux-aarch64",
-                                    "linux-x86_64",
-                                    "macos-aarch64",
-                                    "macos-x86_64",
-                                    "windows-aarch64",
-                                    "windows-x86_64"
-                                ],
-                                "pythonDependencies": [
-                                    "bindiff-ng @ https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.1.3/bindiff_ng-8.1.3-cp310-abi3-macosx_10_15_universal2.whl ; sys_platform == 'darwin' and python_version >= '3.10'",
-                                    "bindiff-ng @ https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.1.3/bindiff_ng-8.1.3-cp310-abi3-manylinux_2_28_aarch64.whl ; sys_platform == 'linux' and platform_machine == 'aarch64' and python_version >= '3.10'",
-                                    "bindiff-ng @ https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.1.3/bindiff_ng-8.1.3-cp310-abi3-manylinux_2_28_x86_64.whl ; sys_platform == 'linux' and platform_machine == 'x86_64' and python_version >= '3.10'",
-                                    "bindiff-ng @ https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.1.3/bindiff_ng-8.1.3-cp310-abi3-win_amd64.whl ; sys_platform == 'win32' and python_version >= '3.10'"
-                                ],
-                                "requiresPython": null,
-                                "settings": [],
-                                "urls": {
-                                    "homepage": "https://github.com/google/bindiff",
-                                    "repository": "https://github.com/mahmoudimus/bindiff-ng"
-                                },
-                                "version": "8.1.3"
-                            }
-                        },
-                        "sha256": "27857ecd1ea75cd58b184873d43638e0e185e781e1306b4d9bb0d92f7c84df3e",
-                        "url": "https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.1.3/bindiff-plugin-v8.1.3.zip"
                     }
                 ],
                 "8.1.4": [
@@ -2639,6 +2578,125 @@
                         },
                         "sha256": "1f2ea6fcf123f975a3f5da3638b4b0c48e2977bf44fbfd3d027cca8c10ced986",
                         "url": "https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.7.0/bindiff-plugin-v8.7.0.zip"
+                    }
+                ],
+                "8.8.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "m{_no-spam_}@mahmoudimus.com",
+                                        "name": "Mahmoud Abdelkader"
+                                    }
+                                ],
+                                "categories": [
+                                    "vulnerability-research-and-exploit-development",
+                                    "malware-analysis",
+                                    "decompilation",
+                                    "collaboration-and-productivity"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Structural comparison of executable objects. Identifies identical and similar functions across two disassemblies, ports names, comments and local names between them, and highlights what changed between two builds of the same binary. This is the Python plugin, built on Cython bindings to the BinDiff core engine.",
+                                "entryPoint": "python/ida_plugin/bindiff_plugin.py",
+                                "idaVersions": ">=9.0,<=9.4",
+                                "keywords": [
+                                    "binary-diffing",
+                                    "patch-analysis",
+                                    "binary-similarity",
+                                    "function-matching",
+                                    "symbol-porting",
+                                    "malware-analysis",
+                                    "vulnerability-research"
+                                ],
+                                "license": "Apache-2.0",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "BinDiff-NG",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": "https://github.com/google/bindiff",
+                                    "repository": "https://github.com/mahmoudimus/bindiff-ng"
+                                },
+                                "version": "8.8.0"
+                            }
+                        },
+                        "sha256": "5f3ada3f0651a6c73afc1a18027c5b79e528067da37166a0fd02dc230cf7f52d",
+                        "url": "https://codeload.github.com/mahmoudimus/bindiff-ng/legacy.zip/9b59b98df1f04ca56b71640d120dd061b2651c91"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "m{_no-spam_}@mahmoudimus.com",
+                                        "name": "Mahmoud Abdelkader"
+                                    }
+                                ],
+                                "categories": [
+                                    "vulnerability-research-and-exploit-development",
+                                    "malware-analysis",
+                                    "decompilation",
+                                    "collaboration-and-productivity"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Structural comparison of executable objects. Identifies identical and similar functions across two disassemblies, ports names, comments and local names between them, and highlights what changed between two builds of the same binary. This is the Python plugin, built on Cython bindings to the BinDiff core engine.",
+                                "entryPoint": "python/ida_plugin/bindiff_plugin.py",
+                                "idaVersions": ">=9.0,<=9.4",
+                                "keywords": [
+                                    "binary-diffing",
+                                    "patch-analysis",
+                                    "binary-similarity",
+                                    "function-matching",
+                                    "symbol-porting",
+                                    "malware-analysis",
+                                    "vulnerability-research"
+                                ],
+                                "license": "Apache-2.0",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "BinDiff-NG",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [
+                                    "bindiff-ng @ https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.8.0/bindiff_ng-8.8.0-cp310-abi3-macosx_10_15_universal2.whl ; sys_platform == 'darwin' and python_version >= '3.10'",
+                                    "bindiff-ng @ https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.8.0/bindiff_ng-8.8.0-cp310-abi3-manylinux_2_28_aarch64.whl ; sys_platform == 'linux' and platform_machine == 'aarch64' and python_version >= '3.10'",
+                                    "bindiff-ng @ https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.8.0/bindiff_ng-8.8.0-cp310-abi3-manylinux_2_28_x86_64.whl ; sys_platform == 'linux' and platform_machine == 'x86_64' and python_version >= '3.10'",
+                                    "bindiff-ng @ https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.8.0/bindiff_ng-8.8.0-cp310-abi3-win_amd64.whl ; sys_platform == 'win32' and python_version >= '3.10'"
+                                ],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": "https://github.com/google/bindiff",
+                                    "repository": "https://github.com/mahmoudimus/bindiff-ng"
+                                },
+                                "version": "8.8.0"
+                            }
+                        },
+                        "sha256": "5fb6d07c277769d83f092142643b56a0cf472f977667e6fa7ac4bbaf8c0ec238",
+                        "url": "https://github.com/mahmoudimus/bindiff-ng/releases/download/v8.8.0/bindiff-plugin-v8.8.0.zip"
                     }
                 ]
             }
@@ -8487,6 +8545,73 @@
                         },
                         "sha256": "582f040ab86fdc47ccc653b194dae4b7a6da682d4df1c3885ca79af609e77631",
                         "url": "https://codeload.github.com/w00tzenheimer/d810-ng/legacy.zip/62207b0dd399fb516682e09f2a70d673ba152494"
+                    }
+                ],
+                "1.0.2": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "w00tzenheimer@gmail.com",
+                                        "name": "w00tzenheimer"
+                                    },
+                                    {
+                                        "email": "mabdelkader@gmail.com",
+                                        "name": "Mahmoud Abdelkader"
+                                    },
+                                    {
+                                        "email": "boris.batteux@eshard.com",
+                                        "name": "Boris Batteux"
+                                    }
+                                ],
+                                "categories": [
+                                    "decompilation",
+                                    "debugging-and-tracing",
+                                    "deobfuscation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "D810-ng (Next Generation) is an updated, tested, refactored, and optimized IDA Pro plugin that serves as a framework and deobfuscation harness used to deobfuscate code at decompilation time by modifying IDA Pro microcode.",
+                                "entryPoint": "d810ng.py",
+                                "idaVersions": ">=9.0",
+                                "keywords": [
+                                    "deobfuscation",
+                                    "hex-rays",
+                                    "microcode",
+                                    "mixed-boolean-arithmetic",
+                                    "mba",
+                                    "control-flow-flattening",
+                                    "unflattening"
+                                ],
+                                "license": "AGPL-3.0-only",
+                                "logoPath": "resources/d810ng-logo.png",
+                                "maintainers": [],
+                                "name": "d810-ng",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [
+                                    "d810-ng==1.0.2"
+                                ],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/w00tzenheimer/d810-ng"
+                                },
+                                "version": "1.0.2"
+                            }
+                        },
+                        "sha256": "bf3df37fd262b5949841a98494f08df1e35ca3d420f3f115c68c2cd5376f6db4",
+                        "url": "https://codeload.github.com/w00tzenheimer/d810-ng/legacy.zip/a5901cc2c18399e79f64e9b1c32cacb06921a7d2"
                     }
                 ]
             }
@@ -51031,6 +51156,214 @@
                         },
                         "sha256": "e6790dfe189abdefb32545eb823a0d88be9dfc9d4bea5d64b0a6c1a975b1a747",
                         "url": "https://github.com/ccsimplyspolit/ida-smartdiff/releases/download/v1.0.1/smartdiff-1.0.1-windows-x86_64.zip"
+                    }
+                ]
+            }
+        },
+        {
+            "host": "https://github.com/allthingsida/strikeout",
+            "name": "StrikeOut",
+            "versions": {
+                "0.2.1": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "elias.bachaalany@gmail.com",
+                                        "name": "Elias Bachaalany"
+                                    }
+                                ],
+                                "categories": [
+                                    "decompilation",
+                                    "deobfuscation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Hex-Rays Decompiler plugin to delete (hide) statements from the AST, simplifying pseudocode output. Supports patching with NOPs, persistence, and undo.",
+                                "entryPoint": "strikeout",
+                                "idaVersions": "==9.2",
+                                "keywords": [
+                                    "decompiler",
+                                    "hex-rays",
+                                    "pseudocode",
+                                    "ast",
+                                    "deobfuscation"
+                                ],
+                                "license": "LicenseRef-Human-Origin-Source-1.0",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "StrikeOut",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/allthingsida/strikeout"
+                                },
+                                "version": "0.2.1"
+                            }
+                        },
+                        "sha256": "e4eae61a71e9da67d0919db7ee88a1f3ddd6906a411f5033ad2c67201ef7e713",
+                        "url": "https://github.com/allthingsida/strikeout/releases/download/v0.2.1/strikeout-ida9.2.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "elias.bachaalany@gmail.com",
+                                        "name": "Elias Bachaalany"
+                                    }
+                                ],
+                                "categories": [
+                                    "decompilation",
+                                    "deobfuscation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Hex-Rays Decompiler plugin to delete (hide) statements from the AST, simplifying pseudocode output. Supports patching with NOPs, persistence, and undo.",
+                                "entryPoint": "strikeout",
+                                "idaVersions": "==9.3",
+                                "keywords": [
+                                    "decompiler",
+                                    "hex-rays",
+                                    "pseudocode",
+                                    "ast",
+                                    "deobfuscation"
+                                ],
+                                "license": "LicenseRef-Human-Origin-Source-1.0",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "StrikeOut",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/allthingsida/strikeout"
+                                },
+                                "version": "0.2.1"
+                            }
+                        },
+                        "sha256": "84e24a547fe1d7d391170f2f3d4e82882532c870f48a4b76cf5380552dcdbede",
+                        "url": "https://github.com/allthingsida/strikeout/releases/download/v0.2.1/strikeout-ida9.3.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "elias.bachaalany@gmail.com",
+                                        "name": "Elias Bachaalany"
+                                    }
+                                ],
+                                "categories": [
+                                    "decompilation",
+                                    "deobfuscation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Hex-Rays Decompiler plugin to delete (hide) statements from the AST, simplifying pseudocode output. Supports patching with NOPs, persistence, and undo.",
+                                "entryPoint": "strikeout",
+                                "idaVersions": "==9.4",
+                                "keywords": [
+                                    "decompiler",
+                                    "hex-rays",
+                                    "pseudocode",
+                                    "ast",
+                                    "deobfuscation"
+                                ],
+                                "license": "LicenseRef-Human-Origin-Source-1.0",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "StrikeOut",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/allthingsida/strikeout"
+                                },
+                                "version": "0.2.1"
+                            }
+                        },
+                        "sha256": "f3c91050bcbe233e22f8b13ace1ff35f50e9854df6c15aab0f17784c01c41db8",
+                        "url": "https://github.com/allthingsida/strikeout/releases/download/v0.2.1/strikeout-ida9.4.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "elias.bachaalany@gmail.com",
+                                        "name": "Elias Bachaalany"
+                                    }
+                                ],
+                                "categories": [
+                                    "decompilation",
+                                    "deobfuscation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Hex-Rays Decompiler plugin to delete (hide) statements from the AST, simplifying pseudocode output. Supports patching with NOPs, persistence, and undo.",
+                                "entryPoint": "strikeout",
+                                "idaVersions": "==9.5",
+                                "keywords": [
+                                    "decompiler",
+                                    "hex-rays",
+                                    "pseudocode",
+                                    "ast",
+                                    "deobfuscation"
+                                ],
+                                "license": "LicenseRef-Human-Origin-Source-1.0",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "StrikeOut",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/allthingsida/strikeout"
+                                },
+                                "version": "0.2.1"
+                            }
+                        },
+                        "sha256": "dac175416040b05d537eaf6e634746397c9dd13352742a5f2f14c32f7d7e0e08",
+                        "url": "https://github.com/allthingsida/strikeout/releases/download/v0.2.1/strikeout-ida9.5.zip"
                     }
                 ]
             }
