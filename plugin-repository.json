@@ -23646,411 +23646,6 @@
             "host": "https://github.com/captain-ai-hub/ida-mcp",
             "name": "IDA-MCP",
             "versions": {
-                "0.6.0": [
-                    {
-                        "metadata": {
-                            "IDAMetadataDescriptorVersion": 1,
-                            "plugin": {
-                                "authors": [
-                                    {
-                                        "email": "97788570+jelasin@users.noreply.github.com",
-                                        "name": "Jelasin"
-                                    }
-                                ],
-                                "categories": [
-                                    "disassembly-and-processor-modules",
-                                    "decompilation",
-                                    "debugging-and-tracing",
-                                    "api-scripting-and-automation"
-                                ],
-                                "components": [],
-                                "configTemplates": [],
-                                "dependencies": [],
-                                "description": "FastMCP server, gateway, and automation tools for IDA Pro.",
-                                "entryPoint": "ida_mcp.py",
-                                "idaVersions": ">=8.4",
-                                "keywords": [
-                                    "mcp",
-                                    "automation",
-                                    "reverse-engineering",
-                                    "debugging"
-                                ],
-                                "license": "GPL-3.0-only",
-                                "logoPath": null,
-                                "maintainers": [],
-                                "name": "IDA-MCP",
-                                "platforms": [
-                                    "linux-aarch64",
-                                    "linux-x86_64",
-                                    "macos-aarch64",
-                                    "macos-x86_64",
-                                    "windows-aarch64",
-                                    "windows-x86_64"
-                                ],
-                                "pythonDependencies": [
-                                    "fastmcp",
-                                    "starlette",
-                                    "uvicorn",
-                                    "pydantic",
-                                    "ida-settings>=3,<4"
-                                ],
-                                "requiresPython": null,
-                                "settings": [
-                                    {
-                                        "choices": null,
-                                        "default": "__AUTO_GENERATE_GATEWAY_TOKEN__",
-                                        "documentation": "IDA-MCP replaces the packaged sentinel with a random per-machine token on first IDA launch, saves it through ida-settings, and displays it once.",
-                                        "key": "gateway_token",
-                                        "name": "Gateway token (generated automatically on first IDA launch)",
-                                        "prompt": false,
-                                        "required": false,
-                                        "secret": true,
-                                        "type": "string",
-                                        "validation_pattern": "(?:__AUTO_GENERATE_GATEWAY_TOKEN__|.{20,})"
-                                    },
-                                    {
-                                        "choices": null,
-                                        "default": "",
-                                        "documentation": "Optional full path to ida.exe (Windows) or ida. Needed by the open_in_ida tool.",
-                                        "key": "ida_path",
-                                        "name": "IDA executable path",
-                                        "prompt": true,
-                                        "required": false,
-                                        "secret": false,
-                                        "type": "string",
-                                        "validation_pattern": null
-                                    },
-                                    {
-                                        "choices": null,
-                                        "default": "auto",
-                                        "documentation": "Use auto to detect the Python executable from the running IDA process. The detected path is saved and displayed on first launch.",
-                                        "key": "ida_python",
-                                        "name": "IDAPython interpreter path (auto-detect on first IDA launch)",
-                                        "prompt": true,
-                                        "required": false,
-                                        "secret": false,
-                                        "type": "string",
-                                        "validation_pattern": null
-                                    },
-                                    {
-                                        "choices": null,
-                                        "default": true,
-                                        "documentation": "Start the IDA-MCP instance server automatically when an IDA database opens.",
-                                        "key": "auto_start",
-                                        "name": "Start MCP automatically",
-                                        "prompt": true,
-                                        "required": false,
-                                        "secret": false,
-                                        "type": "boolean",
-                                        "validation_pattern": null
-                                    },
-                                    {
-                                        "choices": null,
-                                        "default": false,
-                                        "documentation": "Enable py_eval, binary patching, and debugger tools. Keep disabled unless explicitly needed.",
-                                        "key": "enable_unsafe",
-                                        "name": "Enable unsafe tools",
-                                        "prompt": true,
-                                        "required": false,
-                                        "secret": false,
-                                        "type": "boolean",
-                                        "validation_pattern": null
-                                    },
-                                    {
-                                        "choices": null,
-                                        "default": true,
-                                        "documentation": "Append -A when the open_in_ida tool launches IDA.",
-                                        "key": "open_in_ida_autonomous",
-                                        "name": "Open IDA autonomously",
-                                        "prompt": true,
-                                        "required": false,
-                                        "secret": false,
-                                        "type": "boolean",
-                                        "validation_pattern": null
-                                    },
-                                    {
-                                        "choices": null,
-                                        "default": "127.0.0.1",
-                                        "documentation": "Address used by the standalone MCP gateway.",
-                                        "key": "http_host",
-                                        "name": "Gateway bind address",
-                                        "prompt": true,
-                                        "required": false,
-                                        "secret": false,
-                                        "type": "string",
-                                        "validation_pattern": null
-                                    },
-                                    {
-                                        "choices": null,
-                                        "default": "11338",
-                                        "documentation": "TCP port used by the standalone MCP gateway.",
-                                        "key": "http_port",
-                                        "name": "Gateway port",
-                                        "prompt": true,
-                                        "required": false,
-                                        "secret": false,
-                                        "type": "string",
-                                        "validation_pattern": "[0-9]{1,5}"
-                                    },
-                                    {
-                                        "choices": null,
-                                        "default": "/mcp",
-                                        "documentation": "HTTP path exposed by the standalone MCP gateway.",
-                                        "key": "http_path",
-                                        "name": "Gateway MCP path",
-                                        "prompt": true,
-                                        "required": false,
-                                        "secret": false,
-                                        "type": "string",
-                                        "validation_pattern": "/.*"
-                                    },
-                                    {
-                                        "choices": null,
-                                        "default": "30",
-                                        "documentation": "Gateway request timeout in seconds.",
-                                        "key": "request_timeout",
-                                        "name": "Request timeout",
-                                        "prompt": true,
-                                        "required": false,
-                                        "secret": false,
-                                        "type": "string",
-                                        "validation_pattern": "[0-9]+"
-                                    },
-                                    {
-                                        "choices": null,
-                                        "default": false,
-                                        "documentation": "Enable verbose IDA-MCP diagnostic logging.",
-                                        "key": "debug",
-                                        "name": "Debug logging",
-                                        "prompt": true,
-                                        "required": false,
-                                        "secret": false,
-                                        "type": "boolean",
-                                        "validation_pattern": null
-                                    }
-                                ],
-                                "urls": {
-                                    "homepage": null,
-                                    "repository": "https://github.com/Captain-AI-Hub/IDA-MCP"
-                                },
-                                "version": "0.6.0"
-                            }
-                        },
-                        "sha256": "ce8064d2df5a23dfd9ce1ed268b70739f1212ebe6f23ed491fb879828df5819d",
-                        "url": "https://codeload.github.com/Captain-AI-Hub/IDA-MCP/legacy.zip/2557c07abdf702dd37dda2b46e57b27a8f1948af"
-                    }
-                ],
-                "0.6.1": [
-                    {
-                        "metadata": {
-                            "IDAMetadataDescriptorVersion": 1,
-                            "plugin": {
-                                "authors": [
-                                    {
-                                        "email": "97788570+jelasin@users.noreply.github.com",
-                                        "name": "Jelasin"
-                                    }
-                                ],
-                                "categories": [
-                                    "disassembly-and-processor-modules",
-                                    "decompilation",
-                                    "debugging-and-tracing",
-                                    "api-scripting-and-automation"
-                                ],
-                                "components": [],
-                                "configTemplates": [],
-                                "dependencies": [],
-                                "description": "FastMCP server, gateway, and automation tools for IDA Pro.",
-                                "entryPoint": "ida_mcp.py",
-                                "idaVersions": ">=9.0",
-                                "keywords": [
-                                    "mcp",
-                                    "automation",
-                                    "reverse-engineering",
-                                    "debugging"
-                                ],
-                                "license": "GPL-3.0-only",
-                                "logoPath": null,
-                                "maintainers": [],
-                                "name": "IDA-MCP",
-                                "platforms": [
-                                    "linux-aarch64",
-                                    "linux-x86_64",
-                                    "macos-aarch64",
-                                    "macos-x86_64",
-                                    "windows-aarch64",
-                                    "windows-x86_64"
-                                ],
-                                "pythonDependencies": [
-                                    "fastmcp",
-                                    "starlette",
-                                    "uvicorn",
-                                    "pydantic",
-                                    "ida-settings>=3,<4"
-                                ],
-                                "requiresPython": null,
-                                "settings": [
-                                    {
-                                        "choices": [
-                                            "idle",
-                                            "start",
-                                            "stop",
-                                            "restart"
-                                        ],
-                                        "default": "start",
-                                        "documentation": "Defaults to start. Set with HCLI to start, stop, or restart; IDA-MCP consumes the action and resets it to idle.",
-                                        "key": "gateway",
-                                        "name": "Gateway lifecycle action",
-                                        "prompt": false,
-                                        "required": false,
-                                        "secret": false,
-                                        "type": "string",
-                                        "validation_pattern": null
-                                    },
-                                    {
-                                        "choices": null,
-                                        "default": "__AUTO_GENERATE_GATEWAY_TOKEN__",
-                                        "documentation": "IDA-MCP replaces the packaged sentinel with a random per-machine token on first IDA launch, saves it through ida-settings, and displays it once.",
-                                        "key": "gateway_token",
-                                        "name": "Gateway token (generated automatically on first IDA launch)",
-                                        "prompt": false,
-                                        "required": false,
-                                        "secret": true,
-                                        "type": "string",
-                                        "validation_pattern": "(?:__AUTO_GENERATE_GATEWAY_TOKEN__|.{20,})"
-                                    },
-                                    {
-                                        "choices": null,
-                                        "default": "",
-                                        "documentation": "Optional full path to ida.exe (Windows) or ida. Needed by the open_in_ida tool.",
-                                        "key": "ida_path",
-                                        "name": "IDA executable path",
-                                        "prompt": true,
-                                        "required": false,
-                                        "secret": false,
-                                        "type": "string",
-                                        "validation_pattern": null
-                                    },
-                                    {
-                                        "choices": null,
-                                        "default": "auto",
-                                        "documentation": "Use auto to detect the Python executable from the running IDA process. The detected path is saved and displayed on first launch.",
-                                        "key": "ida_python",
-                                        "name": "IDAPython interpreter path (auto-detect on first IDA launch)",
-                                        "prompt": true,
-                                        "required": false,
-                                        "secret": false,
-                                        "type": "string",
-                                        "validation_pattern": null
-                                    },
-                                    {
-                                        "choices": null,
-                                        "default": true,
-                                        "documentation": "Start the IDA-MCP instance server automatically when an IDA database opens.",
-                                        "key": "auto_start",
-                                        "name": "Start MCP automatically",
-                                        "prompt": true,
-                                        "required": false,
-                                        "secret": false,
-                                        "type": "boolean",
-                                        "validation_pattern": null
-                                    },
-                                    {
-                                        "choices": null,
-                                        "default": false,
-                                        "documentation": "Enable py_eval, binary patching, and debugger tools. Keep disabled unless explicitly needed.",
-                                        "key": "enable_unsafe",
-                                        "name": "Enable unsafe tools",
-                                        "prompt": true,
-                                        "required": false,
-                                        "secret": false,
-                                        "type": "boolean",
-                                        "validation_pattern": null
-                                    },
-                                    {
-                                        "choices": null,
-                                        "default": true,
-                                        "documentation": "Append -A when the open_in_ida tool launches IDA.",
-                                        "key": "open_in_ida_autonomous",
-                                        "name": "Open IDA autonomously",
-                                        "prompt": true,
-                                        "required": false,
-                                        "secret": false,
-                                        "type": "boolean",
-                                        "validation_pattern": null
-                                    },
-                                    {
-                                        "choices": null,
-                                        "default": "127.0.0.1",
-                                        "documentation": "Address used by the standalone MCP gateway.",
-                                        "key": "http_host",
-                                        "name": "Gateway bind address",
-                                        "prompt": true,
-                                        "required": false,
-                                        "secret": false,
-                                        "type": "string",
-                                        "validation_pattern": null
-                                    },
-                                    {
-                                        "choices": null,
-                                        "default": "11338",
-                                        "documentation": "TCP port used by the standalone MCP gateway.",
-                                        "key": "http_port",
-                                        "name": "Gateway port",
-                                        "prompt": true,
-                                        "required": false,
-                                        "secret": false,
-                                        "type": "string",
-                                        "validation_pattern": "[0-9]{1,5}"
-                                    },
-                                    {
-                                        "choices": null,
-                                        "default": "/mcp",
-                                        "documentation": "HTTP path exposed by the standalone MCP gateway.",
-                                        "key": "http_path",
-                                        "name": "Gateway MCP path",
-                                        "prompt": true,
-                                        "required": false,
-                                        "secret": false,
-                                        "type": "string",
-                                        "validation_pattern": "/.*"
-                                    },
-                                    {
-                                        "choices": null,
-                                        "default": "30",
-                                        "documentation": "Gateway request timeout in seconds.",
-                                        "key": "request_timeout",
-                                        "name": "Request timeout",
-                                        "prompt": true,
-                                        "required": false,
-                                        "secret": false,
-                                        "type": "string",
-                                        "validation_pattern": "[0-9]+"
-                                    },
-                                    {
-                                        "choices": null,
-                                        "default": false,
-                                        "documentation": "Enable verbose IDA-MCP diagnostic logging.",
-                                        "key": "debug",
-                                        "name": "Debug logging",
-                                        "prompt": true,
-                                        "required": false,
-                                        "secret": false,
-                                        "type": "boolean",
-                                        "validation_pattern": null
-                                    }
-                                ],
-                                "urls": {
-                                    "homepage": null,
-                                    "repository": "https://github.com/Captain-AI-Hub/IDA-MCP"
-                                },
-                                "version": "0.6.1"
-                            }
-                        },
-                        "sha256": "e2b0b0c89903b160d4cae829aefa2c077a56b85ce6af55c62c66d80dc1c2c93d",
-                        "url": "https://codeload.github.com/Captain-AI-Hub/IDA-MCP/legacy.zip/13746675c256ab438c8f7d9ebb79add563bd30cc"
-                    }
-                ],
                 "0.6.2": [
                     {
                         "metadata": {
@@ -28613,108 +28208,6 @@
                         },
                         "sha256": "f152ac50cd931e52e1af76c53ed7ad0f6c469bf11f3821818e0836db984c0eb9",
                         "url": "https://codeload.github.com/Captain-AI-Hub/IDA-MCP/legacy.zip/50577ef84129cbf6673972a27ad99af267dea547"
-                    },
-                    {
-                        "metadata": {
-                            "IDAMetadataDescriptorVersion": 1,
-                            "plugin": {
-                                "authors": [
-                                    {
-                                        "email": "97788570+jelasin@users.noreply.github.com",
-                                        "name": "Jelasin"
-                                    }
-                                ],
-                                "categories": [
-                                    "disassembly-and-processor-modules",
-                                    "decompilation",
-                                    "debugging-and-tracing",
-                                    "api-scripting-and-automation"
-                                ],
-                                "components": [],
-                                "configTemplates": [],
-                                "dependencies": [],
-                                "description": "JSON-RPC bridge for the IDA-MCP standalone server (stdio default, http optional) with headless idalib workers.",
-                                "entryPoint": "ida_mcp.py",
-                                "idaVersions": ">=9.0",
-                                "keywords": [
-                                    "mcp",
-                                    "automation",
-                                    "reverse-engineering",
-                                    "debugging"
-                                ],
-                                "license": "GPL-3.0-only",
-                                "logoPath": null,
-                                "maintainers": [],
-                                "name": "IDA-MCP-Hub",
-                                "platforms": [
-                                    "linux-aarch64",
-                                    "linux-x86_64",
-                                    "macos-aarch64",
-                                    "macos-x86_64",
-                                    "windows-aarch64",
-                                    "windows-x86_64"
-                                ],
-                                "pythonDependencies": [],
-                                "requiresPython": null,
-                                "settings": [
-                                    {
-                                        "choices": null,
-                                        "default": "",
-                                        "documentation": "Optional full path to ida.exe (Windows) or ida. Needed by GUI launches (open_database with headless=gui).",
-                                        "key": "ida_path",
-                                        "name": "IDA executable path",
-                                        "prompt": true,
-                                        "required": false,
-                                        "secret": false,
-                                        "type": "string",
-                                        "validation_pattern": null
-                                    },
-                                    {
-                                        "choices": null,
-                                        "default": "auto",
-                                        "documentation": "Python runtime used by this IDA installation; it also drives headless idalib workers. auto resolves it from the running IDA process on first launch.",
-                                        "key": "ida_python",
-                                        "name": "IDAPython interpreter path",
-                                        "prompt": true,
-                                        "required": false,
-                                        "secret": false,
-                                        "type": "string",
-                                        "validation_pattern": null
-                                    },
-                                    {
-                                        "choices": null,
-                                        "default": "30",
-                                        "documentation": "Tool request timeout in seconds.",
-                                        "key": "request_timeout",
-                                        "name": "Request timeout",
-                                        "prompt": false,
-                                        "required": false,
-                                        "secret": false,
-                                        "type": "string",
-                                        "validation_pattern": "[0-9]+"
-                                    },
-                                    {
-                                        "choices": null,
-                                        "default": false,
-                                        "documentation": "Enable verbose IDA-MCP diagnostic logging.",
-                                        "key": "debug",
-                                        "name": "Debug logging",
-                                        "prompt": true,
-                                        "required": false,
-                                        "secret": false,
-                                        "type": "boolean",
-                                        "validation_pattern": null
-                                    }
-                                ],
-                                "urls": {
-                                    "homepage": null,
-                                    "repository": "https://github.com/Captain-AI-Hub/IDA-MCP"
-                                },
-                                "version": "0.9.6"
-                            }
-                        },
-                        "sha256": "8b1a8763ca73cd2c59be1cfeba9cde7dd30466312760a221be7de521f4567c4e",
-                        "url": "https://github.com/Captain-AI-Hub/IDA-MCP/releases/download/v0.9.6/main.zip"
                     }
                 ],
                 "0.9.7": [
@@ -28819,108 +28312,6 @@
                         },
                         "sha256": "86941ffdc46f15cb63ac64ab5eea2c9253f5d385c3f1ee352dd1b3be363f41c3",
                         "url": "https://codeload.github.com/Captain-AI-Hub/IDA-MCP/legacy.zip/103890c23498590c0cab9100612730c3cb9ac38e"
-                    },
-                    {
-                        "metadata": {
-                            "IDAMetadataDescriptorVersion": 1,
-                            "plugin": {
-                                "authors": [
-                                    {
-                                        "email": "97788570+jelasin@users.noreply.github.com",
-                                        "name": "Jelasin"
-                                    }
-                                ],
-                                "categories": [
-                                    "disassembly-and-processor-modules",
-                                    "decompilation",
-                                    "debugging-and-tracing",
-                                    "api-scripting-and-automation"
-                                ],
-                                "components": [],
-                                "configTemplates": [],
-                                "dependencies": [],
-                                "description": "JSON-RPC bridge for the IDA-MCP standalone server (stdio default, http optional) with headless idalib workers.",
-                                "entryPoint": "ida_mcp.py",
-                                "idaVersions": ">=9.0",
-                                "keywords": [
-                                    "mcp",
-                                    "automation",
-                                    "reverse-engineering",
-                                    "debugging"
-                                ],
-                                "license": "GPL-3.0-only",
-                                "logoPath": null,
-                                "maintainers": [],
-                                "name": "IDA-MCP-Hub",
-                                "platforms": [
-                                    "linux-aarch64",
-                                    "linux-x86_64",
-                                    "macos-aarch64",
-                                    "macos-x86_64",
-                                    "windows-aarch64",
-                                    "windows-x86_64"
-                                ],
-                                "pythonDependencies": [],
-                                "requiresPython": null,
-                                "settings": [
-                                    {
-                                        "choices": null,
-                                        "default": "",
-                                        "documentation": "Optional full path to ida.exe (Windows) or ida. Needed by GUI launches (open_database with headless=gui).",
-                                        "key": "ida_path",
-                                        "name": "IDA executable path",
-                                        "prompt": true,
-                                        "required": false,
-                                        "secret": false,
-                                        "type": "string",
-                                        "validation_pattern": null
-                                    },
-                                    {
-                                        "choices": null,
-                                        "default": "auto",
-                                        "documentation": "Python runtime used by this IDA installation; it also drives headless idalib workers. auto resolves it from the running IDA process on first launch.",
-                                        "key": "ida_python",
-                                        "name": "IDAPython interpreter path",
-                                        "prompt": true,
-                                        "required": false,
-                                        "secret": false,
-                                        "type": "string",
-                                        "validation_pattern": null
-                                    },
-                                    {
-                                        "choices": null,
-                                        "default": "30",
-                                        "documentation": "Tool request timeout in seconds.",
-                                        "key": "request_timeout",
-                                        "name": "Request timeout",
-                                        "prompt": false,
-                                        "required": false,
-                                        "secret": false,
-                                        "type": "string",
-                                        "validation_pattern": "[0-9]+"
-                                    },
-                                    {
-                                        "choices": null,
-                                        "default": false,
-                                        "documentation": "Enable verbose IDA-MCP diagnostic logging.",
-                                        "key": "debug",
-                                        "name": "Debug logging",
-                                        "prompt": true,
-                                        "required": false,
-                                        "secret": false,
-                                        "type": "boolean",
-                                        "validation_pattern": null
-                                    }
-                                ],
-                                "urls": {
-                                    "homepage": null,
-                                    "repository": "https://github.com/Captain-AI-Hub/IDA-MCP"
-                                },
-                                "version": "0.9.7"
-                            }
-                        },
-                        "sha256": "d8f4784f4a87e5f7399d9f694be89133df3f70f1fcc997a565d1ad213a51e631",
-                        "url": "https://github.com/Captain-AI-Hub/IDA-MCP/releases/download/v0.9.7/main.zip"
                     }
                 ],
                 "0.9.8": [
@@ -29025,7 +28416,9 @@
                         },
                         "sha256": "3bb475d6b1dd34c7e71eaee5b54f5cc76c79d630705a1fac6478baecd09c5c3b",
                         "url": "https://codeload.github.com/Captain-AI-Hub/IDA-MCP/legacy.zip/22c0640f8510cd54c59370199fe6989d5b33f24d"
-                    },
+                    }
+                ],
+                "5.1.0": [
                     {
                         "metadata": {
                             "IDAMetadataDescriptorVersion": 1,
@@ -29045,7 +28438,7 @@
                                 "components": [],
                                 "configTemplates": [],
                                 "dependencies": [],
-                                "description": "JSON-RPC bridge for the IDA-MCP standalone server (stdio default, http optional) with headless idalib workers.",
+                                "description": "IDA-side JSON-RPC bridge for the IDA-MCP server (uvx idamcp-hub stdio): makes the open IDA database visible to MCP clients; headless idalib workers complement it.",
                                 "entryPoint": "ida_mcp.py",
                                 "idaVersions": ">=9.0",
                                 "keywords": [
@@ -29069,18 +28462,6 @@
                                 "pythonDependencies": [],
                                 "requiresPython": null,
                                 "settings": [
-                                    {
-                                        "choices": null,
-                                        "default": "",
-                                        "documentation": "Optional full path to ida.exe (Windows) or ida. Needed by GUI launches (open_database with headless=gui).",
-                                        "key": "ida_path",
-                                        "name": "IDA executable path",
-                                        "prompt": true,
-                                        "required": false,
-                                        "secret": false,
-                                        "type": "string",
-                                        "validation_pattern": null
-                                    },
                                     {
                                         "choices": null,
                                         "default": "auto",
@@ -29122,11 +28503,101 @@
                                     "homepage": null,
                                     "repository": "https://github.com/Captain-AI-Hub/IDA-MCP"
                                 },
-                                "version": "0.9.8"
+                                "version": "5.1.0"
                             }
                         },
-                        "sha256": "6837480718b2d0b67415056841a67104649ad9cfe241d41fbdfe5ddb9044e455",
-                        "url": "https://github.com/Captain-AI-Hub/IDA-MCP/releases/download/v0.9.8/main.zip"
+                        "sha256": "4f42b483b504d51c38dbfc7a91b4365d14d26bbf02e3c91383bc288f8a207eae",
+                        "url": "https://codeload.github.com/Captain-AI-Hub/IDA-MCP/legacy.zip/52f98fa61bf8de5f3098a44b50989651dd6e6880"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "97788570+jelasin@users.noreply.github.com",
+                                        "name": "Jelasin"
+                                    }
+                                ],
+                                "categories": [
+                                    "disassembly-and-processor-modules",
+                                    "decompilation",
+                                    "debugging-and-tracing",
+                                    "api-scripting-and-automation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "IDA-side JSON-RPC bridge for the IDA-MCP server (uvx idamcp-hub stdio): makes the open IDA database visible to MCP clients; headless idalib workers complement it.",
+                                "entryPoint": "ida_mcp.py",
+                                "idaVersions": ">=9.0",
+                                "keywords": [
+                                    "mcp",
+                                    "automation",
+                                    "reverse-engineering",
+                                    "debugging"
+                                ],
+                                "license": "GPL-3.0-only",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "IDA-MCP-Hub",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [
+                                    {
+                                        "choices": null,
+                                        "default": "auto",
+                                        "documentation": "Python runtime used by this IDA installation; it also drives headless idalib workers. auto resolves it from the running IDA process on first launch.",
+                                        "key": "ida_python",
+                                        "name": "IDAPython interpreter path",
+                                        "prompt": true,
+                                        "required": false,
+                                        "secret": false,
+                                        "type": "string",
+                                        "validation_pattern": null
+                                    },
+                                    {
+                                        "choices": null,
+                                        "default": "30",
+                                        "documentation": "Tool request timeout in seconds.",
+                                        "key": "request_timeout",
+                                        "name": "Request timeout",
+                                        "prompt": false,
+                                        "required": false,
+                                        "secret": false,
+                                        "type": "string",
+                                        "validation_pattern": "[0-9]+"
+                                    },
+                                    {
+                                        "choices": null,
+                                        "default": false,
+                                        "documentation": "Enable verbose IDA-MCP diagnostic logging.",
+                                        "key": "debug",
+                                        "name": "Debug logging",
+                                        "prompt": true,
+                                        "required": false,
+                                        "secret": false,
+                                        "type": "boolean",
+                                        "validation_pattern": null
+                                    }
+                                ],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/Captain-AI-Hub/IDA-MCP"
+                                },
+                                "version": "5.1.0"
+                            }
+                        },
+                        "sha256": "9c1cb5fb30439fd9a7b9ae20958ef8e468b30a1f26540d08a891257627430620",
+                        "url": "https://github.com/Captain-AI-Hub/IDA-MCP/releases/download/v5.1.0/main.zip"
                     }
                 ]
             }
@@ -47081,6 +46552,184 @@
                         },
                         "sha256": "170c1d361434af4589fbed16320d6ddd2fe15cf456264317e0eabda0ebe9dcf9",
                         "url": "https://github.com/allthingsida/qscripts/releases/download/v1.2.8/qscripts-ida9.4.zip"
+                    }
+                ],
+                "1.2.9": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "elias.bachaalany@gmail.com",
+                                        "name": "Elias Bachaalany"
+                                    }
+                                ],
+                                "categories": [
+                                    "api-scripting-and-automation",
+                                    "collaboration-and-productivity"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Develop IDA scripts faster with hot-reload and automatic execution on file changes. Supports Python, IDC, and compiled plugins with dependency tracking.",
+                                "entryPoint": "qscripts",
+                                "idaVersions": "==9.2",
+                                "keywords": [],
+                                "license": "LicenseRef-Human-Origin-Source-1.0",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "QScripts",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/allthingsida/qscripts"
+                                },
+                                "version": "1.2.9"
+                            }
+                        },
+                        "sha256": "8e45697a4e71b4525dffedda077bc284de19d70dee0729077cc962b289b6e6f9",
+                        "url": "https://github.com/allthingsida/qscripts/releases/download/v1.2.9/qscripts-ida9.2.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "elias.bachaalany@gmail.com",
+                                        "name": "Elias Bachaalany"
+                                    }
+                                ],
+                                "categories": [
+                                    "api-scripting-and-automation",
+                                    "collaboration-and-productivity"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Develop IDA scripts faster with hot-reload and automatic execution on file changes. Supports Python, IDC, and compiled plugins with dependency tracking.",
+                                "entryPoint": "qscripts",
+                                "idaVersions": "==9.3",
+                                "keywords": [],
+                                "license": "LicenseRef-Human-Origin-Source-1.0",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "QScripts",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/allthingsida/qscripts"
+                                },
+                                "version": "1.2.9"
+                            }
+                        },
+                        "sha256": "0ca2f1bffbbe272ef524c7f5008320824e52f7c4699d9a1d952c21402f273c85",
+                        "url": "https://github.com/allthingsida/qscripts/releases/download/v1.2.9/qscripts-ida9.3.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "elias.bachaalany@gmail.com",
+                                        "name": "Elias Bachaalany"
+                                    }
+                                ],
+                                "categories": [
+                                    "api-scripting-and-automation",
+                                    "collaboration-and-productivity"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Develop IDA scripts faster with hot-reload and automatic execution on file changes. Supports Python, IDC, and compiled plugins with dependency tracking.",
+                                "entryPoint": "qscripts",
+                                "idaVersions": "==9.4",
+                                "keywords": [],
+                                "license": "LicenseRef-Human-Origin-Source-1.0",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "QScripts",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/allthingsida/qscripts"
+                                },
+                                "version": "1.2.9"
+                            }
+                        },
+                        "sha256": "17fef6d1ba194504ea1558414e40c0ed5942746d48b09545de366659f1155db8",
+                        "url": "https://github.com/allthingsida/qscripts/releases/download/v1.2.9/qscripts-ida9.4.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "elias.bachaalany@gmail.com",
+                                        "name": "Elias Bachaalany"
+                                    }
+                                ],
+                                "categories": [
+                                    "api-scripting-and-automation",
+                                    "collaboration-and-productivity"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Develop IDA scripts faster with hot-reload and automatic execution on file changes. Supports Python, IDC, and compiled plugins with dependency tracking.",
+                                "entryPoint": "qscripts",
+                                "idaVersions": "==9.5",
+                                "keywords": [],
+                                "license": "LicenseRef-Human-Origin-Source-1.0",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "QScripts",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/allthingsida/qscripts"
+                                },
+                                "version": "1.2.9"
+                            }
+                        },
+                        "sha256": "ca57bd6f0b35c4f21ae84246c63a2dac81681a1880c2270d6f1365967768f0c0",
+                        "url": "https://github.com/allthingsida/qscripts/releases/download/v1.2.9/qscripts-ida9.5.zip"
                     }
                 ]
             }

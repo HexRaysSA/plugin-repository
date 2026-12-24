@@ -1490,3 +1490,7 @@ https://codeload.github.com/allthingsida/climacros/legacy.zip/27b98a9367f50a9816
 https://codeload.github.com/allthingsida/eject_idb/legacy.zip/cd9c32d234ccc75c2d72a5f93651bc0a54e07f14
 https://codeload.github.com/allthingsida/qscripts/legacy.zip/2c97b75db74a41985d2cdb36cbd53e71780795a9
 https://github.com/allthingsida/eject_idb/releases/download/v0.0.5/eject_idb-tools-v0.0.5.zip
+
+# Discovered on 2026-12-24 08:39:32
+https://codeload.github.com/Captain-AI-Hub/IDA-MCP/legacy.zip/1c15eac14956686b00ced7300020fe996f4e2058
+https://codeload.github.com/Captain-AI-Hub/IDA-MCP/legacy.zip/f9588b8803519f1afdfd3e0e464dca5e59c3aff5
