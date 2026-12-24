@@ -7522,6 +7522,204 @@
                         "sha256": "704bd34975d1f539fe1f610d4c6c4dd9bd762786c058374d652be5b432a15253",
                         "url": "https://github.com/allthingsida/climacros/releases/download/v1.0.5/climacros-ida9.4.zip"
                     }
+                ],
+                "1.0.6": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "elias.bachaalany@gmail.com",
+                                        "name": "Elias Bachaalany"
+                                    }
+                                ],
+                                "categories": [
+                                    "collaboration-and-productivity"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Productivity tool for defining and using static or dynamic macros in IDA's command line interfaces (IDC, Python, WinDbg, BochDbg, gdb, etc.).",
+                                "entryPoint": "climacros",
+                                "idaVersions": "==9.2",
+                                "keywords": [
+                                    "cli",
+                                    "macros",
+                                    "command-line",
+                                    "productivity",
+                                    "scripting"
+                                ],
+                                "license": "LicenseRef-Human-Origin-Source-1.0",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "climacros",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/allthingsida/climacros"
+                                },
+                                "version": "1.0.6"
+                            }
+                        },
+                        "sha256": "d7f839db904b6e062e3a360ffd479d7f594ec04154cb2dfdd32cfc3a9e95d3be",
+                        "url": "https://github.com/allthingsida/climacros/releases/download/v1.0.6/climacros-ida9.2.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "elias.bachaalany@gmail.com",
+                                        "name": "Elias Bachaalany"
+                                    }
+                                ],
+                                "categories": [
+                                    "collaboration-and-productivity"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Productivity tool for defining and using static or dynamic macros in IDA's command line interfaces (IDC, Python, WinDbg, BochDbg, gdb, etc.).",
+                                "entryPoint": "climacros",
+                                "idaVersions": "==9.3",
+                                "keywords": [
+                                    "cli",
+                                    "macros",
+                                    "command-line",
+                                    "productivity",
+                                    "scripting"
+                                ],
+                                "license": "LicenseRef-Human-Origin-Source-1.0",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "climacros",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/allthingsida/climacros"
+                                },
+                                "version": "1.0.6"
+                            }
+                        },
+                        "sha256": "92c0285cc5518c52cf8e25212e305f55fec9b73476bbec52e16bb43337855a26",
+                        "url": "https://github.com/allthingsida/climacros/releases/download/v1.0.6/climacros-ida9.3.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "elias.bachaalany@gmail.com",
+                                        "name": "Elias Bachaalany"
+                                    }
+                                ],
+                                "categories": [
+                                    "collaboration-and-productivity"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Productivity tool for defining and using static or dynamic macros in IDA's command line interfaces (IDC, Python, WinDbg, BochDbg, gdb, etc.).",
+                                "entryPoint": "climacros",
+                                "idaVersions": "==9.4",
+                                "keywords": [
+                                    "cli",
+                                    "macros",
+                                    "command-line",
+                                    "productivity",
+                                    "scripting"
+                                ],
+                                "license": "LicenseRef-Human-Origin-Source-1.0",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "climacros",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/allthingsida/climacros"
+                                },
+                                "version": "1.0.6"
+                            }
+                        },
+                        "sha256": "e4748b66849bc5ce0d6b972c72f1305218651776fcc847392904071082da1308",
+                        "url": "https://github.com/allthingsida/climacros/releases/download/v1.0.6/climacros-ida9.4.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "elias.bachaalany@gmail.com",
+                                        "name": "Elias Bachaalany"
+                                    }
+                                ],
+                                "categories": [
+                                    "collaboration-and-productivity"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Productivity tool for defining and using static or dynamic macros in IDA's command line interfaces (IDC, Python, WinDbg, BochDbg, gdb, etc.).",
+                                "entryPoint": "climacros",
+                                "idaVersions": "==9.5",
+                                "keywords": [
+                                    "cli",
+                                    "macros",
+                                    "command-line",
+                                    "productivity",
+                                    "scripting"
+                                ],
+                                "license": "LicenseRef-Human-Origin-Source-1.0",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "climacros",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/allthingsida/climacros"
+                                },
+                                "version": "1.0.6"
+                            }
+                        },
+                        "sha256": "abc31e5dd052ee6a650ebcc1bef14f9dc44e97a5edea748e80d6674e7ecd5c44",
+                        "url": "https://github.com/allthingsida/climacros/releases/download/v1.0.6/climacros-ida9.5.zip"
+                    }
                 ]
             }
         },
@@ -12686,6 +12884,204 @@
                         },
                         "sha256": "2f404625c19497aafde02c12f5e6cc5c1872e869a94f0ccbb3288cf4e3d0f8d1",
                         "url": "https://github.com/allthingsida/eject_idb/releases/download/v0.0.4/eject_plugin-v0.0.4-ida9.4.zip"
+                    }
+                ],
+                "0.0.5": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "elias.bachaalany@gmail.com",
+                                        "name": "Elias Bachaalany"
+                                    }
+                                ],
+                                "categories": [
+                                    "collaboration-and-productivity"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Emergency IDB saver that spawns a separate thread waiting for a signal to save your database when IDA hangs or crashes.",
+                                "entryPoint": "eject_plugin",
+                                "idaVersions": "==9.2",
+                                "keywords": [
+                                    "crash-recovery",
+                                    "emergency-save",
+                                    "idb",
+                                    "backup",
+                                    "recovery"
+                                ],
+                                "license": "LicenseRef-Human-Origin-Source-1.0",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "eject_idb",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/allthingsida/eject_idb"
+                                },
+                                "version": "0.0.5"
+                            }
+                        },
+                        "sha256": "38ba9ebf489f54cc058f0506799b16dcaaa3d3e79f06fbb66f364e5c5764e3c1",
+                        "url": "https://github.com/allthingsida/eject_idb/releases/download/v0.0.5/eject_plugin-v0.0.5-ida9.2.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "elias.bachaalany@gmail.com",
+                                        "name": "Elias Bachaalany"
+                                    }
+                                ],
+                                "categories": [
+                                    "collaboration-and-productivity"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Emergency IDB saver that spawns a separate thread waiting for a signal to save your database when IDA hangs or crashes.",
+                                "entryPoint": "eject_plugin",
+                                "idaVersions": "==9.3",
+                                "keywords": [
+                                    "crash-recovery",
+                                    "emergency-save",
+                                    "idb",
+                                    "backup",
+                                    "recovery"
+                                ],
+                                "license": "LicenseRef-Human-Origin-Source-1.0",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "eject_idb",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/allthingsida/eject_idb"
+                                },
+                                "version": "0.0.5"
+                            }
+                        },
+                        "sha256": "f89057b28f15b0b55996ec0dfe95c57b95dcec3e50aa9a1744132802afdb05d2",
+                        "url": "https://github.com/allthingsida/eject_idb/releases/download/v0.0.5/eject_plugin-v0.0.5-ida9.3.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "elias.bachaalany@gmail.com",
+                                        "name": "Elias Bachaalany"
+                                    }
+                                ],
+                                "categories": [
+                                    "collaboration-and-productivity"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Emergency IDB saver that spawns a separate thread waiting for a signal to save your database when IDA hangs or crashes.",
+                                "entryPoint": "eject_plugin",
+                                "idaVersions": "==9.4",
+                                "keywords": [
+                                    "crash-recovery",
+                                    "emergency-save",
+                                    "idb",
+                                    "backup",
+                                    "recovery"
+                                ],
+                                "license": "LicenseRef-Human-Origin-Source-1.0",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "eject_idb",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/allthingsida/eject_idb"
+                                },
+                                "version": "0.0.5"
+                            }
+                        },
+                        "sha256": "1cd270ebebef2f9321f3a7fa3f303b1c7d12c26bc178be161969612d4a6f3e52",
+                        "url": "https://github.com/allthingsida/eject_idb/releases/download/v0.0.5/eject_plugin-v0.0.5-ida9.4.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "elias.bachaalany@gmail.com",
+                                        "name": "Elias Bachaalany"
+                                    }
+                                ],
+                                "categories": [
+                                    "collaboration-and-productivity"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Emergency IDB saver that spawns a separate thread waiting for a signal to save your database when IDA hangs or crashes.",
+                                "entryPoint": "eject_plugin",
+                                "idaVersions": "==9.5",
+                                "keywords": [
+                                    "crash-recovery",
+                                    "emergency-save",
+                                    "idb",
+                                    "backup",
+                                    "recovery"
+                                ],
+                                "license": "LicenseRef-Human-Origin-Source-1.0",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "eject_idb",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/allthingsida/eject_idb"
+                                },
+                                "version": "0.0.5"
+                            }
+                        },
+                        "sha256": "afe0b896886a82376a50a626e4c42626fb11b296f17f0e38e03b8ed384cb6cff",
+                        "url": "https://github.com/allthingsida/eject_idb/releases/download/v0.0.5/eject_plugin-v0.0.5-ida9.5.zip"
                     }
                 ]
             }
