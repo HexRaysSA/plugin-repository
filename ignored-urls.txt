@@ -1494,3 +1494,6 @@ https://github.com/allthingsida/eject_idb/releases/download/v0.0.5/eject_idb-too
 # Discovered on 2026-12-24 08:39:32
 https://codeload.github.com/Captain-AI-Hub/IDA-MCP/legacy.zip/1c15eac14956686b00ced7300020fe996f4e2058
 https://codeload.github.com/Captain-AI-Hub/IDA-MCP/legacy.zip/f9588b8803519f1afdfd3e0e464dca5e59c3aff5
+
+# Discovered on 2026-12-25 16:39:39
+https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/cbfdee785628311e53b1986380981bc28322476f
