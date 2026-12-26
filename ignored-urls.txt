@@ -1501,3 +1501,6 @@ https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/cbfdee785628311e53b
 # Discovered on 2026-12-26 00:48:24
 https://codeload.github.com/allthingsida/eject_idb/legacy.zip/1c2c3fb010620f5def502806de90f7e2c14f28b5
 https://github.com/allthingsida/eject_idb/releases/download/v0.0.6/eject_idb-tools-v0.0.6.zip
+
+# Discovered on 2026-12-26 12:38:25
+https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/25e2867a9fa893abe796d5f27db203a58e8da73a
