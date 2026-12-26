@@ -13150,6 +13150,204 @@
                         "sha256": "afe0b896886a82376a50a626e4c42626fb11b296f17f0e38e03b8ed384cb6cff",
                         "url": "https://github.com/allthingsida/eject_idb/releases/download/v0.0.5/eject_plugin-v0.0.5-ida9.5.zip"
                     }
+                ],
+                "0.0.6": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "elias.bachaalany@gmail.com",
+                                        "name": "Elias Bachaalany"
+                                    }
+                                ],
+                                "categories": [
+                                    "collaboration-and-productivity"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Emergency IDB saver that spawns a separate thread waiting for a signal to save your database when IDA hangs or crashes.",
+                                "entryPoint": "eject_plugin",
+                                "idaVersions": "==9.2",
+                                "keywords": [
+                                    "crash-recovery",
+                                    "emergency-save",
+                                    "idb",
+                                    "backup",
+                                    "recovery"
+                                ],
+                                "license": "LicenseRef-Human-Origin-Source-1.0",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "eject_idb",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/allthingsida/eject_idb"
+                                },
+                                "version": "0.0.6"
+                            }
+                        },
+                        "sha256": "2a5c09d0ba0a98c9ce2af86e6e9370f8b4ffb21e1ed868eb135d58c01a6792ad",
+                        "url": "https://github.com/allthingsida/eject_idb/releases/download/v0.0.6/eject_plugin-v0.0.6-ida9.2.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "elias.bachaalany@gmail.com",
+                                        "name": "Elias Bachaalany"
+                                    }
+                                ],
+                                "categories": [
+                                    "collaboration-and-productivity"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Emergency IDB saver that spawns a separate thread waiting for a signal to save your database when IDA hangs or crashes.",
+                                "entryPoint": "eject_plugin",
+                                "idaVersions": "==9.3",
+                                "keywords": [
+                                    "crash-recovery",
+                                    "emergency-save",
+                                    "idb",
+                                    "backup",
+                                    "recovery"
+                                ],
+                                "license": "LicenseRef-Human-Origin-Source-1.0",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "eject_idb",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/allthingsida/eject_idb"
+                                },
+                                "version": "0.0.6"
+                            }
+                        },
+                        "sha256": "17873db80ea4e0988436451f496d5a32d07e5d774f4209032faf44396882608f",
+                        "url": "https://github.com/allthingsida/eject_idb/releases/download/v0.0.6/eject_plugin-v0.0.6-ida9.3.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "elias.bachaalany@gmail.com",
+                                        "name": "Elias Bachaalany"
+                                    }
+                                ],
+                                "categories": [
+                                    "collaboration-and-productivity"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Emergency IDB saver that spawns a separate thread waiting for a signal to save your database when IDA hangs or crashes.",
+                                "entryPoint": "eject_plugin",
+                                "idaVersions": "==9.4",
+                                "keywords": [
+                                    "crash-recovery",
+                                    "emergency-save",
+                                    "idb",
+                                    "backup",
+                                    "recovery"
+                                ],
+                                "license": "LicenseRef-Human-Origin-Source-1.0",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "eject_idb",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/allthingsida/eject_idb"
+                                },
+                                "version": "0.0.6"
+                            }
+                        },
+                        "sha256": "7fa0f53a5e7d6b1b2fb66892ce80a6dd8371b8f684509a6147b03db3a8e00c2a",
+                        "url": "https://github.com/allthingsida/eject_idb/releases/download/v0.0.6/eject_plugin-v0.0.6-ida9.4.zip"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "elias.bachaalany@gmail.com",
+                                        "name": "Elias Bachaalany"
+                                    }
+                                ],
+                                "categories": [
+                                    "collaboration-and-productivity"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Emergency IDB saver that spawns a separate thread waiting for a signal to save your database when IDA hangs or crashes.",
+                                "entryPoint": "eject_plugin",
+                                "idaVersions": "==9.5",
+                                "keywords": [
+                                    "crash-recovery",
+                                    "emergency-save",
+                                    "idb",
+                                    "backup",
+                                    "recovery"
+                                ],
+                                "license": "LicenseRef-Human-Origin-Source-1.0",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "eject_idb",
+                                "platforms": [
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/allthingsida/eject_idb"
+                                },
+                                "version": "0.0.6"
+                            }
+                        },
+                        "sha256": "6ad2749c283b85c8c62ee7938da17c3075c0c77878728ffdad89e69917995700",
+                        "url": "https://github.com/allthingsida/eject_idb/releases/download/v0.0.6/eject_plugin-v0.0.6-ida9.5.zip"
+                    }
                 ]
             }
         },
