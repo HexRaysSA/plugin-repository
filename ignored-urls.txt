@@ -1508,3 +1508,6 @@ https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/25e2867a9fa893abe79
 # Discovered on 2026-12-27 20:38:49
 https://codeload.github.com/flourinee/pc98-localization-toolkit/legacy.zip/9ffb8154ea06878d9983308eeb2e5d01ed355df3
 https://github.com/flourinee/pc98-localization-toolkit/releases/download/v0.3.0/pc98-localization-toolkit-0.3.0.zip
+
+# Discovered on 2026-12-28 04:42:39
+https://codeload.github.com/HullaBrian/ida-ttd/legacy.zip/47a31379380d5bb335cfb731aa236f077b0f8fc4
