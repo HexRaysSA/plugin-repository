@@ -1511,3 +1511,6 @@ https://github.com/flourinee/pc98-localization-toolkit/releases/download/v0.3.0/
 
 # Discovered on 2026-12-28 04:42:39
 https://codeload.github.com/HullaBrian/ida-ttd/legacy.zip/47a31379380d5bb335cfb731aa236f077b0f8fc4
+
+# Discovered on 2026-12-29 08:39:54
+https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/af06a8421fbbedad526cc9f6de74a27fa0510d81
