@@ -448,4 +448,6 @@ n0pcc/namespace_folder
 
 # Discovered on 2026-12-23 00:49:23
 allthingsida/strikeout
+
+# added 2026-12-30
 sohsatoh/ida-swiftlens
