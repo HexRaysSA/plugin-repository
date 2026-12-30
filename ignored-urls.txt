@@ -1536,3 +1536,7 @@ https://github.com/RevEngAI/plugin-ida/releases/download/v3.31.1/reveng_ida_plug
 https://github.com/RevEngAI/plugin-ida/releases/download/v3.31.1/reveng_ida_plugin_windows_x86_64_py3.12.zip
 https://github.com/RevEngAI/plugin-ida/releases/download/v3.31.1/reveng_ida_plugin_windows_x86_64_py3.13.zip
 https://github.com/RevEngAI/plugin-ida/releases/download/v3.31.1/reveng_ida_plugin_windows_x86_64_py3.14.zip
+
+# Discovered on 2026-12-30 00:50:22
+https://codeload.github.com/a1ext/labeless/legacy.zip/7cc95926740538eb06b20a315d6ef5c2f21d4c2b
+https://github.com/a1ext/labeless/releases/download/v_1_1_8_0/labeless_release_full_1.1.8.0.zip
