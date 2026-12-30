@@ -53219,6 +53219,228 @@
             }
         },
         {
+            "host": "https://github.com/sohsatoh/ida-swiftlens",
+            "name": "SwiftLens",
+            "versions": {
+                "1.0.0": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "20023945+sohsatoh@users.noreply.github.com",
+                                        "name": "Soh Satoh"
+                                    }
+                                ],
+                                "categories": [
+                                    "decompilation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Turns Hex-Rays output for Swift and Objective-C into readable pseudocode: recovered strings, folded blocks, os_log and runtime noise.",
+                                "entryPoint": "swiftlens.py",
+                                "idaVersions": ">=9.5",
+                                "keywords": [
+                                    "swift",
+                                    "objective-c",
+                                    "ios",
+                                    "macos",
+                                    "hex-rays",
+                                    "pseudocode",
+                                    "strings"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "SwiftLens",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/sohsatoh/ida-swiftlens"
+                                },
+                                "version": "1.0.0"
+                            }
+                        },
+                        "sha256": "5154a5eaf105fce20ab3925317a829f6c25ce0d2dd91cb1766af0a498814439d",
+                        "url": "https://codeload.github.com/sohsatoh/ida-swiftlens/legacy.zip/0d90e986da37e221c4b89630a1b78f815be609aa"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "20023945+sohsatoh@users.noreply.github.com",
+                                        "name": "Soh Satoh"
+                                    }
+                                ],
+                                "categories": [
+                                    "decompilation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Turns Hex-Rays output for Swift and Objective-C into readable pseudocode: recovered strings, folded blocks, os_log and runtime noise.",
+                                "entryPoint": "swiftlens.py",
+                                "idaVersions": ">=9.5",
+                                "keywords": [
+                                    "swift",
+                                    "objective-c",
+                                    "ios",
+                                    "macos",
+                                    "hex-rays",
+                                    "pseudocode",
+                                    "strings"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "SwiftLens",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/sohsatoh/ida-swiftlens"
+                                },
+                                "version": "1.0.0"
+                            }
+                        },
+                        "sha256": "7fcb49da96a188bb3e7032e1878fde501639f3cefb43c7e993600e7f27c51314",
+                        "url": "https://github.com/sohsatoh/ida-swiftlens/releases/download/v1.0.0/ida-swiftlens-1.0.0.zip"
+                    }
+                ],
+                "1.0.1": [
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "20023945+sohsatoh@users.noreply.github.com",
+                                        "name": "Soh Satoh"
+                                    }
+                                ],
+                                "categories": [
+                                    "decompilation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Turns Hex-Rays output for Swift and Objective-C into readable pseudocode: recovered strings, folded blocks, os_log and runtime noise.",
+                                "entryPoint": "swiftlens.py",
+                                "idaVersions": ">=9.5",
+                                "keywords": [
+                                    "swift",
+                                    "objective-c",
+                                    "ios",
+                                    "macos",
+                                    "hex-rays",
+                                    "pseudocode",
+                                    "strings"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "SwiftLens",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/sohsatoh/ida-swiftlens"
+                                },
+                                "version": "1.0.1"
+                            }
+                        },
+                        "sha256": "d761aa4248e424b9d778b3f6ad47f4c3874809e7fd1312e74f2bb6237180f41e",
+                        "url": "https://codeload.github.com/sohsatoh/ida-swiftlens/legacy.zip/af609e5f70e30639d96eed7c416f08bd282a5570"
+                    },
+                    {
+                        "metadata": {
+                            "IDAMetadataDescriptorVersion": 1,
+                            "plugin": {
+                                "authors": [
+                                    {
+                                        "email": "20023945+sohsatoh@users.noreply.github.com",
+                                        "name": "Soh Satoh"
+                                    }
+                                ],
+                                "categories": [
+                                    "decompilation"
+                                ],
+                                "components": [],
+                                "configTemplates": [],
+                                "dependencies": [],
+                                "description": "Turns Hex-Rays output for Swift and Objective-C into readable pseudocode: recovered strings, folded blocks, os_log and runtime noise.",
+                                "entryPoint": "swiftlens.py",
+                                "idaVersions": ">=9.5",
+                                "keywords": [
+                                    "swift",
+                                    "objective-c",
+                                    "ios",
+                                    "macos",
+                                    "hex-rays",
+                                    "pseudocode",
+                                    "strings"
+                                ],
+                                "license": "MIT",
+                                "logoPath": null,
+                                "maintainers": [],
+                                "name": "SwiftLens",
+                                "platforms": [
+                                    "linux-aarch64",
+                                    "linux-x86_64",
+                                    "macos-aarch64",
+                                    "macos-x86_64",
+                                    "windows-aarch64",
+                                    "windows-x86_64"
+                                ],
+                                "pythonDependencies": [],
+                                "requiresPython": null,
+                                "settings": [],
+                                "urls": {
+                                    "homepage": null,
+                                    "repository": "https://github.com/sohsatoh/ida-swiftlens"
+                                },
+                                "version": "1.0.1"
+                            }
+                        },
+                        "sha256": "621a9f6965ac459945a7a3eb74fec386f14be3071de768b2c71e155e24e64ff2",
+                        "url": "https://github.com/sohsatoh/ida-swiftlens/releases/download/v1.0.1/ida-swiftlens-1.0.1.zip"
+                    }
+                ]
+            }
+        },
+        {
             "host": "https://github.com/williballenthin/idawilli",
             "name": "tag-func",
             "versions": {
