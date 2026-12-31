@@ -1540,3 +1540,6 @@ https://github.com/RevEngAI/plugin-ida/releases/download/v3.31.1/reveng_ida_plug
 # Discovered on 2026-12-30 00:50:22
 https://codeload.github.com/a1ext/labeless/legacy.zip/7cc95926740538eb06b20a315d6ef5c2f21d4c2b
 https://github.com/a1ext/labeless/releases/download/v_1_1_8_0/labeless_release_full_1.1.8.0.zip
+
+# Discovered on 2026-12-31 12:42:26
+https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/bbdde5a4817527941d194e095c021e24e982524b
