@@ -1543,3 +1543,6 @@ https://github.com/a1ext/labeless/releases/download/v_1_1_8_0/labeless_release_f
 
 # Discovered on 2026-12-31 12:42:26
 https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/bbdde5a4817527941d194e095c021e24e982524b
+
+# Discovered on 2027-01-01 12:41:11
+https://codeload.github.com/thpoll83/PolyKybdHost/legacy.zip/679ef7b71515fcb7663931febc122bff3144475e
